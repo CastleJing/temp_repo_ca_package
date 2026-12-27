@@ -1693,7 +1693,7 @@
 	"Actor-IFV.sharturr-Strengths": "• 强势对抗：飞行器、步兵、轻甲单位",
 	"Actor-IFV.sharturr-Weaknesses": "• 弱势对抗：重甲单位、基础建筑、防御建筑",
 	"Actor-ResourceType-WhiteTiberium-Name": "纯净泰伯利亚",
-	"Actor-WORMHOLEUNSTABLE-Charging-Name": "充能中的折跃门",
+	"Actor-WORMHOLEUNSTABLE-Charging-Name": "充能中的虫洞折跃门",
 	"Actor-VoidSpikeSpawner-Name": "虚空之柱生成器",
 	"Actor-YuriClone-Name": "尤里复制人"
 }

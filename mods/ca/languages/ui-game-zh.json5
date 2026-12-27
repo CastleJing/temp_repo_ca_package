@@ -472,6 +472,6 @@
 	"Game-CA-Faction-Unknown-Name": "未知",
 	"Game-CA-Faction-Unknown-Description": "获得属于该玩家的单位或建筑视野即可揭示其阵营。",
 	"Game-MissionBrowserLogic-Chapter9-ScrinRebels": "第九章 - 思金反抗军",
-	"Game-CA-Mission-Preservation-ChargeGateways-Name": "为折跃门充能",
-	"Game-CA-Mission-Preservation-ChargeGateways-Description": "\n可切换：持续消耗资源为三座折跃门充能。"
+	"Game-CA-Mission-Preservation-ChargeGateways-Name": "为虫洞折跃门充能",
+	"Game-CA-Mission-Preservation-ChargeGateways-Description": "\n可切换：持续消耗资源为三座虫洞折跃门充能。"
 }
