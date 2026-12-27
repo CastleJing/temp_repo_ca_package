@@ -48,14 +48,18 @@ namespace OpenRA.Mods.CA.Widgets.Logic
 				return;
 
 			Game.RunAfterTick(() => {
+				var selectedMap = getMap();
+				if (selectedMap == null)
+					return;
+
 				foreach (var lobbyMissionInfo in lobbyMissionInfos)
 				{
-					var text = lobbyMissionInfo.Text;
-					var prefix = lobbyMissionInfo.Prefix;
+					var text = lobbyMissionInfo.Text != null ? selectedMap.Translate(lobbyMissionInfo.Text) : null;
+					var prefix = lobbyMissionInfo.Prefix != null ? selectedMap.Translate(lobbyMissionInfo.Prefix) : null;
 					var prefixColor = lobbyMissionInfo.PrefixColor;
 					var textColor = lobbyMissionInfo.TextColor;
 
-					text = text.Replace("\\n", "\n");
+					text = text?.Replace("\\n", "\n");
 
 					TextNotificationsManager.AddChatLine(TextNotificationsManager.SystemClientId, prefix, text, prefixColor, textColor);
 				}

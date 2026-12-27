@@ -2,5 +2,5 @@ World:
 	LuaScript:
 		Scripts: campaign.lua, coop.lua, ca|missions/main-campaign/ca51-exodus/exodus.lua, exodus-coop.lua
 	LobbyMissionInfo@InitialObjectives:
-		Prefix: Initial Objectives
-		Text: • Capture the gateway Nerve Center.\n• Hold the gateway Nerve Center.
+		Prefix: Map-Coop-Objectives-Prefix
+		Text: Map-Coop-Objectives-Text

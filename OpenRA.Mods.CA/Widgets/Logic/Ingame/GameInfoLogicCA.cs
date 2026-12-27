@@ -23,23 +23,17 @@ namespace OpenRA.Mods.CA.Widgets.Logic
 {
 	public class GameInfoLogicCA : ChromeLogic
 	{
-		[FluentReference]
-		const string Objectives = "menu-game-info.objectives";
+		const string Objectives = "Game-GameInfoLogic-Objective";
 
-		[FluentReference]
-		const string Briefing = "menu-game-info.briefing";
+		const string Briefing = "Game-GameInfoLogic-Briefing";
 
-		[FluentReference]
-		const string NextMission = "menu-game-info-ca.next-mission";
+		const string NextMission = "Game-GameInfoLogicCA-NextMission";
 
-		[FluentReference]
-		const string Options = "menu-game-info.options";
+		const string Options = "Game-GameInfoLogic-Options";
 
-		[FluentReference]
-		const string Debug = "menu-game-info.debug";
+		const string Debug = "Game-GameInfoLogic-Debug";
 
-		[FluentReference]
-		const string Chat = "menu-game-info.chat";
+		const string Chat = "Game-GameInfoLogic-Chat";
 
 		readonly World world;
 		readonly ModData modData;
@@ -113,8 +107,7 @@ namespace OpenRA.Mods.CA.Widgets.Logic
 
 				if (tabButton != null)
 				{
-					var tabButtonText = FluentProvider.GetMessage(label);
-					tabButton.GetText = () => tabButtonText;
+					tabButton.GetText = () => Game.Translate(label);
 					tabButton.OnClick = () =>
 					{
 						if (activePanel == IngameInfoPanel.Chat)
@@ -135,12 +128,13 @@ namespace OpenRA.Mods.CA.Widgets.Logic
 
 			var titleText = widget.Get<LabelWidget>("TITLE");
 
-			var mapTitle = world.Map.Title;
 			var firstCategory = world.Map.Categories.FirstOrDefault();
-			if (firstCategory != null)
-				mapTitle = firstCategory + ": " + mapTitle;
 
-			titleText.GetText = () => mapTitle;
+			titleText.GetText = () =>
+			{
+				var mapTitle = world.Map.Translate(world.Map.Title);
+				return firstCategory != null ? Game.Translate(firstCategory) + ": " + mapTitle : mapTitle;
+			};
 		}
 
 		bool CanShowNextMissionTab(string finalMissionName)
@@ -154,7 +148,7 @@ namespace OpenRA.Mods.CA.Widgets.Logic
 			if (!world.IsGameOver || world.LocalPlayer.WinState != WinState.Won)
 				return false;
 
-			if (!world.Map.Categories.Contains("Campaign"))
+			if (!world.Map.Categories.Contains(CampaignProgressTracker.CampaignCategoryKey))
 				return false;
 
 			if (MatchesCurrentMission(finalMissionName))
@@ -197,13 +191,30 @@ namespace OpenRA.Mods.CA.Widgets.Logic
 			Game.LoadWidget(world, panel, mapPanelContainer, new WidgetArgs());
 		}
 
+		Widget lobbyOptionsPanelContainer;
+
 		void SetupLobbyOptionsPanel(ButtonWidget mapTabButton, Widget optionsPanelContainer)
 		{
-			Game.LoadWidget(world, "LOBBY_OPTIONS_PANEL", optionsPanelContainer, new WidgetArgs()
+			lobbyOptionsPanelContainer = optionsPanelContainer;
+			LoadLobbyOptionsPanel();
+		}
+
+		void LoadLobbyOptionsPanel()
+		{
+			// Rebuilt on language change: the option rows are created once, so their labels
+			// would otherwise keep whatever language was active when the panel was first opened.
+			lobbyOptionsPanelContainer.RemoveChildren();
+			Game.LoadWidget(world, "LOBBY_OPTIONS_PANEL", lobbyOptionsPanelContainer, new WidgetArgs()
 			{
 				{ "getMap", (Func<MapPreview>)(() => modData.MapCache[world.Map.Uid]) },
 				{ "configurationDisabled", (Func<bool>)(() => true) }
 			});
+		}
+
+		public override void LanguageChanged()
+		{
+			if (lobbyOptionsPanelContainer != null)
+				LoadLobbyOptionsPanel();
 		}
 
 		void SetupDebugPanel(ButtonWidget debugTabButton, Widget debugPanelContainer)

@@ -7,9 +7,11 @@ World:
 		Default: 1
 		Locked: True
 	LobbyMissionInfo@InitialObjectives:
-		Prefix: Initial Objectives
-		Text: • Liberate the five enslaved GDI bases by killing Masterminds.\n• Eliminate all Scrin forces.\n• Avoid killing enslaved GDI units.
+		Prefix: Map-Coop-Objectives-Prefix
+		Text: Map-Coop-Objectives-Text
 
 MDRN:
 	Attachable:
 		OnDetachBehavior: None
+
+

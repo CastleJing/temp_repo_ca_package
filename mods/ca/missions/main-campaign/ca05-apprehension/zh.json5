@@ -1,0 +1,9 @@
+{
+    "Lua-apprehension-destroy-sam": "摧毁Nod防空导弹阵地",
+    "Lua-apprehension-clear-base": "摧毁Nod海军基地",
+    "Lua-apprehension-secure-transports": "控制Nod运输船队",
+    "Lua-apprehension-tip-rangers": "你的{0}装备了先进观瞄具。按 {1}（部署）激活，从而临时提升{0}的视野范围。",
+    "Lua-apprehension-tip-rangers-hard": "你的{0}装备了先进观瞄具。按 {1}（部署）激活，从而临时提升{0}的视野范围。",
+    "Lua-apprehension-sam-remaining": "还剩 {0} 座防空导弹阵地",
+    "Lua-apprehension-air-support": "我方空中支援即将抵达"
+}

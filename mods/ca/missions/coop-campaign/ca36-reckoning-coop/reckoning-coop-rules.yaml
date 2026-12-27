@@ -3,8 +3,8 @@ World:
 		Scripts: campaign.lua, coop.lua, ca|missions/main-campaign/ca36-reckoning/reckoning.lua, reckoning-coop.lua
 	ScriptLobbyDropdown@etpdfreq:
 		ID: etpdfreq
-		Label: Exterminator Frequency
-		Description: Increases the frequency of Exterminator Tripod spawns (Exterminators are unaffected by other options besides difficulty).
+		Label: Game-CA-Dropdown-ExterminatorFrequency-Label
+		Description: Game-CA-Dropdown-ExterminatorFrequency-Description
 		Values:
 			0: +0%
 			25: +25%
@@ -22,5 +22,5 @@ World:
 		Default: 0
 		DisplayOrder: 999
 	LobbyMissionInfo@InitialObjectives:
-		Prefix: Initial Objectives
-		Text: • Destroy all Scrin forces loyal to the Overlord.
+		Prefix: Map-Coop-Objectives-Prefix
+		Text: Map-Coop-Objectives-Text

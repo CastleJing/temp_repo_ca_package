@@ -2,5 +2,5 @@ World:
 	LuaScript:
 		Scripts: campaign.lua, coop.lua, ca|missions/main-campaign/ca54-decapitation/decapitation.lua, decapitation-coop.lua
 	LobbyMissionInfo@InitialObjectives:
-		Prefix: Initial Objectives
-		Text: • Destroy all Overlord spires.
+		Prefix: Map-Coop-Objectives-Prefix
+		Text: Map-Coop-Objectives-Text

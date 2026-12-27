@@ -3,8 +3,8 @@ World:
 		Scripts: campaign.lua, coop.lua, ca|missions/main-campaign/ca11-awakening/awakening.lua, awakening-coop.lua
 	ScriptLobbyDropdown@airint:
 		ID: airint
-		Label: Enemy Airstrike Multiplier
-		Description: Reduces the time between enemy airstrikes.
+		Label: Game-CA-Dropdown-EnemyAirstrikeMultiplier-Label
+		Description: Game-CA-Dropdown-EnemyAirstrikeMultiplier-Description
 		Values:
 			999: x1 - (0.1 * player count)
 			998: x1 - (0.15 * player count)
@@ -23,5 +23,7 @@ World:
 		Default: 1
 		DisplayOrder: 999
 	LobbyMissionInfo@InitialObjectives:
-		Prefix: Initial Objectives
-		Text: • Defend Temple Prime.
+		Prefix: Map-Coop-Objectives-Prefix
+		Text: Map-Coop-Objectives-Text
+
+

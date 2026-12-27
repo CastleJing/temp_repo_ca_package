@@ -1,0 +1,12 @@
+{
+	"Lua-extraction-gather-forces": "Gather forces and rendezvous with Kane before deadline.",
+	"Lua-extraction-eliminate-either-base": "Eliminate either Scrin or Soviet base.",
+	"Lua-extraction-kane-temple-survive": "Kane's Temple must survive.",
+	"Lua-extraction-reclaim-all-rebel-infrastructure": "Reclaim all rebel infrastructure.",
+	"Lua-extraction-find-all-nod-forces": "Find all scattered Nod forces.",
+	"Lua-extraction-nod-units-located": "Nod units located.",
+	"Lua-extraction-rebel-structures-reclaimed": "Rebel structures reclaimed.",
+	"Lua-extraction-gather-forces-deadline": "Gather forces and rendezvous with Kane before the deadline: {0}",
+	"Lua-extraction-not-a-moment-too-soon": "Not a moment too soon, supervisor. Our enemies are closing in. We must break through the defenses to the south.",
+	"Lua-extraction-speaker-kane": "Kane"
+}

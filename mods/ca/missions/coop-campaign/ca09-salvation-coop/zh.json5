@@ -1,0 +1,8 @@
+{
+    "Lua-salvation-eliminate-scrin": "消灭来犯的思金部队",
+    "Lua-salvation-scrin-reinforcements": "思金正在试图增派援军！我们必须迅速拔除他们的据点！",
+    "Lua-salvation-scrin-portal": "侦测到思金虫洞！必须尽快将之摧毁，以免思金增援部队抵达！",
+    "Lua-salvation-scrin-remaining": "残余的思金武装力量：{0}",
+    "Lua-salvation-save-civilians": "确保所有平民从战斗中幸存",
+    "Actor-HospitalControlled-TooltipExtrasDescription": "占领后可治疗附近步兵"
+}

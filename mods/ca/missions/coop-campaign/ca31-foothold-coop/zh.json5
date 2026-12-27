@@ -1,0 +1,17 @@
+{
+  "Lua-foothold-capture-scrin-nerve": "占领思金神经中枢",
+  "Lua-foothold-dangerous-tiberiumbased-lifeforms": "侦测到危险的泰基生命体... 建议保持安全距离...",
+  "Lua-foothold-deploy-sensor-arrays": "在目标区域部署机动感应塔",
+  "Lua-foothold-destroy-the-scrin": "摧毁思金基地",
+  "Lua-foothold-do-not-allow": "为了确保虫洞的稳定，神经中枢不得被摧毁！",
+  "Lua-foothold-interstellar-gateway-stabilized": "虫洞已稳定... 星际航道得以维持！",
+  "Lua-foothold-nerve-center-located": "已确认神经中枢的确切位置",
+  "Lua-foothold-protect-the-captured": "保护已占领的神经中枢",
+  "Lua-foothold-reinforcements-have-arrived": "我方援军已抵达",
+  "Lua-foothold-sensor-arrays-deployed": "已部署的机动感应塔：{0}/4",
+  "Lua-foothold-the-nerve-center": "神经中枢处在风暴柱的严密保护之下。我方传感器显示，为这些风暴柱供电的思金能量聚集器就在此地的东南方向。",
+  "Actor-SensorDeploymentZone-Name": "传感器部署区",
+  "Actor-UnstableWormhole-Name": "不稳定的虫洞",
+  "Actor-StabilizedWormhole-Name": "稳定的虫洞",
+  "Actor-MammothUpgradeLimit-Attributes": "\n(!) 只能选择一种猛犸坦克升级"
+}

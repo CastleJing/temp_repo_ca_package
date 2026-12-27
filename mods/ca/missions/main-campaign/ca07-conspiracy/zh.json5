@@ -1,0 +1,14 @@
+{
+    "Lua-conspiracy-tip-stealth": "敌方防御建筑和部分单位（详见各单位说明文本）具备侦测隐形的能力。所有步兵在贴身时也能发现隐形单位。",
+    "Lua-conspiracy-take-base": "占领南部的GDI基地",
+    "Lua-conspiracy-researcher-located": "已找到我方科研人员",
+    "Lua-conspiracy-rescue-researchers": "找到并营救我方科研人员",
+    "Lua-conspiracy-escort-researcher": "护送研究员到撤离点",
+    "Lua-conspiracy-evac-inbound": "运输机即将抵达撤离点",
+    "Lua-conspiracy-one-evacuated": "一名研究员已到达撤离点！正在等待第二名！",
+    "Lua-conspiracy-time-has-come": "是时候了，Nod的战士们！",
+    "Lua-conspiracy-down-with-gdi": "打倒GDI！",
+    "Lua-conspiracy-speaker-nod-soldier": "Nod士兵",
+    "Actor-NodResearcher-Name": "Nod研究员",
+    "Actor-HospitalControlled-TooltipExtrasDescription": "占领后可治疗附近步兵"
+}

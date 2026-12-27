@@ -1,6 +1,6 @@
 ^SendCashPower:
 	SendCashPower@SendCash:
-		Description: Sends up to $1000 to the owner of the target allied unit or structure.
+		Description: Game-CA-Coop-SendCash-Description
 		TaxPercentage: 0
 
 World:
@@ -12,41 +12,41 @@ World:
 
 	ScriptLobbyDropdown@basesharing:
 		ID: basesharing
-		Label: Base Sharing
-		Description: When base sharing is enabled you can produce from the production buildings of teammates\n   if you don't have your own (the most recently built will be used).\n\n- No effect in baseless missions.\n- Upgrades are never shared.\n- Power is not shared.\n- When enabled, the first player will own any initial MCV or Construction Yard.
+		Label: Game-CA-Coop-BaseSharing-Label
+		Description: Game-CA-Coop-BaseSharing-Description
 		Values:
-			0: Off
-			1: On
+			0: Game-CA-Coop-Option-Off
+			1: Game-CA-Coop-Option-On
 		Default: 1
 		DisplayOrder: 999
 
 	ScriptLobbyDropdown@incomeshare:
 		ID: incomeshare
-		Label: Income Sharing
-		Description: Shares a percentage of all player refinery income with all other players.\n\nFor technical reasons this makes silos useless.\n\nChoosing options with bonus income may make the mission significantly easier.
+		Label: Game-CA-Coop-IncomeShare-Label
+		Description: Game-CA-Coop-IncomeShare-Description
 		Values:
-			0: Off
-			100: Equally Split
-			125: Equal +25% Per Ally
-			150: Equal +50% Per Ally
-			175: Equal +75% Per Ally
-			999: Full Amount to All
-			10: 10% Shared
-			15: 15% Shared
-			20: 20% Shared
-			25: 25% Shared
-			30: 30% Shared
-			35: 35% Shared
-			40: 40% Shared
-			45: 45% Shared
-			50: 50% Shared
+			0: Game-CA-Coop-Option-Off
+			100: Game-CA-Coop-Option-EquallySplit
+			125: Game-CA-Coop-Option-Eq25
+			150: Game-CA-Coop-Option-Eq50
+			175: Game-CA-Coop-Option-Eq75
+			999: Game-CA-Coop-Option-FullToAll
+			10: Game-CA-Coop-Option-Shared10
+			15: Game-CA-Coop-Option-Shared15
+			20: Game-CA-Coop-Option-Shared20
+			25: Game-CA-Coop-Option-Shared25
+			30: Game-CA-Coop-Option-Shared30
+			35: Game-CA-Coop-Option-Shared35
+			40: Game-CA-Coop-Option-Shared40
+			45: Game-CA-Coop-Option-Shared45
+			50: Game-CA-Coop-Option-Shared50
 		Default: 125
 		DisplayOrder: 999
 
 	ScriptLobbyDropdown@enattackstr:
 		ID: enattackstr
-		Label: Enemy Attack Strength
-		Description: Increases AI attack wave frequency and size (applied after any difficulty modifiers).
+		Label: Game-CA-Coop-EnemyAttack-Label
+		Description: Game-CA-Coop-EnemyAttack-Description
 		Values:
 			0: 100%
 			25: 125%
@@ -66,8 +66,8 @@ World:
 
 	ScriptLobbyDropdown@enemyranks:
 		ID: enemyranks
-		Label: Enemy Veterancy
-		Description: Give every enemy combat unit this level of base veterancy to boost their stats.
+		Label: Game-CA-Coop-EnemyRanks-Label
+		Description: Game-CA-Coop-EnemyRanks-Description
 		Values:
 			0: 0
 			1: 1
@@ -78,56 +78,56 @@ World:
 
 	ScriptLobbyDropdown@enmp:
 		ID: enmp
-		Label: Duplicate Enemy Starting Units
-		Description: Multiplies starting ground combat units of the enemy.\n\nSome missions may become unbeatable if this value is raised.
+		Label: Game-CA-Coop-EnemyStartDupe-Label
+		Description: Game-CA-Coop-EnemyStartDupe-Description
 		Values:
-			999: x Player Count
-			0: 1x (Off)
+			999: Game-CA-Coop-Option-PlayerCount
+			0: Game-CA-Coop-Option-1xOff
 			1: 2x
 			2: 3x
 			3: 4x
 			4: 5x
-			5: 6x (Shouldn't go higher)
+			5: Game-CA-Coop-Option-6xHigh
 			6: 7x
 			7: 8x
 			8: 9x
 			9: 10x
 			10: 11x
-			11: 12x (Stop it!)
-			19: 20x (CPU may melt)
-			49: 50x (Abandon all hope!!!)
+			11: Game-CA-Coop-Option-12xStop
+			19: Game-CA-Coop-Option-20xCpu
+			49: Game-CA-Coop-Option-50xHope
 		Default: 0
 		DisplayOrder: 1000
 
 	ScriptLobbyDropdown@prmp:
 		ID: prmp
-		Label: Duplicate Enemy Produced Units
-		Description: Copies any ground combat units the enemy AI produces.\n\nThis raises the difficulty significantly and should be used with care.
+		Label: Game-CA-Coop-EnemyProdDupe-Label
+		Description: Game-CA-Coop-EnemyProdDupe-Description
 		Values:
-			999: x Player Count
-			0: 1x (Off)
+			999: Game-CA-Coop-Option-PlayerCount
+			0: Game-CA-Coop-Option-1xOff
 			1: 2x
 			2: 3x
 			3: 4x
 			4: 5x
-			5: 6x (Shouldn't go higher)
+			5: Game-CA-Coop-Option-6xHigh
 			6: 7x
 			7: 8x
 			8: 9x
 			9: 10x
 			10: 11x
-			11: 12x (Stop it!)
-			19: 20x (CPU may melt)
-			39: 50x (Abandon all hope!!!)
+			11: Game-CA-Coop-Option-12xStop
+			19: Game-CA-Coop-Option-20xCpu
+			39: Game-CA-Coop-Option-50xHope
 		Default: 0
 		DisplayOrder: 1000
 
 	ScriptLobbyDropdown@pfollow:
 		ID: pfollow
-		Label: Produced Duplicates Follow
-		Description: Odds that a duplicated produced unit will follow the unit they are copied from and go hunting when it dies.\n\nLeads to bigger attack waves.\n\nFollowers will also switch to hunt mode after a while to prevent clogging up production areas.
+		Label: Game-CA-Coop-ProdDupeFollow-Label
+		Description: Game-CA-Coop-ProdDupeFollow-Description
 		Values:
-			0: 0 (Will never happen)
+			0: Game-CA-Coop-Option-Never
 			1: 1
 			2: 2
 			3: 3
@@ -138,10 +138,10 @@ World:
 
 	ScriptLobbyDropdown@phunt:
 		ID: phunt
-		Label: Produced Duplicates Hunt
-		Description: Odds that a duplicated produced unit will immediately attack the players.
+		Label: Game-CA-Coop-ProdDupeHunt-Label
+		Description: Game-CA-Coop-ProdDupeHunt-Description
 		Values:
-			0: 0 (Will never happen)
+			0: Game-CA-Coop-Option-Never
 			1: 1
 			2: 2
 			3: 3
@@ -152,10 +152,10 @@ World:
 
 	ScriptLobbyDropdown@pwander:
 		ID: pwander
-		Label: Produced Duplicates Wander
-		Description: Odds that a duplicated produced unit will roam around the map randomly.\n\nResults in unpredictable attack directions and random enemies at unexpected locations.
+		Label: Game-CA-Coop-ProdDupeWander-Label
+		Description: Game-CA-Coop-ProdDupeWander-Description
 		Values:
-			0: 0 (Will never happen)
+			0: Game-CA-Coop-Option-Never
 			1: 1
 			2: 2
 			3: 3
@@ -166,10 +166,10 @@ World:
 
 	ScriptLobbyDropdown@pidle:
 		ID: pidle
-		Label: Produced Duplicates Idle
-		Description: Odds that a duplicated produced unit will just stand around and will only move\n   and attack when enemies get near them or they are attacked.\n\nThis results in bases full of enemies.\n\nThis value will default to 1 if all other values are 0.
+		Label: Game-CA-Coop-ProdDupeIdle-Label
+		Description: Game-CA-Coop-ProdDupeIdle-Description
 		Values:
-			0: 0 (Will never happen)
+			0: Game-CA-Coop-Option-Never
 			1: 1
 			2: 2
 			3: 3
@@ -180,10 +180,10 @@ World:
 
 	ScriptLobbyDropdown@sfollow:
 		ID: sfollow
-		Label: Starter Duplicates Follow
-		Description: Odds that a duplicated starting unit will follow the unit they are copied from, and go hunting when it dies.\n\nResults in bigger garrisons and patrols.
+		Label: Game-CA-Coop-StartDupeFollow-Label
+		Description: Game-CA-Coop-StartDupeFollow-Description
 		Values:
-			0: 0 (Will never happen)
+			0: Game-CA-Coop-Option-Never
 			1: 1
 			2: 2
 			3: 3
@@ -194,10 +194,10 @@ World:
 
 	ScriptLobbyDropdown@shunt:
 		ID: shunt
-		Label: Starter Duplicates Hunt
-		Description: Odds that a duplicated starting unit will immediately go and attack the players.\n\nCan lead to being rushed in the early game.
+		Label: Game-CA-Coop-StartDupeHunt-Label
+		Description: Game-CA-Coop-StartDupeHunt-Description
 		Values:
-			0: 0 (Will never happen)
+			0: Game-CA-Coop-Option-Never
 			1: 1
 			2: 2
 			3: 3
@@ -208,10 +208,10 @@ World:
 
 	ScriptLobbyDropdown@swander:
 		ID: swander
-		Label: Starter Duplicates Wander
-		Description: Odds that a duplicated starting unit will roam around the map randomly.\n\nResults in unpredictable attack directions and random enemies at unexpected locations.
+		Label: Game-CA-Coop-StartDupeWander-Label
+		Description: Game-CA-Coop-StartDupeWander-Description
 		Values:
-			0: 0 (Will never happen)
+			0: Game-CA-Coop-Option-Never
 			1: 1
 			2: 2
 			3: 3
@@ -222,10 +222,10 @@ World:
 
 	ScriptLobbyDropdown@sidle:
 		ID: sidle
-		Label: Starter Duplicates Idle
-		Description: Odds that a duplicated starting unit will just stand around and will only move\n   and attack when enemies get near them or they are attacked.\n\nThis results in bases full of enemies.\n\nThis value will default to 1 if all other values are 0.
+		Label: Game-CA-Coop-StartDupeIdle-Label
+		Description: Game-CA-Coop-StartDupeIdle-Description
 		Values:
-			0: 0 (Will never happen)
+			0: Game-CA-Coop-Option-Never
 			1: 1
 			2: 2
 			3: 3
@@ -236,24 +236,24 @@ World:
 
 	ScriptLobbyDropdown@multiplyaircraft:
 		ID: multiplyaircraft
-		Label: Also Duplicate Aircraft
-		Description: EXPERIMENTAL\n\nInclude aircraft in the unit duplication.\n\nThe AI may have problems resupplying them all.
+		Label: Game-CA-Coop-MultiplyAircraft-Label
+		Description: Game-CA-Coop-MultiplyAircraft-Description
 		Values:
-			domulti: On (Multiply)
-			dontmulti: Off (Don't multiply)
+			domulti: Game-CA-Coop-Option-OnMultiply
+			dontmulti: Game-CA-Coop-Option-OffNoMultiply
 		Default: dontmulti
 		DisplayOrder: 1000
 
 	ScriptLobbyDropdown@oremines:
 		ID: oremines
-		Label: Resource Spawners
-		Description: Adjustements to resource spawners on the map.\n\n- No change: Resource spawners are unchanged\n- Additional: Adds a mine or blossom tree to every field that has none. Amount varies from map to map.\n- Upgrade: All ore mines become gem mines, all green blossom trees become blue blossom trees.\n- Add & Upgrade: Adds spawners and upgrades all of them\n- Delete All: Remove all spawners. Warning: All resources are finite now. This can make some missions\n     extremely difficult or impossible without near-perfect execution.
+		Label: Game-CA-Coop-OreMines-Label
+		Description: Game-CA-Coop-OreMines-Description
 		Values:
-			oreoff: No Change
-			oreon: Additional
-			oreupgrade: Upgrade
-			oreonupgrade: Add & Upgrade
-			orefinite: Delete All (Hardcore)
+			oreoff: Game-CA-Coop-Option-NoChange
+			oreon: Game-CA-Coop-Option-Additional
+			oreupgrade: Game-CA-Coop-Option-Upgrade
+			oreonupgrade: Game-CA-Coop-Option-AddUpgrade
+			orefinite: Game-CA-Coop-Option-DeleteAll
 		Default: oreoff
 		DisplayOrder: 1000
 
@@ -285,9 +285,9 @@ REALREFINERY:
 	AlwaysVisible:
 	Interactable:
 	Tooltip:
-		Name: Refinery
+		Name: Actor-REALREFINERY-Name
 	Buildable:
-		Description: Refinery
+		Description: Actor-REALREFINERY-Description
 
 PROC:
 	ProvidesPrerequisite@HasRealRefinery:

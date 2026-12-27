@@ -23,14 +23,11 @@ namespace OpenRA.Mods.CA.Widgets
 {
 	public class SupportPowerTimerCAWidget : Widget
 	{
-		[FluentReference("support-power")]
-		const string NameFormat = "support-power-timer-name";
+		const string NameFormat = "Chrome-SupportPowerTimer-NameFormat";
 
-		[FluentReference]
-		const string EnemyHeading = "support-power-timer-enemy";
+		const string EnemyHeading = "Chrome-SupportPowerTimer-EnemyHeading";
 
-		[FluentReference]
-		const string AlliedHeading = "support-power-timer-allied";
+		const string AlliedHeading = "Chrome-SupportPowerTimer-AlliedHeading";
 
 		const int HeaderHeight = 26;
 		const int CategorySpacing = 10;
@@ -94,7 +91,7 @@ namespace OpenRA.Mods.CA.Widgets
 					continue;
 
 				var time = WidgetUtils.FormatTime(power.RemainingTicks, false, self.World.Timestep);
-				var name = FluentProvider.GetMessage(NameFormat, "support-power", power.Name);
+				var name = Game.Translate(NameFormat, "support-power", power.Name);
 
 				if (Superweapons.Contains(power.Info.Name))
 					name = $"★ {name}";
@@ -125,7 +122,7 @@ namespace OpenRA.Mods.CA.Widgets
 			if (texts.Count == 0)
 				return;
 
-			var heading = FluentProvider.GetMessage(headingKey);
+			var heading = Game.Translate(headingKey);
 			var icon = getIcon.Update(expanded ? "down" : "right");
 			WidgetUtils.DrawSprite(icon, new int2(RenderOrigin.X, RenderOrigin.Y + y + 7));
 

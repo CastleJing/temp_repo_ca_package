@@ -29,6 +29,9 @@ namespace OpenRA.Mods.CA.Traits
 
 	public class CampaignProgressTracker : INotifyWinStateChanged, IResolveOrder
 	{
+		// Category key stored in map.yaml Categories (localized display text is resolved via metadata json5).
+		public const string CampaignCategoryKey = "Map-Categories-Mission";
+
 		private const string encryptionKey = "b14ca5898a4e4133bbce2ea2315a1916";
 		private static string oldCampaignProgressFilePath = Path.Combine(Platform.SupportDir + "Logs", "ca-campaign.log");
 		private static string campaignProgressFilePath = Path.Combine(Platform.SupportDir + "Logs", "ca-progress.log");
@@ -45,10 +48,10 @@ namespace OpenRA.Mods.CA.Traits
 			if (player.World.Players.Count(p => p.Playable) > 1)
 				return;
 
-			if (!player.World.Map.Categories.Contains("Campaign"))
+			if (!player.World.Map.Categories.Contains(CampaignCategoryKey))
 				return;
 
-			var missionTitle = GetMapTitleWithoutNumber(player.World.Map.Title);
+			var missionUid = player.World.Map.Uid;
 			var worldActor = player.World.WorldActor;
 			var difficulty = worldActor.TraitsImplementing<ScriptLobbyDropdown>()
 				.FirstOrDefault(sld => sld.Info.ID == "difficulty");
@@ -65,7 +68,7 @@ namespace OpenRA.Mods.CA.Traits
 			bool? respawnEnabled = respawnDropdown != null ? respawnDropdown.Value == "enabled" : null;
 
 			var campaignProgress = GetCampaignProgress();
-			campaignProgress.TryGetValue(missionTitle, out var existingMissionResult);
+			campaignProgress.TryGetValue(missionUid, out var existingMissionResult);
 
 			if (existingMissionResult != null)
 			{
@@ -96,13 +99,13 @@ namespace OpenRA.Mods.CA.Traits
 					return;
 			}
 
-			var speed = FluentProvider.GetMessage(player.World.GameSpeed.Name);
+			var speed = Game.Translate(player.World.GameSpeed.Name);
 
-			campaignProgress[missionTitle] = new MissionVictoryResult()
+			campaignProgress[missionUid] = new MissionVictoryResult()
 			{
 				Uid = player.World.Map.Uid,
 				Version = Game.ModData.Manifest.Metadata.Version,
-				MissionTitle = missionTitle,
+				MissionTitle = GetMapTitleWithoutNumber(player.World.Map.Title),
 				Difficulty = difficulty?.Value,
 				Time = WidgetUtils.FormatTime(player.World.WorldTick, player.World.Timestep),
 				Ticks = player.World.WorldTick,
@@ -166,7 +169,7 @@ namespace OpenRA.Mods.CA.Traits
 			var nextMission = modData.MapCache
 				.FirstOrDefault(p => p.Status == MapStatus.Available
 					&& Path.GetFileName(p.Package.Name) == nextMissionId
-					&& p.Categories.Contains("Campaign"));
+					&& p.Categories.Contains(CampaignCategoryKey));
 
 			return nextMission?.Uid;
 		}
@@ -219,6 +222,19 @@ namespace OpenRA.Mods.CA.Traits
 					// do nothing
 				}
 			}
+
+			// Migrate old title-based keys to UID-based keys
+			var migrated = false;
+			foreach (var kv in campaignProgress.ToList())
+			{
+				if (!string.IsNullOrEmpty(kv.Value.Uid) && kv.Key != kv.Value.Uid)
+				{
+					campaignProgress[kv.Value.Uid] = kv.Value;
+					migrated = true;
+				}
+			}
+			if (migrated)
+				SaveCampaignProgress(campaignProgress);
 
 			return campaignProgress;
 		}

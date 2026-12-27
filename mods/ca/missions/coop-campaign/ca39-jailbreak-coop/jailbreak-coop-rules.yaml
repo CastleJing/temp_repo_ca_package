@@ -2,5 +2,7 @@ World:
 	LuaScript:
 		Scripts: campaign.lua, coop.lua, ca|missions/main-campaign/ca39-jailbreak/jailbreak.lua, jailbreak-coop.lua
 	LobbyMissionInfo@InitialObjectives:
-		Prefix: Initial Objectives
-		Text: • Clear a path for reinforcements.\n• Locate and capture the Allied prison to free Yuri.
+		Prefix: Map-Coop-Objectives-Prefix
+		Text: Map-Coop-Objectives-Text
+
+

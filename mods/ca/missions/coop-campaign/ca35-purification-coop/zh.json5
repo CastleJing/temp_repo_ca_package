@@ -1,0 +1,20 @@
+{
+  "Lua-purification-await-the-purification": "等待泰伯利亚净化波...",
+  "Lua-purification-bring-the-device": "为泰伯利亚还原装置充能，确保它恢复运转",
+  "Lua-purification-commander-we-must": "指挥官，我们必须尽快为泰伯利亚还原装置充能！运送泰伯利亚晶体的效率太低了，因此液态的泰伯利亚是我们唯一的选择。我们已经建立了一座泰伯利亚液化设施，决不能让它陷落！随后，将液化完毕的泰伯利亚灌装进货运罐车，并将它运送到地洞洞口。",
+  "Lua-purification-eliminate-any-hostile": "肃清本区域所有仍与我们敌对的思金势力",
+  "Lua-purification-liquid-tiberium-shipment": "液态泰伯利亚已送达",
+  "Lua-purification-liquid-tiberium-shipment2": "新一批液态泰伯利亚已生产完毕",
+  "Lua-purification-liquid-tiberium-transfer": "液态泰伯利亚已装车完毕",
+  "Lua-purification-move-a-tanker": "将货运罐车移动到液化设施附近，液泰装车完毕后，将货运罐车护送到东北方的地洞洞口。",
+  "Lua-purification-no-liquid-tiberium": "当前没有等待装车的液态泰伯利亚...",
+  "Lua-purification-no-liquid-tiberium2": "货运罐车没有装载可供卸货的液态泰伯利亚...",
+  "Lua-purification-protect-liquid-tiberium": "不惜一切代价保护泰伯利亚液化设施",
+  "Lua-purification-well-done-commander": "干得好，指挥官！泰伯利亚还原装置已经充能完毕！很快，净化能量就会向外扩散。不过，思金人到底会为自己的自由而反抗尊王，还是在这种滔天背叛被彻底揭露后，仍选择龟缩在无边际的奴役之中？",
+  "Lua-purification-shipments-progress": "泰伯利亚还原装置的充能进度：{0}/5 - 距离下一批液泰生产完毕还有：{1}",
+  "Lua-purification-speaker-kane": "凯恩",
+  "Actor-LiquidTiberiumProcessingPlant-Name": "液态泰伯利亚加工厂",
+  "Actor-LiquidTiberiumTanker-Name": "液态泰伯利亚罐车",
+  "Actor-LiquidTiberiumTanker-Description": "用于运送液态泰伯利亚的罐车",
+  "Actor-LiquidTiberiumTanker-Weaknesses": "• 几乎没有防御能力\n• 满载时极度危险"
+}

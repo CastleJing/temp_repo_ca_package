@@ -19,6 +19,7 @@ using OpenRA.Mods.Common.FileSystem;
 using OpenRA.Mods.Common.Widgets;
 using OpenRA.Mods.Common.Widgets.Logic;
 using OpenRA.Network;
+using OpenRA.Primitives;
 using OpenRA.Support;
 using OpenRA.Widgets;
 
@@ -26,17 +27,14 @@ namespace OpenRA.Mods.CA.Widgets.Logic
 {
 	public class MainMenuLogicCA : ChromeLogic
 	{
-		[FluentReference]
-		const string LoadingNews = "label-loading-news";
+		
+		const string LoadingNews = "Game-MainMenuLogic-NewsStatus-Loading";
 
-		[FluentReference("message")]
-		const string NewsRetrivalFailed = "label-news-retrieval-failed";
+		const string NewsRetrivalFailed = "Game-MainMenuLogic-NewsStatus-FailedToRetrieve";
 
-		[FluentReference("message")]
-		const string NewsParsingFailed = "label-news-parsing-failed";
+		const string NewsParsingFailed = "Game-MainMenuLogic-NewsStatus-FailedToParse";
 
-		[FluentReference("author", "datetime")]
-		const string AuthorDateTime = "label-author-datetime";
+		const string AuthorDateTime = "Game-MainMenuLogic-AuthorDateTime";
 
 		protected enum MenuType { Main, Singleplayer, Extras, MapEditor, StartupPrompts, None }
 
@@ -236,7 +234,7 @@ namespace OpenRA.Mods.CA.Widgets.Logic
 				maxNewsHeight = newsPanel.Bounds.Height;
 
 				newsStatus = newsPanel.Get<LabelWidget>("NEWS_STATUS");
-				SetNewsStatus(FluentProvider.GetMessage(LoadingNews));
+				SetNewsStatus(() => Game.Translate(LoadingNews));
 			}
 
 			Game.OnRemoteDirectConnect += OnRemoteDirectConnect;
@@ -338,7 +336,7 @@ namespace OpenRA.Mods.CA.Widgets.Logic
 							catch (Exception e)
 							{
 								Game.RunAfterTick(() => // run on the main thread
-									SetNewsStatus(FluentProvider.GetMessage(NewsRetrivalFailed, "message", e.Message)));
+									SetNewsStatus(() => Game.Translate(NewsRetrivalFailed, "message", e.Message)));
 							}
 						});
 					}
@@ -380,6 +378,15 @@ namespace OpenRA.Mods.CA.Widgets.Logic
 			newsStatus.GetText = () => message;
 		}
 
+		/// <summary>Status text produced on demand, so that it follows UI language changes.</summary>
+		void SetNewsStatus(Func<string> getMessage)
+		{
+			var cache = new CachedTransform<string, string>(
+				message => WidgetUtils.WrapText(message, newsStatus.Bounds.Width, Game.Renderer.Fonts[newsStatus.Font]));
+
+			newsStatus.GetText = () => cache.Update(getMessage());
+		}
+
 		sealed class NewsItem
 		{
 			public string Title;
@@ -409,7 +416,7 @@ namespace OpenRA.Mods.CA.Widgets.Logic
 			}
 			catch (Exception ex)
 			{
-				SetNewsStatus(FluentProvider.GetMessage(NewsParsingFailed, "message", ex.Message));
+				SetNewsStatus(() => Game.Translate(NewsParsingFailed, "message", ex.Message));
 			}
 
 			return null;
@@ -428,11 +435,9 @@ namespace OpenRA.Mods.CA.Widgets.Logic
 				titleLabel.GetText = () => item.Title;
 
 				var authorDateTimeLabel = newsItem.Get<LabelWidget>("AUTHOR_DATETIME");
-				var authorDateTime = FluentProvider.GetMessage(AuthorDateTime,
+				authorDateTimeLabel.GetText = () => Game.Translate(AuthorDateTime,
 					"author", item.Author,
 					"datetime", item.DateTime.ToLocalTime().ToString(CultureInfo.CurrentCulture));
-
-				authorDateTimeLabel.GetText = () => authorDateTime;
 
 				var contentLabel = newsItem.Get<LabelWidget>("CONTENT");
 				var content = item.Content.Replace("\\n", "\n");

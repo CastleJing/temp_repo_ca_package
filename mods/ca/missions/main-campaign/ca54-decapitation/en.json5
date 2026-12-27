@@ -1,0 +1,16 @@
+{
+	"Lua-decapitation-destroy-spires": "Destroy all Overlord spires.",
+	"Lua-decapitation-overlord-my-will": "My will is eternal! As will be your suffering!",
+	"Lua-decapitation-speaker-scrin-overlord": "Scrin Overlord",
+	"Lua-decapitation-overlord-destruction": "The total destruction of your treacherous kind is at hand! The rebellion will burn!",
+	"Lua-decapitation-overlord-traitors": "Traitors, meet your end!",
+	"Lua-decapitation-destroy-flagship": "Destroy the Overlord's flagship.",
+	"Lua-decapitation-vanquisher-warning": "The Overlord is protecting the spires with his flagship, the Vanquisher. In turn, the spires are acting as shield batteries and recall nodes for the battleship. Destroy all the spires, then you will be able to eliminate the Vanquisher.",
+	"Lua-decapitation-overlord-wrath": "Feel my wrath!",
+	"Lua-decapitation-overlord-earth-will-fall": "Earth will fall!",
+	"Lua-decapitation-spires-meteors": "The Overlord's spires are pulling down Tiberium meteors with increasing frequency. We must destroy the spires before we are overwhelmed.",
+	"Lua-decapitation-destroy-flagship-missiontext": "Destroy the Overlord's flagship",
+	"Lua-decapitation-spires-remaining": "Spires remaining: {0}",
+	"Lua-decapitation-meteor-intensity": " -- Meteor intensity level: {0}",
+	"Lua-decapitation-reinforcements-arrived": "Reinforcements have arrived."
+}

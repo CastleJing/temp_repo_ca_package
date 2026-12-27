@@ -4,7 +4,7 @@ mebld1a:
 		Footprint: x
 		Dimensions: 1,1
 	Tooltip:
-		Name: Civilian Building
+		Name: Actor-^CivBuilding-Name
 	RevealsShroud:
 		Range: 10c0
 	HitShape:
@@ -15,7 +15,7 @@ mebld1b:
 		Footprint: x
 		Dimensions: 1,1
 	Tooltip:
-		Name: Civilian Building
+		Name: Actor-^CivBuilding-Name
 	RevealsShroud:
 		Range: 10c0
 	HitShape:
@@ -26,7 +26,7 @@ mebld2:
 		Footprint: xx
 		Dimensions: 2,1
 	Tooltip:
-		Name: Civilian Building
+		Name: Actor-^CivBuilding-Name
 	RevealsShroud:
 		Range: 10c0
 	HitShape:
@@ -37,7 +37,7 @@ mebld3a:
 		Footprint: x
 		Dimensions: 1,1
 	Tooltip:
-		Name: Civilian Building
+		Name: Actor-^CivBuilding-Name
 	RevealsShroud:
 		Range: 10c0
 	HitShape:
@@ -48,7 +48,7 @@ mebld3b:
 		Footprint: xx
 		Dimensions: 2,1
 	Tooltip:
-		Name: Civilian Building
+		Name: Actor-^CivBuilding-Name
 	RevealsShroud:
 		Range: 10c0
 	HitShape:
@@ -59,7 +59,7 @@ mebld3c:
 		Footprint: xx
 		Dimensions: 2,1
 	Tooltip:
-		Name: Civilian Building
+		Name: Actor-^CivBuilding-Name
 	RevealsShroud:
 		Range: 10c0
 	HitShape:
@@ -81,7 +81,7 @@ mebld4a:
 		Footprint: xx
 		Dimensions: 2,1
 	Tooltip:
-		Name: Civilian Building
+		Name: Actor-^CivBuilding-Name
 	RevealsShroud:
 		Range: 10c0
 	HitShape:
@@ -92,7 +92,7 @@ mebld4b:
 		Footprint: xx
 		Dimensions: 2,1
 	Tooltip:
-		Name: Civilian Building
+		Name: Actor-^CivBuilding-Name
 	RevealsShroud:
 		Range: 10c0
 	HitShape:
@@ -103,7 +103,7 @@ mebld4c:
 		Footprint: x x
 		Dimensions: 1,2
 	Tooltip:
-		Name: Civilian Building
+		Name: Actor-^CivBuilding-Name
 	RevealsShroud:
 		Range: 10c0
 	HitShape:
@@ -114,7 +114,7 @@ mebld5a:
 		Footprint: x
 		Dimensions: 1,1
 	Tooltip:
-		Name: Civilian Building
+		Name: Actor-^CivBuilding-Name
 	RevealsShroud:
 		Range: 10c0
 	HitShape:
@@ -125,7 +125,7 @@ mebld5b:
 		Footprint: x
 		Dimensions: 1,1
 	Tooltip:
-		Name: Civilian Building
+		Name: Actor-^CivBuilding-Name
 	RevealsShroud:
 		Range: 10c0
 	HitShape:
@@ -136,7 +136,7 @@ mebld5c:
 		Footprint: x
 		Dimensions: 1,1
 	Tooltip:
-		Name: Civilian Building
+		Name: Actor-^CivBuilding-Name
 	RevealsShroud:
 		Range: 10c0
 	HitShape:
@@ -147,7 +147,7 @@ mebld5d:
 		Footprint: x
 		Dimensions: 1,1
 	Tooltip:
-		Name: Civilian Building
+		Name: Actor-^CivBuilding-Name
 	RevealsShroud:
 		Range: 10c0
 	HitShape:
@@ -158,7 +158,7 @@ mebld5e:
 		Footprint: x
 		Dimensions: 1,1
 	Tooltip:
-		Name: Civilian Building
+		Name: Actor-^CivBuilding-Name
 	RevealsShroud:
 		Range: 10c0
 	HitShape:
@@ -169,7 +169,7 @@ mebld6:
 		Footprint: xx xx
 		Dimensions: 2,2
 	Tooltip:
-		Name: Civilian Building
+		Name: Actor-^CivBuilding-Name
 	RevealsShroud:
 		Range: 10c0
 	HitShape:
@@ -180,7 +180,7 @@ terroristhouse:
 		Footprint: xx xx
 		Dimensions: 2,2
 	Tooltip:
-		Name: Civilian Building
+		Name: Actor-^CivBuilding-Name
 	RevealsShroud:
 		Range: 10c0
 	RenderSprites:

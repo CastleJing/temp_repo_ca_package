@@ -19,16 +19,16 @@ World:
 	LuaScript:
 		Scripts: campaign.lua, subjugation.lua
 	MissionData:
-		Briefing: We have located the one known as Yuri. Cloistered and protected by his cybernetic and genetically engineered slaves, he has been using an enriched form of ichor to empower his already considerable psionic powers.\n\nHe must be stopped, but kept alive so that we may learn more of his experiments.\n\nWe believe the enriched ichor will be similarly effective at increasing the power of our Masterminds. To test this theory, capture Yuri's enrichment facilities. The enriched ichor will be consumed by the Mastermind who will then be capable of protecting your other units against Yuri's influence.\n\nOnce all of the available enriched ichor has been consumed, use whatever forces you have remaining, along with any you have enslaved, to assault and capture Yuri's command center.
+		Briefing: Map-Briefing
 	MapOptions:
 		ShortGameCheckboxEnabled: False
 	ScriptLobbyDropdown@RESPAWN:
 		ID: respawn
-		Label: Respawns
-		Description: Enable/disable respawning on death
+		Label: Game-CA-Dropdown-Respawns-Label
+		Description: Game-CA-Dropdown-Respawns-Description
 		Values:
-			enabled: Enabled
-			disabled: Disabled
+			enabled: Map-Respawn-enabled
+			disabled: Map-Respawn-disabled
 		Default: disabled
 		DisplayOrder: 999
 	MusicPlaylist:
@@ -87,7 +87,7 @@ MAST:
 		TargetActors: bio, miss, truk
 		LifeTime: 125
 		ChargeInterval: 4500
-		Description: \nReveals high concentrations of Tiberium.
+		Description: Actor-TiberiumScan-Description
 	ProximityExternalCondition@MCPROTECTION:
 		RequiresCondition: rank-elite
 		Condition: mc-protection
@@ -136,7 +136,7 @@ camera.resourcescan:
 MISS.CAMPAIGN:
 	Inherits@AUTOTARGET: ^AutoTargetAll
 	Tooltip:
-		Name: Yuri's Command Center
+		Name: Actor-YurisCommandCenter-Name
 	WithRangeCircle@0:
 		Type: Psi
 		Visible: Always
@@ -199,7 +199,7 @@ MISS.CAMPAIGN:
 
 BIO:
 	Tooltip:
-		Name: Tiberium Enrichment Facility
+		Name: Actor-TiberiumEnrichmentFacility-Name
 	Health:
 		HP: 120000
 	-ProvidesPrerequisite@mortar:

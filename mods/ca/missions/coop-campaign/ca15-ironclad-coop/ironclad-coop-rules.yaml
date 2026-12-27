@@ -7,5 +7,6 @@ World:
 		Default: 1
 		Locked: True
 	LobbyMissionInfo@InitialObjectives:
-		Prefix: Initial Objectives
-		Text: • Restore power and break the siege.\n• Destroy all Allied & GDI forces.
+		Prefix: Map-Coop-Objectives-Prefix
+		Text: Map-Coop-Objectives-Text
+

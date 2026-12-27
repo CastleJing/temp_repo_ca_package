@@ -2,5 +2,7 @@ World:
 	LuaScript:
 		Scripts: campaign.lua, coop.lua, ca|missions/main-campaign/ca12-supremacy/supremacy.lua, supremacy-coop.lua
 	LobbyMissionInfo@InitialObjectives:
-		Prefix: Initial Objectives
-		Text: • Secure one of the two Nod bases.\n• Destroy GDI presence in the area.
+		Prefix: Map-Coop-Objectives-Prefix
+		Text: Map-Coop-Objectives-Text
+
+

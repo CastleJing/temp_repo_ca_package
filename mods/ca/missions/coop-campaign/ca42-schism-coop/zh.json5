@@ -1,0 +1,18 @@
+{
+  "Lua-schism-defend-the-purification": "不惜一切代价保护泰伯利亚还原装置",
+  "Lua-schism-impossible-these-scrin": "这... 这不可能！这些思金人并非... 决不能让还原装置被破坏！",
+  "Lua-schism-purifier-teleportation-in": "保护还原装置倒计时：{0}",
+  "Lua-schism-reinforcements-have-arrived": "我方援军已抵达",
+  "Lua-schism-stop-this-madness": "快停下你这疯狂的举动！你根本不知道你要面对的是什么... 你会为我们所有人带来终结...",
+  "Lua-schism-the-iron-curtain": "为保护终结者三足机甲免受净化能量的干扰，我们的铁幕必须有充足的电力供应且时刻保持运转！",
+  "Lua-schism-use-the-exterminator": "使用歼灭者三足机甲占领泰伯利亚还原装置",
+  "Lua-schism-your-foolish-quest": "你那的愚蠢任务到此为止了，凯恩... 而你的脑袋，尊王是要定了...",
+  "Lua-schism-purification-wave": "净化能量袭来倒计时：{0}",
+  "Lua-schism-purification-wave-ic-failure": "净化能量袭来倒计时：{0} - 铁幕故障倒计时：{1}",
+  "Lua-schism-purification-wave-ic-destroyed": "净化能量袭来倒计时：{0} - 铁幕已被摧毁...",
+  "Lua-schism-speaker-kane": "凯恩",
+  "Lua-schism-speaker-premier-cherdenko": "查丹科总理",
+  "Lua-schism-speaker-scrin-overlord": "思金尊王",
+  "Actor-ExterminatorTripod-Attributes": "• 可以辗轧混凝土围墙\n• 瞄准还原装置以完成任务目标",
+  "Actor-PurifiedTiberium-Name": "纯净的泰伯利亚"
+}

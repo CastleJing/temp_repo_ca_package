@@ -1,0 +1,34 @@
+# Merged into mod.yaml by the engine (see Manifest). Defines UI language list, JSON5 tables, optional localization packages, and fonts.
+LocalizationPackage:
+	en:
+		common|languages/en
+	zh:
+		common|languages/zh
+
+GlyphPrecache:
+	en: common|languages/en/glyph-precache.txt
+	zh: common|languages/zh/glyph-precache.txt
+
+Translations: en, zh
+	ca|languages/ui-game-en.json5:
+	ca|languages/ui-game-zh.json5:
+	ca|languages/ui-notification-en.json5:
+	ca|languages/ui-notification-zh.json5:
+	ca|languages/ui-actor-en.json5:
+	ca|languages/ui-actor-zh.json5:
+	ca|languages/actors-units-en.json5:
+	ca|languages/actors-units-zh.json5:
+	ca|languages/actors-encyclopedia-en.json5:
+	ca|languages/actors-encyclopedia-zh.json5:
+	ca|languages/actors-supportpower-en.json5:
+	ca|languages/actors-supportpower-zh.json5:
+	ca|languages/actors-systems-en.json5:
+	ca|languages/actors-systems-zh.json5:
+	common|languages/en.json5:
+	common|languages/zh.json5:
+
+# Per-language UI font definitions (see engine: Manifest.LanguageFontPaths, Renderer language font cache).
+# Startup: loads fonts for current language and English; settings language switch preloads target set then activates.
+LanguageFonts:
+	en: ca|fonts/en.yaml
+	zh: ca|fonts/zh.yaml

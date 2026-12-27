@@ -9,6 +9,10 @@
 # to compile using system libraries for native dependencies, run:
 #   make [RUNTIME=net6] TARGETPLATFORM=unix-generic
 #
+# after compiling, native/linux-x64/SDL2.so replaces the SDL2 shipped by the
+# upstream OpenRA-SDL2-CS bindings (which lacks the ibus/fcitx D-Bus backends,
+# so input methods cannot deliver text). See apply-sdl2-ime.sh / native/README.md
+#
 # to remove the files created by compiling, run:
 #   make clean
 #
@@ -152,6 +156,7 @@ endif
 else
 	@find . -maxdepth 1 -name '*.sln' -exec $(DOTNET) build -c ${CONFIGURATION} -p:TargetPlatform=$(TARGETPLATFORM) \;
 endif
+	@./apply-sdl2-ime.sh
 
 clean: engine
 ifneq ("$(MOD_SOLUTION_FILES)","")

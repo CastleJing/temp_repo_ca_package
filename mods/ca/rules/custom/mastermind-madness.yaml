@@ -1,9 +1,9 @@
 World:
 	MissionData:
-		Briefing: ================\n\n- Each player starts with a single Mastermind (mind control unit that can control up to 3 units at a time).\n-------------------------\n- Random neutral units are spawned across the map (indestructible until controlled).\n-------------------------\n- Deploy (F) Mastermind for limited duration cloak.\n-------------------------\n- Objective is to kill all enemy Masterminds.\n\n================\n
+		Briefing: Game-CA-Map-MastermindMadness-Briefing
 	StartingUnits@mastonly:
 		Class: none
-		ClassName: Mastermind
+		ClassName: Game-CA-StartingUnits-Mastermind-Name
 		BaseActor: mast
 		Factions: allies, england, france, germany, usa, soviet, russia, ukraine, iraq, yuri, gdi, talon, zocom, eagle, arc, nod, blackh, marked, legion, shadow, scrin, reaper, traveler, harbinger, collector
 	-StartingUnits@mcvonly:
@@ -70,7 +70,7 @@ Player:
 		Default: global.singlequeue
 		Visible: False
 		Values:
-			global.singlequeue: options-queuetype.singlequeue
+			global.singlequeue: Actor-Player-QueueType_singlequeue-Name
 
 ^IndestructibleWhenNeutral:
 	GrantConditionIfOwnerIsNeutral@NEUTRAL:
@@ -180,7 +180,7 @@ RNDV:
 	Inherits@1: ^1x1Shape
 	Interactable:
 	EditorOnlyTooltip:
-		Name: (random vehicle)
+		Name: Actor-RNDV-Name
 	AlwaysVisible:
 	Mobile:
 		Locomotor: wheeled

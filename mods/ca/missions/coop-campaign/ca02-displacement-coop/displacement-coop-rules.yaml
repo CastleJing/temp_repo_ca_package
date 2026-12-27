@@ -7,5 +7,7 @@ World:
 		Default: 1
 		Locked: True
 	LobbyMissionInfo@InitialObjectives:
-		Prefix: Initial Objectives
-		Text: • Clear a path for incoming convoys and protect them as they pass through.
+		Prefix: Map-Coop-Objectives-Prefix
+		Text: Map-Coop-Objectives-Text
+
+

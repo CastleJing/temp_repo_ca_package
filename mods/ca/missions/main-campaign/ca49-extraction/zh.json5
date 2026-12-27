@@ -1,0 +1,12 @@
+{
+	"Lua-extraction-gather-forces": "在时限前集结部队并与凯恩会合。",
+	"Lua-extraction-eliminate-either-base": "消灭思金或苏联基地中的任意一座。",
+	"Lua-extraction-kane-temple-survive": "凯恩的神庙必须存活。",
+	"Lua-extraction-reclaim-all-rebel-infrastructure": "收复所有反抗军基础设施。",
+	"Lua-extraction-find-all-nod-forces": "找到所有散落的Nod部队。",
+	"Lua-extraction-nod-units-located": "已发现Nod部队。",
+	"Lua-extraction-rebel-structures-reclaimed": "已收复反抗军建筑。",
+	"Lua-extraction-gather-forces-deadline": "在时限前集结部队并与凯恩会合：{0}",
+	"Lua-extraction-not-a-moment-too-soon": "来得正是时候，监督者。敌人正在逼近，我们必须突破南面的防线。",
+	"Lua-extraction-speaker-kane": "凯恩"
+}

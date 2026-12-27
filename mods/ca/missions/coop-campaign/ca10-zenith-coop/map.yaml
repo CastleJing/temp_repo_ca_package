@@ -2,9 +2,9 @@ MapFormat: 12
 
 RequiresMod: ca
 
-Title: 10: Zenith Co-op
+Title: Map-Title
 
-Author: Darkademic & Gandorques Hikla
+Author: Map-Author
 
 Tileset: SNOW
 
@@ -18,6 +18,9 @@ Categories: Co-op Mission
 
 LockPreview: True
 
+
+
+Translations: en.json5, metadata_en.json5, zh.json5, metadata_zh.json5
 Players:
 	PlayerReference@Neutral:
 		Name: Neutral

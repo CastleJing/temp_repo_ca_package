@@ -239,7 +239,12 @@ InitObjectives = function(player)
 				if p.GetObjectiveType(id) ~= "Primary" then
 					colour = HSLColor.Gray
 				end
-				Media.DisplayMessage(p.GetObjectiveDescription(id), "New " .. string.lower(p.GetObjectiveType(id)) .. " objective", colour)
+				local objType = p.GetObjectiveType(id)
+				local objTitle = UserInterface.GetFluentMessage("Notification-NewPrimaryObjective")
+				if objType ~= "Primary" then
+					objTitle = UserInterface.GetFluentMessage("Notification-NewSecondaryObjective")
+				end
+				Media.DisplayMessage(p.GetObjectiveDescription(id), objTitle, colour)
 			end)
 		end
 	end)
@@ -247,13 +252,13 @@ InitObjectives = function(player)
 	Trigger.OnObjectiveCompleted(player, function(p, id)
 		if p.IsLocalPlayer then
 			Media.PlaySoundNotification(player, "AlertBleep")
-			Media.DisplayMessage(p.GetObjectiveDescription(id), "Objective completed", HSLColor.LimeGreen)
+			Media.DisplayMessage(p.GetObjectiveDescription(id), UserInterface.GetFluentMessage("Notification-ObjectiveCompleted"), HSLColor.LimeGreen)
 		end
 	end)
 
 	Trigger.OnObjectiveFailed(player, function(p, id)
 		if p.IsLocalPlayer then
-			Media.DisplayMessage(p.GetObjectiveDescription(id), "Objective failed", HSLColor.Red)
+			Media.DisplayMessage(p.GetObjectiveDescription(id), UserInterface.GetFluentMessage("Notification-ObjectiveFailed"), HSLColor.Red)
 		end
 	end)
 
@@ -275,11 +280,11 @@ InitObjectives = function(player)
 end
 
 Notification = function(text)
-	Media.DisplayMessage(text, "Notification", HSLColor.FromHex("1E90FF"))
+	Media.DisplayMessage(text, "Notification-Mission", HSLColor.FromHex("1E90FF"))
 end
 
 Tip = function(text)
-	Media.DisplayMessage(text, "Tip", HSLColor.FromHex("29F3CF"))
+	Media.DisplayMessage(text, "Notification-Tip", HSLColor.FromHex("29F3CF"))
 end
 
 IsNormalOrAbove = function()

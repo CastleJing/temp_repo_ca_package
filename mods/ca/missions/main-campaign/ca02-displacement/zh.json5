@@ -1,0 +1,13 @@
+{
+  "Lua-displacement-clear-path": "为我方车队清理道路",
+  "Lua-displacement-protect-convoys-no-loss": "确保所有运输车安全通过此地",
+  "Lua-displacement-protect-convoys-limit": "不得损失超过 {0} 辆运输车",
+  "Lua-displacement-tip-resources": "附近资源有限，请探索地图以寻找额外的资金来源",
+  "Lua-displacement-convoy-all-survive": "保护我方车队，务必确保所有运输车安全通过此地",
+  "Lua-displacement-convoy-no-more": "保护车队，我方已无法承担更多损失",
+  "Lua-displacement-convoy-losses": "保护我方车队；已损失的运输车/运输车损耗上限：{0} / {1}",
+  "Lua-displacement-next-convoy": "下一批我方车队将在 {0} 后到达",
+  "Lua-displacement-convoy-approaching": "我方车队正在接近",
+  "Lua-displacement-awaiting-convoy": "等待下一批我方车队",
+  "Lua-displacement-destroy-scrin": "摧毁外星人的据点"
+}

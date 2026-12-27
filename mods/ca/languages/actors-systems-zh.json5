@@ -1,0 +1,13 @@
+{
+	"Actor-allegiance.upgrade-Name": "尊奉势力的专属科技升级",
+	"Actor-covenant.level1-Description": "圣约等级：1\n提升圣约等级：\n摧毁、占领或渗透任一敌方建筑\n摧毁任一基地车\n摧毁任一采矿车",
+	"Actor-covenant.level1-Name": "圣约等级：1",
+	"Actor-covenant.level2-Description": "圣约等级：2",
+	"Actor-covenant.level2-Name": "圣约等级：2",
+	"Actor-covenant.level3-Description": "圣约等级：3",
+	"Actor-covenant.level3-Name": "圣约等级：3",
+	"Actor-covenant.upgrade-Name": "宣誓圣约的专属科技升级",
+	"Actor-covenant.upgrade2-Name": "宣誓圣约的专属科技升级",
+	"Actor-doctrine.upgrade1-Name": "特化军种专属科技升级",
+	"Actor-doctrine.upgrade2-Name": "特化军种专属科技升级"
+}

@@ -313,8 +313,8 @@ WorldLoaded = function()
 	InitUSSR()
 	InitNod()
 
-    ObjectiveDestroySoviets = ScrinRebels.AddObjective("Destroy all Soviet forces.")
-	ObjectiveDestroyNoNodStructures = ScrinRebels.AddSecondaryObjective("Do not destroy any Nod structures.")
+    ObjectiveDestroySoviets = ScrinRebels.AddObjective("Lua-defiance-destroy-soviets")
+	ObjectiveDestroyNoNodStructures = ScrinRebels.AddSecondaryObjective("Lua-defiance-do-not-destroy-nod")
 
 	local nodStructures = Utils.Where(Nod.GetActors(), function(a) return a.HasProperty("StartBuildingRepairs") end)
 	Trigger.OnAnyKilled(nodStructures, function(self)
@@ -325,7 +325,7 @@ WorldLoaded = function()
 		if produced.Owner == USSR and produced.Type == "domi" then
 			MediaCA.PlaySound(MissionDir .. "/domispawn.aud", 2)
 			Trigger.AfterDelay(DateTime.Seconds(1), function()
-				Notification("Warning, powerful psionic signature detected.")
+				Notification("Lua-defiance-psionic-signature")
 				MediaCA.PlaySound(MissionDir .. "/s_psionic.aud", 2)
 				if IsHardOrBelow() then
 					Trigger.AfterDelay(DominatorRevealDelay[Difficulty], function()
@@ -341,7 +341,7 @@ WorldLoaded = function()
 				YuriDispleased = true
 				Trigger.OnKilled(produced, function(self, killer)
 					Trigger.AfterDelay(AdjustTimeForGameSpeed(DateTime.Seconds(3)), function()
-						Media.DisplayMessage("Your defiance is most displeasing.", "Yuri", HSLColor.FromHex("FF00BB"))
+						Media.DisplayMessage("Lua-defiance-yuri-taunt", "Lua-defiance-speaker-yuri", HSLColor.FromHex("FF00BB"))
 						MediaCA.PlaySound(MissionDir .. "/yuri_defiance.aud", 2)
 					end)
 				end)
@@ -350,7 +350,7 @@ WorldLoaded = function()
 	end)
 
 	Trigger.AfterDelay(AdjustTimeForGameSpeed(DateTime.Seconds(4)), function()
-		Media.DisplayMessage("Ah, new test subjects. The Scrin will make excellent slaves.", "Yuri", HSLColor.FromHex("FF00BB"))
+		Media.DisplayMessage("Lua-defiance-yuri-slaves", "Lua-defiance-speaker-yuri", HSLColor.FromHex("FF00BB"))
 		MediaCA.PlaySound(MissionDir .. "/yuri_testsubjects.aud", 2)
 	end)
 

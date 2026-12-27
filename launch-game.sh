@@ -45,6 +45,14 @@ if [ ! -f "${ENGINE_DIRECTORY}/bin/OpenRA.dll" ] || [ "$(cat "${ENGINE_DIRECTORY
 	exit 1
 fi
 
+# Make sure the engine uses the SDL2 build with ibus/fcitx D-Bus IME support.
+# A plain `dotnet build` (without `make`) restores the upstream copy shipped by
+# the SDL2 bindings package, which silently breaks input methods in-game.
+# See native/README.md
+if [ -x "${TEMPLATE_ROOT}/apply-sdl2-ime.sh" ]; then
+	"${TEMPLATE_ROOT}/apply-sdl2-ime.sh" --quiet || true
+fi
+
 if command -v mono >/dev/null 2>&1 && [ "$(grep -c .NETCoreApp,Version= ${ENGINE_DIRECTORY}/bin/OpenRA.dll)" = "0" ]; then
 	RUNTIME_LAUNCHER="mono --debug"
 else

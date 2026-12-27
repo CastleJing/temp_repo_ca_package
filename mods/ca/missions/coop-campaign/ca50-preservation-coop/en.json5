@@ -1,0 +1,10 @@
+{
+	"Lua-preservation-protect-temples": "Protect the Nod Temples until gateways are operational.",
+	"Lua-preservation-malefic-fleet-detected": "Warning, Malefic fleet detected, approaching from the south.",
+	"Lua-preservation-temple-under-attack": "A temple is under attack.",
+	"Lua-preservation-gateway-charge-progress": "Gateway charge progress: {0}%",
+	"Lua-preservation-charging": " (Charging)",
+	"Lua-preservation-not-charging": " (Not Charging)",
+	"Lua-preservation-charge-gateway-tip": "Use the Charge Gateway power to use resources to charge the three gateways.",
+	"Lua-preservation-coop-gateway-charge-time": "Gateway charge progress: {0}% - Time remaining: {1}"
+}

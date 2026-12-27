@@ -1,0 +1,15 @@
+{
+    "Lua-deliverance-tip-mechanic-ifv": "将机械师装入多功能步战车可将其变为维修车",
+    "Lua-deliverance-find-base": "找到被围攻的GDI基地",
+    "Lua-deliverance-commander-freed": "已救出GDI指挥官",
+    "Lua-deliverance-hold-position": "继续坚守阵地！我们需要牵制苏联，不让他们有机会追击GDI军官！",
+    "Lua-deliverance-hold-out": "坚守阵地，直到援军抵达",
+    "Lua-deliverance-signal-flare": "侦测到信号弹，援军即将抵达。按 {0} 查看位置",
+    "Lua-deliverance-hold-out-timer": "坚守阵地，直到援军抵达：{0}",
+    "Lua-deliverance-locate-commander": "确认GDI指挥官的位置",
+    "Lua-deliverance-reinforcements-arrived": "援军已抵达",
+    "Lua-deliverance-capture-prison": "占领监狱并救出GDI指挥官",
+    "Actor-Prison-Name": "监狱",
+    "Actor-Prison-Description": "关押战俘的地方",
+    "Actor-GDICommander-Name": "GDI指挥官"
+}

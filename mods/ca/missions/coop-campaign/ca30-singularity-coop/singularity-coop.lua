@@ -53,7 +53,7 @@ FlipSlaveFaction = function(player, killer)
 		if ScrinDefenseBuff1.IsDead and ScrinDefenseBuff2.IsDead then
 			InitHackers(HackersDelay[Difficulty])
 		end
-		Notification("Nod forces have been released from Scrin control.")
+		Notification("Lua-singularity-nod-forces-have")
 		MediaCA.PlaySound(MissionDir .. "/c_nodreleased.aud", 2)
 	elseif player == SovietSlaves then
 		SovietsFreed = true
@@ -61,7 +61,7 @@ FlipSlaveFaction = function(player, killer)
 		attackPath = { WestAttackNode1.Location, WormholeWP.Location }
 		InitAttackSquad(Squads.ScrinWest, Scrin)
 		InitMADTankAttack()
-		Notification("Soviet forces have been released from Scrin control.")
+		Notification("Lua-singularity-soviet-forces-have")
 		MediaCA.PlaySound(MissionDir .. "/c_sovietsreleased.aud", 2)
 	elseif player == AlliedSlaves then
 		AlliesFreed = true
@@ -69,7 +69,7 @@ FlipSlaveFaction = function(player, killer)
 		attackPath = { CenterAttackNode1.Location, WormholeWP.Location }
 		InitAttackSquad(Squads.ScrinCenter, Scrin)
 		InitChronoTanks()
-		Notification("Allied forces have been released from Scrin control.")
+		Notification("Lua-singularity-allied-forces-have")
 		MediaCA.PlaySound(MissionDir .. "/c_alliesreleased.aud", 2)
 	end
 

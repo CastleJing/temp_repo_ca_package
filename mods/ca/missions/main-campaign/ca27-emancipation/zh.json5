@@ -1,0 +1,22 @@
+{
+  "Lua-emancipation-a-mastermind-has": "已发现一名主宰",
+  "Lua-emancipation-avoid-killing-mind": "避免击杀被灵能控制的我方单位...",
+  "Lua-emancipation-destroy-the-remaining": "肃清该区域的思金势力",
+  "Lua-emancipation-drones-eg-guardian": "思金主宰无法灵能控制诸如遥控侦察车、微型无人机、全自动主战坦克、全自动猛犸坦克和机动电磁脉冲发射车这样的无人驾驶载具。",
+  "Lua-emancipation-eliminate-the-scrin": "彻底肃清该区域残余的思金势力",
+  "Lua-emancipation-eliminate-the-remaining": "在进攻思金基地前，击毙剩余的主宰",
+  "Lua-emancipation-gdi-airbase-located": "已寻获东南方的空军基地",
+  "Lua-emancipation-gdi-airbase-secured": "已重新夺回空军基地的控制权",
+  "Lua-emancipation-good-job-getting": "干得好！电磁脉冲飞弹塔已经重新上线！这东西肯定能派上大用场！",
+  "Lua-emancipation-kill-masterminds-to": "击毙各基地内的思金主宰以解除思金的灵能控制",
+  "Lua-emancipation-larger-drones-battle": "诸如全自动主战坦克、全自动猛犸坦克和机动电磁脉冲发射车这样的大型无人驾驶载具，必须有雷达或已部署的机动感应塔传递通讯信号才能正常运作。",
+  "Lua-emancipation-masterminds-are-also": "思金主宰的灵能控制对飞行器没有威胁。",
+  "Lua-emancipation-the-first-gdi": "已帮助一座基地脱离思金的灵能控制",
+  "Lua-emancipation-the-next-gdi": "下一座基地位于东北方",
+  "Lua-emancipation-the-primary-gdi": "我方主基地已脱离思金的灵能控制",
+  "Lua-emancipation-the-primary-gdi2": "我方主基地在更靠近南边的区域",
+  "Lua-emancipation-the-second-gdi": "又一座基地脱离了思金的灵能控制",
+  "Lua-emancipation-we-have-also": "此外，我们同北方小岛前哨站的联络也中断了...",
+  "Lua-emancipation-masterminds-remaining": "仍需击毙的主宰数量：{0}",
+  "Lua-emancipation-enslaved-gdi-killed": "惨遭牵连的我方单位： {0} - 可接受的误杀伤上限： {1}"
+}

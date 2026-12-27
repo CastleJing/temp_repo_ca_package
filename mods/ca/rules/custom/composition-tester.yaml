@@ -77,11 +77,11 @@ Player:
 		Locked: True
 		Visible: False
 		Values:
-			global.singlequeue: options-queuetype.singlequeue
+			global.singlequeue: Actor-Player-QueueType_singlequeue-Name
 	LobbyPrerequisiteCheckbox@FREEUPGRADES:
 		ID: freeupgrades
-		Label: Free Upgrades
-		Description: Upgrades are free
+		Label: Game-CA-Lobby-FreeUpgrades-Label
+		Description: Game-CA-Lobby-FreeUpgrades-Description
 		Enabled: True
 		DisplayOrder: 999
 		Prerequisites: global.freeupgrades
@@ -109,11 +109,11 @@ Player:
 	-ProvidesTechPrerequisite@high:
 	-ProvidesTechPrerequisite@unrestricted:
 	ProvidesTechPrerequisite@factionspecific:
-		Name: Faction Specific
+		Name: Game-CA-TechPrerequisite-FactionSpecific-Name
 		Prerequisites: techlevel.infonly, techlevel.low, techlevel.medium, techlevel.high, techlevel.unrestricted
 		Id: factionspecific
 	ProvidesTechPrerequisite@buildanything:
-		Name: Build Anything
+		Name: Game-CA-TechPrerequisite-BuildAnything-Name
 		Prerequisites: player.allies, player.soviet, player.gdi, player.nod, player.scrin, player.human, player.ra, player.td, player.alliesorgdi, player.alliesornod, player.alliesorgdiornod, techlevel.infonly, techlevel.low, techlevel.medium, techlevel.high, techlevel.unrestricted
 		Id: buildanything
 

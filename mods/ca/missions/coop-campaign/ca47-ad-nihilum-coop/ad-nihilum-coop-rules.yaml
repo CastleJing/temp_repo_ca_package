@@ -3,8 +3,8 @@ World:
 		Scripts: campaign.lua, coop.lua, ca|missions/main-campaign/ca47-ad-nihilum/ad-nihilum.lua, ad-nihilum-coop.lua
 	ScriptLobbyDropdown@voidfreq:
 		ID: voidfreq
-		Label: Void Engine Frequency
-		Description: Increases the frequency of Void Engine spawns (Void Engines are unaffected by other options besides difficulty).
+		Label: Game-CA-Dropdown-VoidEngineFrequency-Label
+		Description: Game-CA-Dropdown-VoidEngineFrequency-Description
 		Values:
 			0: +0%
 			25: +25%
@@ -22,5 +22,7 @@ World:
 		Default: 0
 		DisplayOrder: 999
 	LobbyMissionInfo@InitialObjectives:
-		Prefix: Initial Objectives
-		Text: • Eliminate all Malefic Scrin forces.\n• Do not allow any Void Engines to break through.
+		Prefix: Map-Coop-Objectives-Prefix
+		Text: Map-Coop-Objectives-Text
+
+

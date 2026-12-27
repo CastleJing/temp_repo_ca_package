@@ -1,0 +1,11 @@
+{
+	"Lua-exodus-capture-nerve-center": "占领折跃门的神经中枢。",
+	"Lua-exodus-hold-nerve-center": "守住折跃门的神经中枢。",
+	"Lua-exodus-protect-nerve-center": "保护神经中枢，直到折跃门完成重新定向。",
+	"Lua-exodus-gdi-warning": "反抗军注意：我们绝不容许你们破坏撤离行动。任何靠近行为都将遭到攻击。一旦我方部队撤离完毕，折跃门就归你们了。",
+	"Lua-exodus-speaker-gdi-commander": "GDI指挥官",
+	"Lua-exodus-void-cannon-warning": "警告，天灾教团的一门虚空炮正在制造强大的裂隙，威胁吞噬整个区域。你的部队无法在强攻该炮时存活，必须从它制造的裂隙中撤离。",
+	"Lua-exodus-most-gdi-departed": "大部分GDI部队现已撤离。",
+	"Lua-exodus-gateway-reorientation-in": "折跃门重新定向倒计时：{0}",
+	"Lua-exodus-evacuation-time-remaining": "预计撤离剩余时间：{0}"
+}

@@ -1,0 +1,7 @@
+{
+  "Lua-enmity-eliminate-all-nod": "Eliminate all Nod forces.",
+  "Lua-enmity-recon-drones-are": "Recon Drones are now equipped with stealth detection. This should help you locate the Nod bases in the area.",
+  "Lua-enmity-reinforcements-have-arrived": "Reinforcements have arrived.",
+  "Lua-enmity-signal-flare-detected": "Signal flare detected. Reinforcements inbound.",
+  "Actor-ReconDrone-Description": "\nA drone flies across the map, revealing the area as it passes."
+}

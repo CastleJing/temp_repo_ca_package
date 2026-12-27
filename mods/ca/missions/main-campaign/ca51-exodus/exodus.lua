@@ -141,14 +141,14 @@ WorldLoaded = function()
 		end)
 	end)
 
-	ObjectiveCaptureNerveCenter = ScrinRebels.AddObjective("Capture the gateway Nerve Center.")
+	ObjectiveCaptureNerveCenter = ScrinRebels.AddObjective("Lua-exodus-capture-nerve-center")
 	GatewayNerveCenter.GrantCondition("is-objective")
 
 	Trigger.OnCapture(GatewayNerveCenter, function(self, captor, oldOwner, newOwner)
 		if IsMissionPlayer(newOwner) then
-			ObjectiveHoldNerveCenter = ScrinRebels.AddObjective("Hold the gateway Nerve Center.")
+			ObjectiveHoldNerveCenter = ScrinRebels.AddObjective("Lua-exodus-hold-nerve-center")
 			MediaCA.PlaySound(MissionDir .. "/s_protectnerve.aud", 2)
-			Notification("Protect the Nerve Center until the gateway is reoriented.")
+			Notification("Lua-exodus-protect-nerve-center")
 			ScrinRebels.MarkCompletedObjective(ObjectiveCaptureNerveCenter)
 			Gateway.Owner = ScrinRebels
 
@@ -186,7 +186,7 @@ WorldLoaded = function()
 	end)
 
 	Trigger.AfterDelay(DateTime.Seconds(6), function()
-		Media.DisplayMessage("Attention rebel forces. We will not allow you to disrupt our evacuation. You will be fired upon if you approach. Once our forces have departed, the gateway is all yours.", "GDI Commander", HSLColor.FromHex("F2CF74"))
+		Media.DisplayMessage("Lua-exodus-gdi-warning", "Lua-exodus-speaker-gdi-commander", HSLColor.FromHex("F2CF74"))
 		MediaCA.PlaySound(MissionDir .. "/g_attention.aud", 2)
 	end)
 
@@ -302,7 +302,7 @@ CreateNextVoidCannonRift = function()
 				if not VoidCannonAnnounced then
 					VoidCannonAnnounced = true
 					MediaCA.PlaySound("s_voidcannon.aud", 2)
-					Notification("Warning, a Malefic Void Cannon is creating powerful rifts that threaten to consume the entire area. Your forces will not survive an assault against the cannon. You must fall back from any rifts it creates.")
+					Notification("Lua-exodus-void-cannon-warning")
 				end
 			end)
 		end
@@ -463,7 +463,7 @@ EvacuateRemainingUnits = function()
 			end
 		end)
 
-		Notification("Most GDI forces have now departed.")
+		Notification("Lua-exodus-most-gdi-departed")
 		MediaCA.PlaySound(MissionDir .. "/s_gdideparted.aud", 2)
 	end)
 end
@@ -478,9 +478,9 @@ end
 
 UpdateCountdown = function()
 	if GatewayTimerTicks > 0 then
-		UserInterface.SetMissionText("Gateway reorientation in: " .. UtilsCA.FormatTimeForGameSpeed(GatewayTimerTicks), HSLColor.Yellow)
+		UserInterface.SetMissionText(UserInterface.GetFluentMessage("Lua-exodus-gateway-reorientation-in", { ["0"] = UtilsCA.FormatTimeForGameSpeed(GatewayTimerTicks) }), HSLColor.Yellow)
 	elseif EvacuationTimerTicks > 0 then
-		UserInterface.SetMissionText("Estimated evacuation time remaining: " .. UtilsCA.FormatTimeForGameSpeed(EvacuationTimerTicks), HSLColor.Yellow)
+		UserInterface.SetMissionText(UserInterface.GetFluentMessage("Lua-exodus-evacuation-time-remaining", { ["0"] = UtilsCA.FormatTimeForGameSpeed(EvacuationTimerTicks) }), HSLColor.Yellow)
 	else
 		UserInterface.SetMissionText("")
 	end

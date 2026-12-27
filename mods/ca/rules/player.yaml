@@ -26,11 +26,11 @@ Player:
 		DisplayOrder: 0
 		LowPowerModifier: 250
 		ReadyAudio: ConstructionComplete
-		ReadyTextNotification: Construction complete.
+		ReadyTextNotification: Notification-ConstructionComplete
 		BlockedAudio: NoBuild
-		BlockedTextNotification: Unable to build more.
+		BlockedTextNotification: Notification-UnableToBuildMore
 		LimitedAudio: BuildingInProgress
-		LimitedTextNotification: Unable to comply. Building in progress.
+		LimitedTextNotification: Notification-UnableToComplyBuildingInProgress
 		QueuedAudio: Building
 		OnHoldAudio: OnHold
 		CancelledAudio: Cancelled
@@ -43,11 +43,11 @@ Player:
 		DisplayOrder: 1
 		LowPowerModifier: 250
 		ReadyAudio: ConstructionComplete
-		ReadyTextNotification: Construction complete.
+		ReadyTextNotification: Notification-ConstructionComplete
 		BlockedAudio: NoBuild
-		BlockedTextNotification: Unable to build more.
+		BlockedTextNotification: Notification-UnableToBuildMore
 		LimitedAudio: BuildingInProgress
-		LimitedTextNotification: Unable to comply. Building in progress.
+		LimitedTextNotification: Notification-UnableToComplyBuildingInProgress
 		QueuedAudio: Building
 		OnHoldAudio: OnHold
 		CancelledAudio: Cancelled
@@ -60,9 +60,9 @@ Player:
 		LowPowerModifier: 250
 		ReadyAudio: UnitReady
 		BlockedAudio: NoBuild
-		BlockedTextNotification: Unable to build more.
+		BlockedTextNotification: Notification-UnableToBuildMore
 		LimitedAudio: BuildingInProgress
-		LimitedTextNotification: Unable to comply. Building in progress.
+		LimitedTextNotification: Notification-UnableToComplyBuildingInProgress
 		QueuedAudio: Building
 		OnHoldAudio: OnHold
 		CancelledAudio: Cancelled
@@ -75,9 +75,9 @@ Player:
 		LowPowerModifier: 250
 		ReadyAudio: UnitReady
 		BlockedAudio: NoBuild
-		BlockedTextNotification: Unable to build more.
+		BlockedTextNotification: Notification-UnableToBuildMore
 		LimitedAudio: BuildingInProgress
-		LimitedTextNotification: Unable to comply. Building in progress.
+		LimitedTextNotification: Notification-UnableToComplyBuildingInProgress
 		QueuedAudio: Training
 		OnHoldAudio: OnHold
 		CancelledAudio: Cancelled
@@ -90,9 +90,9 @@ Player:
 		LowPowerModifier: 250
 		ReadyAudio: UnitReady
 		BlockedAudio: NoBuild
-		BlockedTextNotification: Unable to build more.
+		BlockedTextNotification: Notification-UnableToBuildMore
 		LimitedAudio: BuildingInProgress
-		LimitedTextNotification: Unable to comply. Building in progress.
+		LimitedTextNotification: Notification-UnableToComplyBuildingInProgress
 		QueuedAudio: Building
 		OnHoldAudio: OnHold
 		CancelledAudio: Cancelled
@@ -105,9 +105,9 @@ Player:
 		LowPowerModifier: 250
 		ReadyAudio: UnitReady
 		BlockedAudio: NoBuild
-		BlockedTextNotification: Unable to build more.
+		BlockedTextNotification: Notification-UnableToBuildMore
 		LimitedAudio: BuildingInProgress
-		LimitedTextNotification: Unable to comply. Building in progress.
+		LimitedTextNotification: Notification-UnableToComplyBuildingInProgress
 		QueuedAudio: Building
 		OnHoldAudio: OnHold
 		CancelledAudio: Cancelled
@@ -120,11 +120,11 @@ Player:
 		DisplayOrder: 6
 		LowPowerModifier: 250
 		ReadyAudio: UpgradeComplete
-		ReadyTextNotification: Upgrade complete.
+		ReadyTextNotification: Notification-UpgradeComplete
 		BlockedAudio: NoBuild
-		BlockedTextNotification: Unable to build more.
+		BlockedTextNotification: Notification-UnableToBuildMore
 		LimitedAudio: BuildingInProgress
-		LimitedTextNotification: Unable to comply. Building in progress.
+		LimitedTextNotification: Notification-UnableToComplyBuildingInProgress
 		QueuedAudio: Building
 		OnHoldAudio: OnHold
 		CancelledAudio: Cancelled
@@ -152,8 +152,8 @@ Player:
 	PlaceBuilding:
 		NewOptionsNotification: NewOptions
 		CannotPlaceNotification: BuildingCannotPlaceAudio
-		NewOptionsTextNotification: New construction options.
-		CannotPlaceTextNotification: Cannot deploy here.
+		NewOptionsTextNotification: Notification-NewConstructionOptions
+		CannotPlaceTextNotification: Notification-CannotDeployHere
 	SupportPowerManager:
 	StackableSupportPowerManager:
 	SupportPowerInstanceManager:
@@ -166,12 +166,12 @@ Player:
 	ConquestVictoryConditions:
 	PowerManager:
 		SpeechNotification: LowPower
-		TextNotification: Low power.
+		TextNotification: Notification-LowPower
 		AdviceInterval: 15000
 	AllyRepair:
 	PlayerResources:
 		InsufficientFundsNotification: InsufficientFunds
-		InsufficientFundsTextNotification: Insufficient funds.
+		InsufficientFundsTextNotification: Notification-InsufficientFunds
 		CashTickUpNotification: CashTickUp
 		CashTickDownNotification: CashTickDown
 		SelectableCash: 2500, 5000, 6000, 8000, 10000, 20000
@@ -186,88 +186,88 @@ Player:
 		ExploredMapCheckboxEnabled: True
 	LobbyPrerequisiteCheckbox@GLOBALBOUNTY:
 		ID: bounty
-		Label: checkbox-kill-bounties.label
-		Description: checkbox-kill-bounties.description
+		Label: Game-CA-Lobby-KillBounties-Label
+		Description: Game-CA-Lobby-KillBounties-Description
 		Enabled: True
 		DisplayOrder: 2
 		Prerequisites: global-bounty
 	LobbyPrerequisiteCheckbox@GLOBALFACTUNDEPLOY:
 		ID: factundeploy
-		Label: checkbox-redeployable-mcvs.label
-		Description: checkbox-redeployable-mcvs.description
+		Label: Game-CA-Lobby-RedeployableMcvs-Label
+		Description: Game-CA-Lobby-RedeployableMcvs-Description
 		Enabled: True
 		DisplayOrder: 7
 		Prerequisites: global-factundeploy
 	LobbyPrerequisiteCheckbox@FORCESHIELD:
 		ID: forceshield
-		Label: checkbox-force-shield.label
-		Description: checkbox-force-shield.description
+		Label: Game-CA-Lobby-ForceShield-Label
+		Description: Game-CA-Lobby-ForceShield-Description
 		Enabled: True
 		DisplayOrder: 10
 		Prerequisites: forceshield.enabled
 	LobbyPrerequisiteCheckbox@NAVY:
 		ID: navy
-		Label: checkbox-naval-units.label
-		Description: checkbox-naval-units.description
+		Label: Game-CA-Lobby-NavalUnits-Label
+		Description: Game-CA-Lobby-NavalUnits-Description
 		Enabled: True
 		DisplayOrder: 13
 		Prerequisites: techlevel.navy
 	LobbyPrerequisiteCheckbox@REVEALONFIRE:
 		ID: revealonfire
-		Label: checkbox-reveal-on-fire.label
-		Description: checkbox-reveal-on-fire.description
+		Label: Game-CA-Lobby-RevealOnFire-Label
+		Description: Game-CA-Lobby-RevealOnFire-Description
 		Enabled: False
 		DisplayOrder: 11
 		Prerequisites: global.revealonfire
 	LobbyPrerequisiteCheckbox@BALANCEDHARVESTING:
 		ID: balancedharvesting
-		Label: checkbox-balanced-harvesting.label
-		Description: checkbox-balanced-harvesting.description
+		Label: Game-CA-Lobby-BalancedHarvesting-Label
+		Description: Game-CA-Lobby-BalancedHarvesting-Description
 		Enabled: True
 		DisplayOrder: 4
 		Prerequisites: global.balancedharvesting
 	LobbyPrerequisiteCheckbox@FASTREGROWTH:
 		ID: fastregrowth
-		Label: checkbox-fast-regrowth.label
-		Description: checkbox-fast-regrowth.description
+		Label: Game-CA-Lobby-FastRegrowth-Label
+		Description: Game-CA-Lobby-FastRegrowth-Description
 		Enabled: False
 		DisplayOrder: 8
 		Prerequisites: global.fastregrowth
 	LobbyPrerequisiteDropdown@QUEUETYPE:
 		ID: queuetype
-		Label: dropdown-queuetype.label
-		Description: dropdown-queuetype.description
+		Label: Game-CA-Lobby-QueueType-Label
+		Description: Game-CA-Lobby-QueueType-Description
 		DisplayOrder: 3
 		Default: global.singlequeue
 		Values:
-			global.singlequeue: options-queuetype.singlequeue
-			global.multiqueuefull: options-queuetype.multiqueuefull
-			global.multiqueuescaled: options-queuetype.multiqueuescaled
+			global.singlequeue: Actor-Player-QueueType_singlequeue-Name
+			global.multiqueuefull: Actor-Player-QueueType_multiqueuefull-Name
+			global.multiqueuescaled: Actor-Player-QueueType_multiqueuescaled-Name
 	FrozenActorLayer:
 	BaseAttackNotifier:
-		TextNotification: Base under attack.
-		AllyTextNotification: Our ally is under attack.
+		TextNotification: Notification-BaseUnderAttack
+		AllyTextNotification: Notification-OurAllyIsUnderAttack
 	NotificationManager:
 	PlayerStatistics:
 	PlaceBeacon:
 	ProvidesTechPrerequisite@infonly:
-		Name: options-tech-level.infantry-only
+		Name: Actor-Player-TechLevel_infonly-Name
 		Prerequisites: techlevel.infonly
 		Id: infantryonly
 	ProvidesTechPrerequisite@low:
-		Name: options-tech-level.low
+		Name: Actor-Player-TechLevel_low-Name
 		Prerequisites: techlevel.infonly, techlevel.low
 		Id: low
 	ProvidesTechPrerequisite@medium:
-		Name: options-tech-level.medium
+		Name: Actor-Player-TechLevel_medium-Name
 		Prerequisites: techlevel.infonly, techlevel.low, techlevel.medium
 		Id: medium
 	ProvidesTechPrerequisite@high:
-		Name: options-tech-level.high
+		Name: Actor-Player-TechLevel_high-Name
 		Prerequisites: techlevel.infonly, techlevel.low, techlevel.medium, techlevel.high
 		Id: high
 	ProvidesTechPrerequisite@unrestricted:
-		Name: options-tech-level.unrestricted
+		Name: Actor-Player-TechLevel_unrestricted-Name
 		Prerequisites: techlevel.infonly, techlevel.low, techlevel.medium, techlevel.high, techlevel.unrestricted
 		Id: unrestricted
 	ProvidesPrerequisite@allies:
@@ -371,7 +371,7 @@ Player:
 		Sequence: complete
 		Palette: effect
 	ResourceStorageWarning:
-		TextNotification: Silos needed.
+		TextNotification: Notification-SilosNeeded
 		AdviceInterval: 40000
 	GameSaveViewportManager:
 	PlayerRadarTerrain:
@@ -398,7 +398,7 @@ Player:
 		Factions: soviet, russia, ukraine, iraq, yuri
 		LevelXpRequirements: 75, 250, 425
 		LevelPrerequisites: playerxp.level1, playerxp.level2, playerxp.level3
-		LevelUpTextNotification: You have gained a rank! You are now rank {0}.
+		LevelUpTextNotification: Notification-RankGained
 		LevelUpNotification: Promoted
 		LevelUpSound: PlayerRankUp
 		DummyActor: QueueUpdaterDummy

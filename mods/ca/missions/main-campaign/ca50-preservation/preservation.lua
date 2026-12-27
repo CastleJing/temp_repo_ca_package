@@ -222,7 +222,7 @@ WorldLoaded = function()
 	InitScrin()
 	InitNod()
 
-    ObjectiveProtectTemples = ScrinRebels.AddObjective("Protect the Nod Temples until gateways are operational.")
+    ObjectiveProtectTemples = ScrinRebels.AddObjective("Lua-preservation-protect-temples")
 
     UpdateGatewayStatus()
 
@@ -258,7 +258,7 @@ WorldLoaded = function()
 	ShowGatewayChargeTip()
 
 	Trigger.AfterDelay(MaleficFleetSpawnDelay[Difficulty], function()
-		Notification("Warning, Malefic fleet detected, approaching from the south.")
+		Notification("Lua-preservation-malefic-fleet-detected")
 		MediaCA.PlaySound("s_maleficfleet.aud", 2)
 		Trigger.AfterDelay(DateTime.Seconds(30), function()
 			SpawnNextMaleficFleetWave()
@@ -472,7 +472,7 @@ TempleDamaged = function(temple, attacker, damage)
 		return
 	end
 
-	Notification("A temple is under attack.")
+	Notification("Lua-preservation-temple-under-attack")
 	MediaCA.PlaySound("s_templeatk.aud", 2)
 	Beacon.New(ScrinRebels, temple.CenterPosition)
 	SharedTempleDamageNotificationTicks = DateTime.Seconds(5)
@@ -481,15 +481,15 @@ end
 
 -- overridden in co-op version
 SetChargeStatusText = function(chargePerc)
-	local text = "Gateway charge progress: " .. chargePerc .. "%"
+	local text = UserInterface.GetFluentMessage("Lua-preservation-gateway-charge-progress", { ["0"] = tostring(chargePerc) })
 	local textColor = HSLColor.Yellow
 	local isCharging = ScrinRebels.HasPrerequisites({ "gatewayscharging" })
 
 	if isCharging then
-		text = text .. " (Charging)"
+		text = text .. UserInterface.GetFluentMessage("Lua-preservation-charging")
 		textColor = HSLColor.Lime
 	else
-		text = text .. " (Not Charging)"
+		text = text .. UserInterface.GetFluentMessage("Lua-preservation-not-charging")
 	end
 
 	UserInterface.SetMissionText(text, textColor)
@@ -498,6 +498,6 @@ end
 -- overridden in co-op version
 ShowGatewayChargeTip = function()
     Trigger.AfterDelay(DateTime.Seconds(5), function()
-        Tip("Use the Charge Gateway power to use resources to charge the three gateways.")
+        Tip("Lua-preservation-charge-gateway-tip")
     end)
 end

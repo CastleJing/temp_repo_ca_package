@@ -1,0 +1,13 @@
+{
+  "Lua-prologue-03-locate-gdi-forces": "找到所有失散的GDI部队",
+  "Lua-prologue-03-find-safe-exit": "找到一条安全的撤离路线",
+  "Lua-prologue-03-tip-fog-war": "当敌方建筑在战争迷雾中被摧毁时，其外观不会立即消失，直到该位置再次被侦察到；您可以利用爆炸音效或屏幕震动来推测该建筑的状况。",
+  "Lua-prologue-03-gdi-forces-found": "已找到GDI部队",
+  "Lua-prologue-03-thank-god": "谢天谢地！我们终于得救了！",
+  "Lua-prologue-03-signal-flare": "侦测到信号弹，按 {0} 查看位置。",
+  "Lua-prologue-03-where-are-we": "指挥官？怎么回事！我们XXX到底在什么鬼地方？！",
+  "Lua-prologue-03-pinned-down": "呼叫！呼叫！任何GDI部队！我们被敌方部队压制了！",
+  "Lua-prologue-03-hold-fire": "别开火，我们是GDI的人！见鬼，我还以为全连都报销了！我们在不远处建立了一处基地，这就带你们过去。",
+  "Lua-prologue-03-speaker-gdi-soldier": "GDI士兵",
+  "Lua-prologue-03-speaker-radio": "无线电通讯"
+}

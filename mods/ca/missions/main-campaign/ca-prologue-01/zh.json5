@@ -1,0 +1,17 @@
+{
+  "Lua-prologue-01-find-einstein": "找到爱因斯坦",
+  "Lua-prologue-01-tanya-survive": "谭雅必须存活",
+  "Lua-prologue-01-einstein-survive": "爱因斯坦必须存活",
+  "Lua-prologue-01-destroy-sub-pen": "摧毁苏联潜艇母港",
+  "Lua-prologue-01-extract-einstein": "协助爱因斯坦登上撤离直升机",
+  "Lua-prologue-01-cruisers-arrived": "盟军重巡舰队已抵达",
+  "Lua-prologue-01-unidentified-units": "侦测到未确认的盟军单位",
+  "Lua-prologue-01-tip-info-panel": "选中任意单位或建筑时，屏幕右下角会显示其概述信息（需在设置中启用\"单位信息提示框\"）",
+  "Lua-prologue-01-encountering-naval": "我舰遭遇苏联潜艇集群，现正遭受猛烈攻击！",
+  "Lua-prologue-01-impossible-waters": "这不可能！这片水域明明已经被反潜部队肃清！",
+  "Lua-prologue-01-temporal-disturbance": "又一起时空扰动... 好吧，这事可以先放一放。至于现在，我们听候您的调遣，指挥官。",
+  "Notification-Mission": "通知",
+  "Notification-Tip": "提示",
+  "Lua-prologue-01-speaker-cruiser-captain": "舰队司令",
+  "Lua-prologue-01-speaker-unknown": "未知"
+}

@@ -1,9 +1,9 @@
 Metadata:
-	Title: mod-title
+	Title: Sys-Metadata-Title
 	Version: prep-CA
 	Website: https://www.moddb.com/mods/command-conquer-combined-arms
 	WebIcon32: https://ca.oraladder.net/img/icon_32x32.png
-	WindowTitle: mod-windowtitle
+	WindowTitle: Sys-Metadata-WindowTitle
 
 PackageFormats: Mix
 
@@ -89,23 +89,9 @@ LoadScreen: ImageLoadScreen
 	Image3x: ca|uibits/ca-loading-artwork-3x.png
 	Width: 1024
 	Height: 256
-	Text: Loading...
+	Text: Sys-LoadScreen-Text
 
 Assemblies: OpenRA.Mods.Common.dll, OpenRA.Mods.Cnc.dll, OpenRA.Mods.CA.dll
-
-FluentMessages:
-	common|fluent/common.ftl
-	common|fluent/chrome.ftl
-	common|fluent/hotkeys.ftl
-	common|fluent/rules.ftl
-	ca|fluent/ca.ftl
-	ca|fluent/chrome.ftl
-	ca|fluent/encyclopedia.ftl
-	ca|fluent/factions.ftl
-	ca|fluent/hotkeys.ftl
-	ca|fluent/options.ftl
-	ca|fluent/powers.ftl
-	ca|fluent/rules.ftl
 
 ServerTraits:
 	LobbyCommands
@@ -157,27 +143,27 @@ GameSpeeds:
 	DefaultSpeed: default
 	Speeds:
 		slowest:
-			Name: options-game-speed.slowest
+			Name: Sys-GameSpeed-Slowest
 			Timestep: 80
 			OrderLatency: 2
 		slower:
-			Name: options-game-speed.slower
+			Name: Sys-GameSpeed-Slower
 			Timestep: 50
 			OrderLatency: 3
 		default:
-			Name: options-game-speed.normal
+			Name: Sys-GameSpeed-Normal
 			Timestep: 40
 			OrderLatency: 3
 		fast:
-			Name: options-game-speed.fast
+			Name: Sys-GameSpeed-Fast
 			Timestep: 35
 			OrderLatency: 4
 		faster:
-			Name: options-game-speed.faster
+			Name: Sys-GameSpeed-Faster
 			Timestep: 30
 			OrderLatency: 4
 		fastest:
-			Name: options-game-speed.fastest
+			Name: Sys-GameSpeed-Fastest
 			Timestep: 20
 			OrderLatency: 6
 
@@ -190,3 +176,4 @@ DiscordService:
 
 Include: mod.content.yaml
 Include: mod.chrome.yaml
+Include: localization.yaml

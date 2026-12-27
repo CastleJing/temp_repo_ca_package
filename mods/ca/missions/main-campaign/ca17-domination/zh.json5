@@ -1,0 +1,22 @@
+{
+    "Lua-domination-steal-codes": "窃取Nod半机械步兵主控密钥",
+    "Lua-domination-yuri-survive": "尤里不得阵亡",
+    "Lua-domination-tip-yuri-control": "尤里的灵能最多同时控制三个敌方单位，试图控制第四个会处决最先被控制的那个单位。",
+    "Lua-domination-tip-yuri-deploy": "尤里可以施展灵能震爆（部署）。若如此做，尤里和所有被他控制的单位将对周围释放一道灵能冲击波（详见尤里的说明文本）。",
+    "Lua-domination-tip-genetic-mutation": "基因突变炸弹（支援能力）可以将敌我步兵转变为受你控制的狂兽人。选择目标区域时，可以按住鼠标，从而选取轰炸机进场方向以避开敌方防空火力。",
+    "Lua-domination-destroy-temple": "搜寻并摧毁Nod神庙",
+    "Lua-domination-codes-acquired": "已获取Nod半机械步兵主控密钥",
+    "Lua-domination-codes-required": "需要Nod半机械步兵主控密钥才能完成任务...",
+    "Lua-domination-escape": "将尤里带到撤离点",
+    "Lua-domination-temple-located": "已确认Nod神庙的位置",
+    "Lua-domination-evac-inbound": "撤离直升机即将抵达！",
+    "Lua-domination-keep-yuri-alive": "尤里不得阵亡",
+    "Lua-domination-yuri-respawn": "尤里发动强大的灵能躲过一劫。尤里将在20秒后重回战场。",
+    "Lua-domination-thief-respawn": "尤里在危急时刻发动强大的灵能帮助劫持者幸免于难。劫持者将在20秒后重回战场。",
+    "Actor-YuriMindControl-Description": "苏联精英突击队\n使用强大的灵能以控制敌方单位（至多三个）",
+    "Actor-ThiefMission-Description": "善于窃取敌方资金并抢夺敌方载具的渗透型步兵\n当前任务是窃取Nod半机械步兵集群的主控密钥",
+    "Actor-LaserFence-Name": "激光围栏",
+    "Actor-Generic-Cyborg-Name": "半机械步兵",
+    "Actor-CyberneticsLab-Name": "半机械技术研发实验室",
+    "Actor-CyberneticsLab-Description": "Nod用于研发半机械技术的科研设施与数据仓库"
+}

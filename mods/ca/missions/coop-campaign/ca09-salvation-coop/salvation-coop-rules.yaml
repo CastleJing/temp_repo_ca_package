@@ -7,5 +7,7 @@ World:
 		Default: 1
 		Locked: True
 	LobbyMissionInfo@InitialObjectives:
-		Prefix: Initial Objectives
-		Text: • Eliminate all Scrin forces.
+		Prefix: Map-Coop-Objectives-Prefix
+		Text: Map-Coop-Objectives-Text
+
+

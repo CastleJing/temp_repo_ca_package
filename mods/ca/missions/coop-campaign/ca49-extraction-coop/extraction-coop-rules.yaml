@@ -7,5 +7,5 @@ World:
 		Default: 1
 		Locked: True
 	LobbyMissionInfo@InitialObjectives:
-		Prefix: Initial Objectives
-		Text: • Gather forces and rendezvous with Kane before the deadline.\n• Eliminate either the Scrin or Soviet base.\n• Protect Kane's Temple.
+		Prefix: Map-Coop-Objectives-Prefix
+		Text: Map-Coop-Objectives-Text

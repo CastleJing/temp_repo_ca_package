@@ -22,10 +22,10 @@ Player:
 		DefaultCash: 0
 		SelectableCash: 0, 1000, 2000, 5000
 	ModularBot@CampaignAI:
-		Name: Campaign AI
+		Name: Game-Bot-CampaignAi-Name
 		Type: campaign
 	ModularBot@DormantAI:
-		Name: Dormant AI
+		Name: Game-Bot-DormantAi-Name
 		Type: dormant
 	GrantConditionOnBotOwner@CampaignAI:
 		Condition: enable-campaign-ai
@@ -65,7 +65,7 @@ Player:
 		Locked: True
 		Visible: False
 		Values:
-			global.singlequeue: options-queuetype.singlequeue
+			global.singlequeue: Actor-Player-QueueType_singlequeue-Name
 	CampaignProgressTracker:
 
 World:
@@ -77,14 +77,14 @@ World:
 	-MapStartingLocations:
 	ScriptLobbyDropdown@DIFFICULTY:
 		ID: difficulty
-		Label: dropdown-difficulty.label
-		Description: dropdown-difficulty.description
+		Label: Game-CA-Dropdown-Difficulty-Label
+		Description: Game-CA-Dropdown-Difficulty-Description
 		Values:
-			easy: options-difficulty.easy
-			normal: options-difficulty.normal
-			hard: options-difficulty.hard
-			vhard: options-difficulty.vhard
-			brutal: options-difficulty.brutal
+			easy: Map-Difficulty-easy
+			normal: Map-Difficulty-normal
+			hard: Map-Difficulty-hard
+			vhard: Map-Difficulty-vhard
+			brutal: Map-Difficulty-brutal
 		Default: normal
 	ObjectivesPanel:
 		PanelName: MISSION_OBJECTIVES
@@ -110,19 +110,19 @@ World:
 		DefeatMusic: map
 	Faction@0:
 		Selectable: True
-		Description: faction-allies.description
+		Description: Game-Faction-Allies-Description
 	Faction@4:
 		Selectable: True
-		Description: faction-soviet.description
+		Description: Game-Faction-Soviet-Description
 	Faction@8:
 		Selectable: True
-		Description: faction-gdi.description
+		Description: Game-Faction-Gdi-Description
 	Faction@12:
 		Selectable: True
-		Description: faction-nod.description
+		Description: Game-Faction-Nod-Description
 	Faction@16:
 		Selectable: True
-		Description: faction-scrin.description
+		Description: Game-Faction-Scrin-Description
 
 ^Infantry:
 	GrantConditionOnPrerequisite@BIO:
@@ -405,7 +405,7 @@ TRUK:
 
 MONEYCRATE:
 	Tooltip:
-		Name: Crate
+		Name: Actor-Generic-Crate-Name
 	CrateCA:
 		Duration: 0
 	GiveCashCrateAction:
@@ -490,7 +490,7 @@ HIDDENSPAWNER:
 		Footprint: _
 		TerrainTypes: Clear,Road
 	EditorOnlyTooltip:
-		Name: (hiddenspawner)
+		Name: Actor-HIDDENSPAWNER-Name
 	AlwaysVisible:
 	WithSpriteBody:
 	RenderSpritesEditorOnly:
@@ -562,7 +562,7 @@ SHAD:
 		BuildPaletteOrder: 500
 		Prerequisites: ~disabled
 		BuildAtProductionType: Soldier
-		Description: Elite stealth infantry.
+		Description: Actor-SHAD-Campaign-Description
 
 # Disable the ability to transfer resources from AI players on capturing (lua script handles cash reward)
 
@@ -773,11 +773,11 @@ ETPD:
 	GrantCondition@SHIELDS:
 		Condition: shields-upgrade
 	Tooltip:
-		Name: Exterminator Tripod
+		Name: Actor-Campaign-ExterminatorTripod-Name
 	-Buildable:
 	TooltipExtras:
-		Description: Super heavy assault walker with beam weapons.
-		Strengths: Strong vs all ground units and structures.
+		Description: Actor-Campaign-ExterminatorTripod-Description
+		Strengths: Actor-Campaign-ExterminatorTripod-Strengths
 	Mobile:
 		Speed: 36
 		PauseOnCondition: empdisable || notmobile
@@ -872,7 +872,7 @@ ETPD:
 ETPD.Husk:
 	Inherits: TPOD.Husk
 	Tooltip:
-		Name: Husk (Exterminator Tripod)
+		Name: Actor-ETPD.Husk-Name
 	RenderSprites:
 		Image: etpd.destroyed
 
@@ -889,13 +889,13 @@ VENG:
 	Inherits@A2GPROTECTION: ^AirToGroundProtection
 	Inherits@COMMANDOSKULL: ^CommandoSkull
 	TooltipExtras:
-		Description: Colossal Malefic Scrin war machine.
-		Strengths: • Unknown
-		Weaknesses: • Unknown
+		Description: Actor-Campaign-VoidEngine-Description
+		Strengths: Actor-Campaign-VoidEngine-Strengths
+		Weaknesses: Actor-Campaign-VoidEngine-Weaknesses
 	Valued:
 		Cost: 15000
 	Tooltip:
-		Name: Void Engine
+		Name: Actor-Campaign-VoidEngine-Name
 	Selectable:
 		Bounds: 2800, 3000, 0, -600
 	UpdatesPlayerStatistics:
@@ -1019,14 +1019,14 @@ VENG.Husk:
 	Inherits: ^Husk
 	Inherits@ScrinUnitPalette: ^ScrinUnitPalette
 	Tooltip:
-		Name: Husk (Void Engine)
+		Name: Actor-VENG.Husk-Name
 	RenderSprites:
 		Image: veng.destroyed
 
 VoidEngineRift:
 	Inherits: ^RiftBase
 	EditorOnlyTooltip:
-		Name: (Void Engine Rift)
+		Name: Actor-VoidEngineRift-Name
 	RenderSprites:
 		Image: riftmd
 	PeriodicExplosion:
@@ -1067,11 +1067,11 @@ VCAN:
 	RenderSprites:
 		PlayerPalette: playerscrin
 	TooltipExtras:
-		Strengths: • Strong vs everything
+		Strengths: Actor-VCAN-Strengths
 	Valued:
 		Cost: 30000
 	Tooltip:
-		Name: Void Cannon
+		Name: Actor-VCAN-Name
 	Selectable:
 		Bounds: 3072, 4608, 0, -1024
 		DecorationBounds: 3114, 4608, 0, -1024
@@ -1150,7 +1150,7 @@ SCRINPURIFIER:
 		Types: building
 	CapturableProgressBar:
 	Tooltip:
-		Name: Scrin Tiberium Purifier
+		Name: Actor-SCRINPURIFIER-Name
 	WithIdleOverlay@ACTIVE:
 		Sequence: purification
 		Offset: 800,50,-150
@@ -1166,21 +1166,21 @@ WORMHOLELG:
 WORMHOLEXL:
 	Inherits: ^WormholeBase
 	Tooltip:
-		Name: Gateway
+		Name: Actor-WORMHOLEXL-Name
 	MapEditorData:
 		Categories: System
 
 WORMHOLEXXL:
 	Inherits: ^WormholeBase
 	Tooltip:
-		Name: Gateway
+		Name: Actor-WORMHOLEXXL-Name
 	MapEditorData:
 		Categories: System
 
 WORMHOLEUNSTABLE:
 	Inherits: ^WormholeBase
 	Tooltip:
-		Name: Unstable Wormhole
+		Name: Actor-WORMHOLEUNSTABLE-Name
 	MapEditorData:
 		Categories: System
 
@@ -1197,15 +1197,15 @@ DOMI:
 	Buildable:
 		Queue: VehicleSQ, VehicleMQ
 		Prerequisites: ~botplayer
-		Description: Psionic war machine.
+		Description: Actor-DOMI-Description
 	TooltipExtras:
-		Strengths: • Unknown
-		Weaknesses: • Unknown
+		Strengths: Actor-DOMI-Strengths
+		Weaknesses: Actor-DOMI-Weaknesses
 	Valued:
 		Cost: 8000
 	Tooltip:
-		Name: Dominator
-		GenericName: Tank
+		Name: Actor-DOMI-Name
+		GenericName: Actor-Generic-Tank-Name
 	UpdatesPlayerStatistics:
 		AddToArmyValue: true
 	Health:
@@ -1341,7 +1341,7 @@ DOMI.Husk:
 	Inherits: ^Husk
 	Inherits@ScrinUnitPalette: ^ScrinUnitPalette
 	Tooltip:
-		Name: Husk (Dominator)
+		Name: Actor-DOMI.Husk-Name
 	RenderSprites:
 		Image: domi.destroyed
 
@@ -1360,9 +1360,9 @@ OSPI:
 	Valued:
 		Cost: 15000
 	Tooltip:
-		Name: Overlord's Spire
+		Name: Actor-OSPI-Name
 	TooltipExtras:
-		Description: A towering structure with powerful defensive capabilities. Primary purpose not known.
+		Description: Actor-OSPI-TooltipExtrasDescription
 	Selectable:
 		Bounds: 3072, 4608, 0, -1024
 		DecorationBounds: 3114, 4608, 0, -1024
@@ -1407,13 +1407,13 @@ VANQ:
 	RenderSprites:
 		PlayerPalette: playerscrin
 	TooltipExtras:
-		Description: Massive battleship with formidable firepower and shielding.
-		Strengths: • Strong vs everything
+		Description: Actor-VANQ-TooltipExtrasDescription
+		Strengths: Actor-VANQ-Strengths
 	Valued:
 		Cost: 30000
 	Tooltip:
-		Name: Vanquisher Battleship
-		GenericName: Battleship
+		Name: Actor-VANQ-Name
+		GenericName: Actor-Generic-Battleship-Name
 	UpdatesPlayerStatistics:
 		AddToArmyValue: true
 	Health:
@@ -1547,14 +1547,14 @@ VANQ.Husk:
 	Inherits: ^Husk
 	Inherits@ScrinUnitPalette: ^ScrinUnitPalette
 	Tooltip:
-		Name: Husk (Vanquisher Battleship)
+		Name: Actor-VANQ.Husk-Name
 
 VANQ.Husk:
 	Inherits: ^HelicopterHusk
 	Inherits@ScrinUnitPalette: ^ScrinUnitPalette
 	Tooltip:
-		Name: Vanquisher Battleship
-		GenericName: Destroyed Aircraft
+		Name: Actor-VANQ.Husk-Air-Name
+		GenericName: Actor-Generic-DestroyedAircraft-Name
 	Aircraft:
 		TurnSpeed: 8
 		Speed: 30
@@ -1576,7 +1576,7 @@ VANQ.Husk.Ground:
 	RenderSprites:
 		Image: vanq
 	Tooltip:
-		Name: Husk (Vanquisher Battleship)
+		Name: Actor-VANQ.Husk-Name
 	KillsSelf:
 		Delay: 1
 		-RequiresCondition:
@@ -1622,28 +1622,28 @@ CraterMaker1:
 	PeriodicExplosion:
 		Weapon: CraterMaker1
 	EditorOnlyTooltip:
-		Name: Crater Maker x1
+		Name: Actor-CraterMaker1-Name
 
 CraterMaker2:
 	Inherits: ^WeaponDetonaterDummy
 	PeriodicExplosion:
 		Weapon: CraterMaker2
 	EditorOnlyTooltip:
-		Name: Crater Maker x2
+		Name: Actor-CraterMaker2-Name
 
 ScorchMaker1:
 	Inherits: ^WeaponDetonaterDummy
 	PeriodicExplosion:
 		Weapon: ScorchMaker1
 	EditorOnlyTooltip:
-		Name: Scorch Maker x1
+		Name: Actor-ScorchMaker1-Name
 
 ScorchMaker2:
 	Inherits: ^WeaponDetonaterDummy
 	PeriodicExplosion:
 		Weapon: ScorchMaker2
 	EditorOnlyTooltip:
-		Name: Scorch Maker x2
+		Name: Actor-ScorchMaker2-Name
 
 # Enable Soviet/GDI aircraft from Helipad
 

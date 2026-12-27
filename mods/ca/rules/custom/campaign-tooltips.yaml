@@ -81,7 +81,7 @@ GNRL:
 
 ^WormholeBase:
 	Tooltip:
-		GenericName: Wormhole
+		GenericName: Actor-Generic-Wormhole-Name
 		GenericVisibility: Enemy
 		ShowOwnerRow: false
 
@@ -111,7 +111,7 @@ FCOM:
 
 MISS:
 	Tooltip:
-		Name: Technology Center
+		Name: Actor-MISS-Campaign-Name
 	-TooltipExtras:
 	-TooltipDescription@ally:
 	-TooltipDescription@other:

@@ -1,0 +1,15 @@
+{
+  "Lua-duality-tanya-survive": "保持谭雅存活。",
+  "Lua-duality-commando-survive": "保持突击队员存活。",
+  "Lua-duality-commando-must-survive": "突击队员不得阵亡",
+  "Lua-duality-commando-respawns-in": "突击队员将在20秒后重生...",
+  "Lua-duality-destroy-all-scrin": "摧毁所有泰伯利亚储存仓",
+  "Lua-duality-exit-the-facility": "设法离开这座泰伯利亚存储设施",
+  "Lua-duality-find-tanya-and": "找到谭雅并一同撤离",
+  "Lua-duality-find-tanya": "找到谭雅",
+  "Lua-duality-signal-flare-detected": "侦测到信号弹",
+  "Lua-duality-tanya-must-survive": "谭雅不得阵亡",
+  "Lua-duality-tanya-respawns-in": "谭雅将在20秒后重生...",
+  "Lua-duality-tiberium-stores-remaining": "仍需摧毁的泰伯利亚矿储存仓数目：{0}",
+  "Lua-duality-were-tracking-a": "我们侦测到一个异常强大的思金单位！请避免与它交战！"
+}

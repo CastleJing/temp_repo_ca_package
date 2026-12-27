@@ -26,10 +26,10 @@ namespace OpenRA.Mods.CA.Widgets
 {
 	public class SupportPowersScrollableWidget : Widget
 	{
-		[FluentReference]
+		
 		public string ReadyText = "";
 
-		[FluentReference]
+		
 		public string HoldText = "";
 
 		public readonly string OverlayFont = "TinyBold";
@@ -78,6 +78,11 @@ namespace OpenRA.Mods.CA.Widgets
 		readonly float2 stackCountMargin = new(2, 2);
 		float2 iconOffset, holdOffset, readyOffset, timeOffset;
 
+		// ReadyText/HoldText above are yaml translation keys: keep them intact and re-derive
+		// the displayed text (and the offsets measured from it) whenever the language changes.
+		CachedTransform<string, string> holdTextCache, readyTextCache;
+		string translatedHoldText = "", translatedReadyText = "";
+
 		[CustomLintableHotkeyNames]
 		public static IEnumerable<string> LinterHotkeyNames(MiniYamlNode widgetNode, Action<string> emitError)
 		{
@@ -125,12 +130,28 @@ namespace OpenRA.Mods.CA.Widgets
 
 			iconOffset = 0.5f * IconSize.ToFloat2() + IconSpriteOffset;
 
-			HoldText = FluentProvider.GetMessage(HoldText);
-			holdOffset = iconOffset - overlayFont.Measure(HoldText) / 2;
-			ReadyText = FluentProvider.GetMessage(ReadyText);
-			readyOffset = iconOffset - overlayFont.Measure(ReadyText) / 2;
+			holdTextCache = new CachedTransform<string, string>(key => Game.Translate(key));
+			readyTextCache = new CachedTransform<string, string>(key => Game.Translate(key));
+			UpdateTranslatedText();
 
 			clock = new Animation(worldRenderer.World, ClockAnimation);
+		}
+
+		void UpdateTranslatedText()
+		{
+			var hold = holdTextCache.Update(HoldText);
+			if (hold != translatedHoldText)
+			{
+				translatedHoldText = hold;
+				holdOffset = iconOffset - overlayFont.Measure(translatedHoldText) / 2;
+			}
+
+			var ready = readyTextCache.Update(ReadyText);
+			if (ready != translatedReadyText)
+			{
+				translatedReadyText = ready;
+				readyOffset = iconOffset - overlayFont.Measure(translatedReadyText) / 2;
+			}
 		}
 
 		public void RefreshIcons()
@@ -220,6 +241,7 @@ namespace OpenRA.Mods.CA.Widgets
 
 		public override void Draw()
 		{
+			UpdateTranslatedText();
 			timeOffset = iconOffset - overlayFont.Measure(WidgetUtils.FormatTime(0, worldRenderer.World.Timestep)) / 2;
 
 			// Icons
@@ -286,21 +308,21 @@ namespace OpenRA.Mods.CA.Widgets
 				{
 					if (p.Power is IStackableSupportPowerInstance sp && sp.StackCount > 0)
 					{
-						var readyText = $"{sp.ReadyStackCount}/{sp.StackCount} {ReadyText}";
+						var readyText = $"{sp.ReadyStackCount}/{sp.StackCount} {translatedReadyText}";
 						var readySize = overlayFont.Measure(readyText);
 						var readyPos = p.Pos + new float2(IconSize.X / 2 - readySize.X / 2, IconSize.Y / 2 - readySize.Y / 2);
 						overlayFont.DrawTextWithContrast(readyText, readyPos, Color.White, Color.Black, 1);
 					}
 					else
 					{
-						overlayFont.DrawTextWithContrast(ReadyText,
+						overlayFont.DrawTextWithContrast(translatedReadyText,
 							p.Pos + readyOffset,
 							Color.White, Color.Black, 1);
 					}
 				}
 				else if (!p.Power.Active)
 				{
-					overlayFont.DrawTextWithContrast(HoldText,
+					overlayFont.DrawTextWithContrast(translatedHoldText,
 						p.Pos + holdOffset,
 						Color.White, Color.Black, 1);
 				}

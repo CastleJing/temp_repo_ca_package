@@ -155,11 +155,11 @@ WorldLoaded = function()
 		NorthTree.Destroy()
 	end
 
-    ObjectivePrepare = ScrinRebels.AddObjective("Gather forces and rendezvous with Kane before deadline.")
-    ObjectiveDestroyEitherBase = ScrinRebels.AddObjective("Eliminate either Scrin or Soviet base.")
-    ObjectiveProtectTemple = ScrinRebels.AddObjective("Kane's Temple must survive.")
-	ObjectiveFindAllBases = ScrinRebels.AddSecondaryObjective("Reclaim all rebel infrastructure.")
-	ObjectiveFindAllNodForces = ScrinRebels.AddSecondaryObjective("Find all scattered Nod forces.")
+    ObjectivePrepare = ScrinRebels.AddObjective("Lua-extraction-gather-forces")
+    ObjectiveDestroyEitherBase = ScrinRebels.AddObjective("Lua-extraction-eliminate-either-base")
+    ObjectiveProtectTemple = ScrinRebels.AddObjective("Lua-extraction-kane-temple-survive")
+	ObjectiveFindAllBases = ScrinRebels.AddSecondaryObjective("Lua-extraction-reclaim-all-rebel-infrastructure")
+	ObjectiveFindAllNodForces = ScrinRebels.AddSecondaryObjective("Lua-extraction-find-all-nod-forces")
 
 	BasesReclaimed = 0
 	NodGroupsFound = 0
@@ -181,7 +181,7 @@ WorldLoaded = function()
                 local nodUnits = Map.ActorsInCircle(w.CenterPosition, WDist.New(6 * 1024), function(a)
                     return a.Owner == NodInactive
                 end)
-				Notification("Nod units located.")
+				Notification("Lua-extraction-nod-units-located")
 				MediaCA.PlaySound(MissionDir .. "/s_nodunitslocated.aud", 2)
                 TransferStrandedNodUnits(nodUnits)
 				NodGroupsFound = NodGroupsFound + 1
@@ -200,7 +200,7 @@ WorldLoaded = function()
                 local rebelStructures = Map.ActorsInCircle(w.CenterPosition, WDist.New(11 * 1024), function(a)
                     return a.Owner == ScrinRebelsInactive
                 end)
-				Notification("Rebel structures reclaimed.")
+				Notification("Lua-extraction-rebel-structures-reclaimed")
 				MediaCA.PlaySound(MissionDir .. "/s_rebstrucreclaimed.aud", 2)
                 TransferRebelStructures(rebelStructures)
 				BasesReclaimed = BasesReclaimed + 1
@@ -281,7 +281,7 @@ end
 
 UpdateDeadlineCountdown = function()
 	if not IsKaneReached and ObjectivePrepare ~= nil and not ScrinRebels.IsObjectiveCompleted(ObjectivePrepare) then
-		UserInterface.SetMissionText("Gather forces and rendezvous with Kane before the deadline: " .. UtilsCA.FormatTimeForGameSpeed(TimerTicks), HSLColor.Yellow)
+		UserInterface.SetMissionText(UserInterface.GetFluentMessage("Lua-extraction-gather-forces-deadline", { ["0"] = UtilsCA.FormatTimeForGameSpeed(TimerTicks) }), HSLColor.Yellow)
         if TimerTicks <= 0 then
             ScrinRebels.MarkFailedObjective(ObjectivePrepare)
         end
@@ -308,7 +308,7 @@ RendezvousComplete = function()
     KaneLocator.Destroy()
 
 	Trigger.AfterDelay(DateTime.Seconds(2), function()
-		Media.DisplayMessage("Not a moment too soon, supervisor. Our enemies are closing in. We must break through the defenses to the south.", "Kane", HSLColor.FromHex("FF0000"))
+		Media.DisplayMessage("Lua-extraction-not-a-moment-too-soon", "Lua-extraction-speaker-kane", HSLColor.FromHex("FF0000"))
 		MediaCA.PlaySound(MissionDir .. "/kane_notamoment.aud", 2)
 	end)
 

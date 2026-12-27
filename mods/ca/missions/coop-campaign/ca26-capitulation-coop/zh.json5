@@ -1,0 +1,21 @@
+{
+  "Lua-capitulation-a-fuel-shipment": "苏联核电厂已接收新一批核燃料...",
+  "Lua-capitulation-atomic-reactor-fuel": "苏联核电厂的燃料供应程度：{0}%",
+  "Lua-capitulation-attention-you-capitalist": "听好了，你们这群资本主义的走狗！我的要塞坚不可摧！你们，立刻掉头！否则，就等着被碾作齑粉吧！",
+  "Lua-capitulation-capture-or-destroy": "占领或摧毁斯大林的地堡",
+  "Lua-capitulation-destroy-tesla-reactors": "摧毁本地区东南方岛屿上的备用电力供应设施",
+  "Lua-capitulation-fuel-supply-route": "已确认苏联核电厂的燃料车队行动路线。",
+  "Lua-capitulation-it-feels-like": "他们可能已经起了疑心... 我必须尽快撤离...",
+  "Lua-capitulation-reactor-shutdown-nopower": "苏联核电厂已经停摆，要塞已失去外部供电！",
+  "Lua-capitulation-reactor-shutdown-tesla-remain": "苏联核电厂已经停摆，但东南方岛屿上的备用设施仍在为要塞提供电力支持...",
+  "Lua-capitulation-reinforcements-have-arrived": "我方援军已抵达",
+  "Lua-capitulation-starve-reactor": "切断补给线，耗尽苏联核电厂的燃料供应",
+  "Lua-capitulation-speaker-allied-spy": "盟军间谍",
+  "Lua-capitulation-speaker-stalin": "斯大林",
+  "Actor-Fueltruck-Description": "货运卡车，用于运送苏联核电厂急需的各类物资\n必须阻止其抵达苏联核电厂",
+  "Actor-Fueltruck-Name": "核燃料运输车",
+  "Actor-StalinsBunker-Name": "斯大林的地堡",
+  "Lua-capitulation-secondary-power-offline": "苏联备用电力已离线。",
+  "Lua-capitulation-base-without-power": " 苏联基地现已断电。",
+  "Lua-capitulation-tesla-not-supercharged": " 特斯拉线圈不再处于过载状态，部分外围防空设施也已瘫痪，但核电厂仍在为基地供电。"
+}

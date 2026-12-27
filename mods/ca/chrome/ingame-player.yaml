@@ -21,8 +21,8 @@ Container@PLAYER_WIDGETS:
 					IconSize: 62, 46
 					IconSpriteOffset: -1, -1
 					TooltipContainer: TOOLTIP_CONTAINER
-					ReadyText: supportpowers-support-powers-palette.ready
-					HoldText: supportpowers-support-powers-palette.hold
+					ReadyText: Chrome-InGamePlayer-SupportPowerReady
+					HoldText: Chrome-InGamePlayer-SupportPowerHold
 					HotkeyPrefix: SupportPower
 					HotkeyCount: 10
 				Container@PALETTE_FOREGROUND:
@@ -127,8 +127,8 @@ Container@PLAYER_WIDGETS:
 					Background: commandbar-button
 					Key: AttackMove
 					DisableKeySound: true
-					TooltipText: button-command-bar-attack-move.tooltip
-					TooltipDesc: button-command-bar-attack-move.tooltipdesc
+					TooltipText: Chrome-InGamePlayer-CommandBar-AttackMove-Tooltip
+					TooltipDesc: Chrome-InGamePlayer-CommandBar-AttackMove-Desc
 					TooltipContainer: TOOLTIP_CONTAINER
 					TooltipTemplate: BUTTON_WITH_DESC_HIGHLIGHT_TOOLTIP
 					Children:
@@ -145,8 +145,8 @@ Container@PLAYER_WIDGETS:
 					VisualHeight: 0
 					Background: commandbar-button
 					DisableKeySound: true
-					TooltipText: button-command-bar-force-move.tooltip
-					TooltipDesc: button-command-bar-force-move.tooltipdesc
+					TooltipText: Chrome-InGamePlayer-CommandBar-ForceMove-Tooltip
+					TooltipDesc: Chrome-InGamePlayer-CommandBar-ForceMove-Desc
 					TooltipContainer: TOOLTIP_CONTAINER
 					TooltipTemplate: BUTTON_WITH_DESC_HIGHLIGHT_TOOLTIP
 					Children:
@@ -163,8 +163,8 @@ Container@PLAYER_WIDGETS:
 					VisualHeight: 0
 					Background: commandbar-button
 					DisableKeySound: true
-					TooltipText: button-command-bar-force-attack.tooltip
-					TooltipDesc: button-command-bar-force-attack.tooltipdesc
+					TooltipText: Chrome-InGamePlayer-CommandBar-ForceAttack-Tooltip
+					TooltipDesc: Chrome-InGamePlayer-CommandBar-ForceAttack-Desc
 					TooltipContainer: TOOLTIP_CONTAINER
 					TooltipTemplate: BUTTON_WITH_DESC_HIGHLIGHT_TOOLTIP
 					Children:
@@ -182,8 +182,8 @@ Container@PLAYER_WIDGETS:
 					Background: commandbar-button
 					Key: Guard
 					DisableKeySound: true
-					TooltipText: button-command-bar-guard.tooltip
-					TooltipDesc: button-command-bar-guard.tooltipdesc
+					TooltipText: Chrome-InGamePlayer-CommandBar-Guard-Tooltip
+					TooltipDesc: Chrome-InGamePlayer-CommandBar-Guard-Desc
 					TooltipContainer: TOOLTIP_CONTAINER
 					Children:
 						Image@ICON:
@@ -201,8 +201,8 @@ Container@PLAYER_WIDGETS:
 					Key: Deploy
 					DisableKeyRepeat: true
 					DisableKeySound: true
-					TooltipText: button-command-bar-deploy.tooltip
-					TooltipDesc: button-command-bar-deploy.tooltipdesc
+					TooltipText: Chrome-InGamePlayer-CommandBar-Deploy-Tooltip
+					TooltipDesc: Chrome-InGamePlayer-CommandBar-Deploy-Desc
 					TooltipContainer: TOOLTIP_CONTAINER
 					Children:
 						Image@ICON:
@@ -220,8 +220,8 @@ Container@PLAYER_WIDGETS:
 					Key: Scatter
 					DisableKeyRepeat: true
 					DisableKeySound: true
-					TooltipText: button-command-bar-scatter.tooltip
-					TooltipDesc: button-command-bar-scatter.tooltipdesc
+					TooltipText: Chrome-InGamePlayer-CommandBar-Scatter-Tooltip
+					TooltipDesc: Chrome-InGamePlayer-CommandBar-Scatter-Desc
 					TooltipContainer: TOOLTIP_CONTAINER
 					Children:
 						Image@ICON:
@@ -239,8 +239,8 @@ Container@PLAYER_WIDGETS:
 					Key: Stop
 					DisableKeyRepeat: true
 					DisableKeySound: true
-					TooltipText: button-command-bar-stop.tooltip
-					TooltipDesc: button-command-bar-stop.tooltipdesc
+					TooltipText: Chrome-InGamePlayer-CommandBar-Stop-Tooltip
+					TooltipDesc: Chrome-InGamePlayer-CommandBar-Stop-Desc
 					TooltipContainer: TOOLTIP_CONTAINER
 					Children:
 						Image@ICON:
@@ -256,8 +256,8 @@ Container@PLAYER_WIDGETS:
 					VisualHeight: 0
 					Background: commandbar-button
 					DisableKeySound: true
-					TooltipText: button-command-bar-queue-orders.tooltip
-					TooltipDesc: button-command-bar-queue-orders.tooltipdesc
+					TooltipText: Chrome-InGamePlayer-CommandBar-QueueOrders-Tooltip
+					TooltipDesc: Chrome-InGamePlayer-CommandBar-QueueOrders-Desc
 					TooltipContainer: TOOLTIP_CONTAINER
 					TooltipTemplate: BUTTON_WITH_DESC_HIGHLIGHT_TOOLTIP
 					Children:
@@ -282,8 +282,8 @@ Container@PLAYER_WIDGETS:
 					Key: StanceAttackAnything
 					DisableKeyRepeat: true
 					DisableKeySound: true
-					TooltipText: button-stance-bar-attackanything.tooltip
-					TooltipDesc: button-stance-bar-attackanything.tooltipdesc
+					TooltipText: Chrome-InGamePlayer-StanceBar-AttackAnything-Tooltip
+					TooltipDesc: Chrome-InGamePlayer-StanceBar-AttackAnything-Desc
 					TooltipContainer: TOOLTIP_CONTAINER
 					Children:
 						Image@ICON:
@@ -301,8 +301,8 @@ Container@PLAYER_WIDGETS:
 					Key: StanceDefend
 					DisableKeyRepeat: true
 					DisableKeySound: true
-					TooltipText: button-stance-bar-defend.tooltip
-					TooltipDesc: button-stance-bar-defend.tooltipdesc
+					TooltipText: Chrome-InGamePlayer-StanceBar-Defend-Tooltip
+					TooltipDesc: Chrome-InGamePlayer-StanceBar-Defend-Desc
 					TooltipContainer: TOOLTIP_CONTAINER
 					Children:
 						Image@ICON:
@@ -320,8 +320,8 @@ Container@PLAYER_WIDGETS:
 					Key: StanceReturnFire
 					DisableKeyRepeat: true
 					DisableKeySound: true
-					TooltipText: button-stance-bar-returnfire.tooltip
-					TooltipDesc: button-stance-bar-returnfire.tooltipdesc
+					TooltipText: Chrome-InGamePlayer-StanceBar-ReturnFire-Tooltip
+					TooltipDesc: Chrome-InGamePlayer-StanceBar-ReturnFire-Desc
 					TooltipContainer: TOOLTIP_CONTAINER
 					Children:
 						Image@ICON:
@@ -339,8 +339,8 @@ Container@PLAYER_WIDGETS:
 					Key: StanceHoldFire
 					DisableKeyRepeat: true
 					DisableKeySound: true
-					TooltipText: button-stance-bar-holdfire.tooltip
-					TooltipDesc: button-stance-bar-holdfire.tooltipdesc
+					TooltipText: Chrome-InGamePlayer-StanceBar-HoldFire-Tooltip
+					TooltipDesc: Chrome-InGamePlayer-StanceBar-HoldFire-Desc
 					TooltipContainer: TOOLTIP_CONTAINER
 					Children:
 						Image@ICON:
@@ -366,7 +366,7 @@ Container@PLAYER_WIDGETS:
 					Width: PARENT_WIDTH - 30
 					Height: 25
 					Align: Right
-					Text: Audio Muted
+					Text: Chrome-InGamePlayer-AudioMutedLabel
 					Contrast: true
 		Image@SIDEBAR_BACKGROUND:
 			Logic: AddFactionSuffixLogic
@@ -389,7 +389,7 @@ Container@PLAYER_WIDGETS:
 							Height: 24
 							Background: sidebar-top-button
 							Key: PlaceBeacon
-							TooltipText: Place Beacon
+							TooltipText: Chrome-InGamePlayer-OrderBeaconTooltip
 							TooltipContainer: TOOLTIP_CONTAINER
 							VisualHeight: 0
 							Children:
@@ -404,7 +404,7 @@ Container@PLAYER_WIDGETS:
 							Height: 24
 							Background: sidebar-top-button
 							Key: Sell
-							TooltipText: Sell
+							TooltipText: Chrome-InGamePlayer-OrderSellTooltip
 							TooltipContainer: TOOLTIP_CONTAINER
 							VisualHeight: 0
 							Children:
@@ -419,7 +419,7 @@ Container@PLAYER_WIDGETS:
 							Height: 24
 							Background: sidebar-top-button
 							Key: PowerDown
-							TooltipText: Power Down
+							TooltipText: Chrome-InGamePlayer-OrderPowerDownTooltip
 							TooltipContainer: TOOLTIP_CONTAINER
 							VisualHeight: 0
 							Children:
@@ -434,7 +434,7 @@ Container@PLAYER_WIDGETS:
 							Height: 24
 							Background: sidebar-top-button
 							Key: Repair
-							TooltipText: Repair
+							TooltipText: Chrome-InGamePlayer-OrderRepairTooltip
 							TooltipContainer: TOOLTIP_CONTAINER
 							VisualHeight: 0
 							Children:
@@ -449,7 +449,7 @@ Container@PLAYER_WIDGETS:
 							Height: 24
 							Background: sidebar-top-button
 							Key: Upgrade
-							TooltipText: Upgrade
+							TooltipText: Chrome-InGamePlayer-OrderUpgradeTooltip
 							TooltipContainer: TOOLTIP_CONTAINER
 							VisualHeight: 0
 							Children:
@@ -464,7 +464,7 @@ Container@PLAYER_WIDGETS:
 							Height: 24
 							Background: sidebar-top-button
 							Key: escape
-							TooltipText: Options
+							TooltipText: Chrome-InGamePlayer-OrderOptionsTooltip
 							TooltipContainer: TOOLTIP_CONTAINER
 							DisableWorldSounds: true
 							VisualHeight: 0
@@ -574,8 +574,8 @@ Container@PLAYER_WIDGETS:
 							X: 53
 							Y: 326
 							TooltipContainer: TOOLTIP_CONTAINER
-							ReadyText: READY
-							HoldText: ON HOLD
+							ReadyText: Chrome-InGamePlayer-ProductionReady
+							HoldText: Chrome-InGamePlayer-ProductionHold
 							IconSize: 62, 46
 							IconMargin: 3, 3
 							IconSpriteOffset: -1, -1
@@ -604,7 +604,7 @@ Container@PLAYER_WIDGETS:
 									Height: 26
 									VisualHeight: 0
 									Background: sidebar-production-type-button
-									TooltipText: Buildings
+									TooltipText: Chrome-InGamePlayer-ProductionType-Building
 									TooltipContainer: TOOLTIP_CONTAINER
 									ProductionGroup: Building
 									Key: ProductionTypeBuilding
@@ -620,7 +620,7 @@ Container@PLAYER_WIDGETS:
 									Height: 26
 									VisualHeight: 0
 									Background: sidebar-production-type-button
-									TooltipText: Defense
+									TooltipText: Chrome-InGamePlayer-ProductionType-Defense
 									TooltipContainer: TOOLTIP_CONTAINER
 									ProductionGroup: Defense
 									Key: ProductionTypeDefense
@@ -636,7 +636,7 @@ Container@PLAYER_WIDGETS:
 									Height: 26
 									VisualHeight: 0
 									Background: sidebar-production-type-button
-									TooltipText: Infantry
+									TooltipText: Chrome-InGamePlayer-ProductionType-Infantry
 									TooltipContainer: TOOLTIP_CONTAINER
 									ProductionGroup: Infantry
 									Key: ProductionTypeInfantry
@@ -652,7 +652,7 @@ Container@PLAYER_WIDGETS:
 									Height: 26
 									VisualHeight: 0
 									Background: sidebar-production-type-button
-									TooltipText: Vehicles
+									TooltipText: Chrome-InGamePlayer-ProductionType-Vehicles
 									TooltipContainer: TOOLTIP_CONTAINER
 									ProductionGroup: Vehicle
 									Key: ProductionTypeVehicle
@@ -668,7 +668,7 @@ Container@PLAYER_WIDGETS:
 									Height: 26
 									VisualHeight: 0
 									Background: sidebar-production-type-button
-									TooltipText: Aircraft
+									TooltipText: Chrome-InGamePlayer-ProductionType-Aircraft
 									TooltipContainer: TOOLTIP_CONTAINER
 									ProductionGroup: Aircraft
 									Key: ProductionTypeAircraft
@@ -684,7 +684,7 @@ Container@PLAYER_WIDGETS:
 									Height: 26
 									VisualHeight: 0
 									Background: sidebar-production-type-button
-									TooltipText: Naval
+									TooltipText: Chrome-InGamePlayer-ProductionType-Naval
 									TooltipContainer: TOOLTIP_CONTAINER
 									ProductionGroup: Ship
 									Key: ProductionTypeNaval
@@ -700,7 +700,7 @@ Container@PLAYER_WIDGETS:
 									Height: 26
 									VisualHeight: 0
 									Background: sidebar-production-type-button
-									TooltipText: Upgrades
+									TooltipText: Chrome-InGamePlayer-ProductionType-Upgrades
 									TooltipContainer: TOOLTIP_CONTAINER
 									ProductionGroup: Upgrade
 									Key: ProductionTypeUpgrade
@@ -717,7 +717,7 @@ Container@PLAYER_WIDGETS:
 									Height: 18
 									VisualHeight: 0
 									Background: sidebar-scrollup-button
-									TooltipText: Scroll up
+									TooltipText: Chrome-InGamePlayer-ProductionScrollUpTooltip
 									TooltipContainer: TOOLTIP_CONTAINER
 								Button@SCROLL_DOWN_BUTTON:
 									Logic: AddFactionSuffixLogic
@@ -727,7 +727,7 @@ Container@PLAYER_WIDGETS:
 									Height: 18
 									VisualHeight: 0
 									Background: sidebar-scrolldown-button
-									TooltipText: Scroll down
+									TooltipText: Chrome-InGamePlayer-ProductionScrollDownTooltip
 									TooltipContainer: TOOLTIP_CONTAINER
 				ProductionTabsCA@PRODUCTION_TABS:
 					RightButton: sidebar-production-tab-right-button
@@ -857,11 +857,11 @@ Container@PLAYER_WIDGETS:
 				DropDownButton@HPF_OVERLAY_LOCOMOTOR:
 					Width: PARENT_WIDTH
 					Height: 25
-					Text: Select Locomotor
+					Text: Chrome-InGameDebug-HpfOverlay-Locomotor
 					Font: Regular
 				DropDownButton@HPF_OVERLAY_CHECK:
 					Y: 0 + 35
 					Width: PARENT_WIDTH
 					Height: 25
-					Text: Select BlockedByActor
+					Text: Chrome-InGameDebug-HpfOverlay-BlockedByActor
 					Font: Regular

@@ -21,7 +21,7 @@ namespace OpenRA.Mods.CA.Widgets
 {
 	public class ObserverArmyValuesWidget : Widget
 	{
-		public readonly string HeadingText = "Selected Unit Values";
+		public readonly string HeadingText = "Chrome-InGameObserver-ArmyValues-Heading";
 		public readonly string HeadingFont = "Regular";
 		public readonly string Font = "Bold";
 		public readonly TextAlign Align = TextAlign.Right;
@@ -101,9 +101,10 @@ namespace OpenRA.Mods.CA.Widgets
 				return;
 
 			var y = 0;
-			var headingTextSize = headingFont.Measure(HeadingText);
+			var headingText = Game.Translate(HeadingText);
+			var headingTextSize = headingFont.Measure(headingText);
 			var headingLocation = CalcTextLocation(y, headingTextSize);
-			headingFont.DrawTextWithShadow(HeadingText, headingLocation, Color.White, bgDark, bgDark, 1);
+			headingFont.DrawTextWithShadow(headingText, headingLocation, Color.White, bgDark, bgDark, 1);
 			y += (headingTextSize.Y + 6);
 
 			foreach (var v in armyValues)

@@ -1,0 +1,12 @@
+{
+    "Lua-incapacitation-destroy-airfields": "摧毁敌方所有机场和机坪",
+    "Lua-incapacitation-destroy-aa": "摧毁或瘫痪敌方所有防空建筑",
+    "Lua-incapacitation-tip-intruders": "穿梭者可以通过部署指令 [{0}] 或强制移动进行短距离传送（可以集体传送）。",
+    "Lua-incapacitation-tip-leechers-heal": "榨取者可以通过部署指令 [{0}] 以进入涅槃状态，暂时变成能够治疗附近友方单位的生物质球。",
+    "Lua-incapacitation-tip-leechers-death": "榨取者也会以这种方式避免死亡并尝试重生。无论哪种情况，榨取者在涅槃状态下都相当脆弱。",
+    "Lua-incapacitation-dangerous-unit": "有危险的敌方单位巡逻，建议规避！按 {0} 查看所在地。",
+    "Lua-incapacitation-aa-remaining": "待摧毁的防空建筑： {0} - 待摧毁的机场或机坪： {1} 。",
+    "Lua-incapacitation-leecher-inbound": "更多榨取者将在20秒后抵达战场。",
+    "Lua-incapacitation-intruder-inbound": "更多穿梭者将在20秒后抵达战场。",
+    "Actor-LeecherMission-Attributes": "• 攻击可以瘫痪发电厂并减速目标\n• 涅槃状态下，持续回复自身与周围友方单位的生命值\n• 主动技能：涅槃重构"
+}

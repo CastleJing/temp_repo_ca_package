@@ -1,0 +1,12 @@
+{
+	"Actor-EMPDrone-Name": "None",
+	"Game-CA-Dropdown-Respawns-Description": "None",
+	"Game-CA-Dropdown-Respawns-Label": "None",
+	"Map-Author": "Darkademic & Gandorques Hikla",
+	"Map-Briefing": "The Allies are now gripped by fear and suspicion. We must seize this opportunity to further destabilize their uneasy alliance with GDI.\n\nVery recently GDI launched one of their orbital weapons platforms. Both groups are being cautious about what information they give each other. The Allies were only partially informed and are predictably concerned, given recent events.\n\nLet us turn their fear into anger. Take control of GDI's Ion Cannon control systems and use the weapon against the Allies.",
+	"Map-Coop-Objectives-Prefix": "Initial Objectives",
+	"Map-Coop-Objectives-Text": "• Hack the GDI Advanced Communications Center.\n• Cut off the Allied base and destroy it using the Ion Cannon.",
+	"Map-Respawn-disabled": "None",
+	"Map-Respawn-enabled": "None",
+	"Map-Title": "08: Subversion Co-op"
+}

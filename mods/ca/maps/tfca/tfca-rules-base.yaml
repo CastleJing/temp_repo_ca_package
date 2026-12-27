@@ -105,7 +105,7 @@ Player:
 		Default: global.singlequeue
 		Visible: False
 		Values:
-			global.singlequeue: options-queuetype.singlequeue
+			global.singlequeue: Actor-Player-QueueType_singlequeue-Name
 	Shroud:
 		ExploredMapCheckboxEnabled: True
 		ExploredMapCheckboxVisible: True

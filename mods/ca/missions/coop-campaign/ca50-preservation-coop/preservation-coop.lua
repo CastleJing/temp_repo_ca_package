@@ -105,7 +105,7 @@ AfterTick = function()
 end
 
 SetChargeStatusText = function(chargePerc)
-	UserInterface.SetMissionText("Gateway charge progress: " .. chargePerc .. "% - Time remaining: " .. UtilsCA.FormatTimeForGameSpeed(GatewayChargeTicks), HSLColor.Yellow)
+	UserInterface.SetMissionText(UserInterface.GetFluentMessage("Lua-preservation-coop-gateway-charge-time", { ["0"] = tostring(chargePerc), ["1"] = UtilsCA.FormatTimeForGameSpeed(GatewayChargeTicks) }), HSLColor.Yellow)
 end
 
 ShowGatewayChargeTip = function()

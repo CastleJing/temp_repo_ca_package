@@ -7,15 +7,15 @@ SS:
 		BuildAtProductionType: Submarine
 		BuildPaletteOrder: 30
 		Prerequisites: ~spen, ~techlevel.low
-		Description: Submerged anti-ship unit armed with torpedoes.
+		Description: Actor-SS-Description
 	TooltipExtras:
-		Strengths: • Strong vs Naval Units
-		Weaknesses: • Cannot attack Ground Units, Aircraft
-		Attributes: • Detects other submarines
+		Strengths: Actor-SS-Strengths
+		Weaknesses: Actor-SS-Weaknesses
+		Attributes: Actor-SS-Attributes
 	Valued:
 		Cost: 950
 	Tooltip:
-		Name: Submarine
+		Name: Actor-SS-Name
 	UpdatesPlayerStatistics:
 		AddToArmyValue: true
 	Health:
@@ -77,15 +77,15 @@ MSUB:
 		BuildAtProductionType: Submarine
 		BuildPaletteOrder: 60
 		Prerequisites: ~spen, stek, ~techlevel.high
-		Description: Submerged anti-ground siege unit.
+		Description: Actor-MSUB-Description
 	TooltipExtras:
-		Strengths: • Strong vs Buildings, Ground Units
-		Weaknesses: • Weak vs Naval Units\n• Cannot attack Aircraft
-		Attributes: • Detects other submarines
+		Strengths: Actor-MSUB-Strengths
+		Weaknesses: Actor-MSUB-Weaknesses
+		Attributes: Actor-MSUB-Attributes
 	Valued:
 		Cost: 1650
 	Tooltip:
-		Name: Missile Submarine
+		Name: Actor-MSUB-Name
 	UpdatesPlayerStatistics:
 		AddToArmyValue: true
 	Health:
@@ -129,15 +129,15 @@ DD:
 		BuildAtProductionType: Boat
 		BuildPaletteOrder: 40
 		Prerequisites: ~syrd, anyradar, ~techlevel.medium
-		Description: Fast multi-role ship.
+		Description: Actor-DD-Description
 	TooltipExtras:
-		Strengths: • Strong vs Naval Units, Vehicles, Aircraft
-		Weaknesses: • Weak vs Infantry
-		Attributes: • Detects submarines
+		Strengths: Actor-DD-Strengths
+		Weaknesses: Actor-DD-Weaknesses
+		Attributes: Actor-DD-Attributes
 	Valued:
 		Cost: 1000
 	Tooltip:
-		Name: Destroyer
+		Name: Actor-DD-Name
 	UpdatesPlayerStatistics:
 		AddToArmyValue: true
 	Health:
@@ -204,14 +204,14 @@ CA:
 		BuildAtProductionType: Boat
 		BuildPaletteOrder: 50
 		Prerequisites: ~syrd, atek, ~techlevel.high
-		Description: Very slow long-range bombardment ship.
+		Description: Actor-CA-Description
 	TooltipExtras:
-		Strengths: • Strong vs Buildings, Ground Units
-		Weaknesses: • Weak vs Naval Units\n• Cannot attack Aircraft
+		Strengths: Actor-CA-Strengths
+		Weaknesses: Actor-MSUB-Weaknesses
 	Valued:
 		Cost: 2000
 	Tooltip:
-		Name: Cruiser
+		Name: Actor-CA-Name
 	UpdatesPlayerStatistics:
 		AddToArmyValue: true
 	Health:
@@ -276,14 +276,14 @@ LST:
 		Queue: ShipSQ, ShipMQ
 		BuildPaletteOrder: 10
 		Prerequisites: ~techlevel.low
-		Description: General-purpose naval transport.
+		Description: Actor-LST-Description
 	TooltipExtras:
-		Weaknesses: • Unarmed
-		Attributes: • Can carry vehicles and infantry
+		Weaknesses: Actor-LST-Weaknesses
+		Attributes: Actor-LST-Attributes
 	Valued:
 		Cost: 700
 	Tooltip:
-		Name: Transport
+		Name: Actor-LST-Name
 	UpdatesPlayerStatistics:
 		AddToArmyValue: true
 	Health:
@@ -353,15 +353,15 @@ PT:
 		BuildAtProductionType: Boat
 		BuildPaletteOrder: 20
 		Prerequisites: ~syrd, ~techlevel.low
-		Description: Light scout & support ship.
+		Description: Actor-PT-Description
 	TooltipExtras:
-		Strengths: • Strong vs Naval Units
-		Weaknesses: • Weak vs Ground Units\n• Cannot attack Aircraft
-		Attributes: • Detects submarines
+		Strengths: Actor-PT-Strengths
+		Weaknesses: Actor-PT-Weaknesses
+		Attributes: Actor-PT-Attributes
 	Valued:
 		Cost: 500
 	Tooltip:
-		Name: Gunboat
+		Name: Actor-PT-Name
 	UpdatesPlayerStatistics:
 		AddToArmyValue: true
 	Health:
@@ -415,15 +415,15 @@ PT2:
 		BuildPaletteOrder: 20
 		Prerequisites: ~syrd.gdi, ~techlevel.low
 		IconPalette: chrometd
-		Description: Light scout & support ship armed with guided missiles.
+		Description: Actor-PT2-Description
 	TooltipExtras:
-		Strengths: • Strong vs Submarines, Aircraft
-		Weaknesses: • Weak vs Ground Units
-		Attributes: • Detects submarines
+		Strengths: Actor-PT2-Strengths
+		Weaknesses: Actor-PT2-Weaknesses
+		Attributes: Actor-PT2-Attributes
 	Valued:
 		Cost: 750
 	Tooltip:
-		Name: Patrol Boat
+		Name: Actor-PT2-Name
 	UpdatesPlayerStatistics:
 		AddToArmyValue: true
 	Health:
@@ -490,15 +490,15 @@ DD2:
 		BuildPaletteOrder: 40
 		IconPalette: chrometd
 		Prerequisites: ~syrd.gdi, anyradar, ~techlevel.medium
-		Description: Advanced warship armed with a powerful railgun.
+		Description: Actor-DD2-Description
 	TooltipExtras:
-		Strengths: • Strong vs Naval Units, Vehicles
-		Weaknesses: • Cannot attack Aircraft
-		Attributes: • Detects submarines
+		Strengths: Actor-DD2-Strengths
+		Weaknesses: Actor-DD2-Weaknesses
+		Attributes: Actor-DD2-Attributes
 	Valued:
 		Cost: 1000
 	Tooltip:
-		Name: Frigate
+		Name: Actor-DD2-Name
 	UpdatesPlayerStatistics:
 		AddToArmyValue: true
 	Health:
@@ -590,15 +590,15 @@ SS2:
 		BuildAtProductionType: Submarine
 		BuildPaletteOrder: 30
 		Prerequisites: ~spen.nod, ~techlevel.low
-		Description: Submerged anti-ship unit armed with torpedoes.
+		Description: Actor-SS2-Description
 	TooltipExtras:
-		Strengths: • Strong vs Naval Units
-		Weaknesses: • Cannot attack Ground Units, Aircraft
-		Attributes: • Detects other submarines
+		Strengths: Actor-SS2-Strengths
+		Weaknesses: Actor-SS2-Weaknesses
+		Attributes: Actor-SS2-Attributes
 	Valued:
 		Cost: 950
 	Tooltip:
-		Name: Attack Submarine
+		Name: Actor-SS2-Name
 	UpdatesPlayerStatistics:
 		AddToArmyValue: true
 	Health:
@@ -660,15 +660,15 @@ ISUB:
 		BuildAtProductionType: Submarine
 		BuildPaletteOrder: 30
 		Prerequisites: ~spen.nod, tmpl, ~techlevel.high
-		Description: Submerged unit armed with extreme long-range missiles.
+		Description: Actor-ISUB-Description
 	TooltipExtras:
-		Strengths: • Strong vs Buildings, Ground Units
-		Weaknesses: • Weak vs Naval Units\n• Cannot attack Aircraft
-		Attributes: • Missiles can be shot down by static anti-air defenses\n• Detects other submarines
+		Strengths: Actor-ISUB-Strengths
+		Weaknesses: Actor-MSUB-Weaknesses
+		Attributes: Actor-ISUB-Attributes
 	Valued:
 		Cost: 2000
 	Tooltip:
-		Name: ICBM Submarine
+		Name: Actor-ISUB-Name
 	UpdatesPlayerStatistics:
 		AddToArmyValue: true
 	Health:
@@ -728,7 +728,7 @@ ICBM:
 	Valued:
 		Cost: 50
 	Tooltip:
-		Name: ICBM
+		Name: Actor-ICBM-Name
 	Health:
 		HP: 7500
 	BallisticMissile:
@@ -764,15 +764,15 @@ CV:
 		Queue: ShipSQ, ShipMQ
 		BuildPaletteOrder: 60
 		Prerequisites: ~syrd.gdi, gtek, ~techlevel.high
-		Description: Carrier that launches a squadron of Hornet drone aircraft.
+		Description: Actor-CV-Description
 	TooltipExtras:
-		Strengths: • Strong vs Ground Units, Buildings
-		Weaknesses: • Cannot attack Aircraft
-		Attributes: • Hornets only targetable by static anti-air defenses
+		Strengths: Actor-CV-Strengths
+		Weaknesses: Actor-CV-Weaknesses
+		Attributes: Actor-CV-Attributes
 	Valued:
 		Cost: 2000
 	Tooltip:
-		Name: Drone Carrier
+		Name: Actor-CV-Name
 	UpdatesPlayerStatistics:
 		AddToArmyValue: true
 	Health:
@@ -841,14 +841,14 @@ SB:
 		BuildPaletteOrder: 20
 		IconPalette: chrometd
 		Prerequisites: ~spen.nod, ~techlevel.low
-		Description: Fast scout boat, armed with rockets.
+		Description: Actor-SB-Description
 	TooltipExtras:
-		Strengths: • Strong vs Naval Units, Ground Vehicles, Aircraft
-		Weaknesses: • Weak vs Infantry
+		Strengths: Actor-SB-Strengths
+		Weaknesses: Actor-SB-Weaknesses
 	Valued:
 		Cost: 500
 	Tooltip:
-		Name: Recon Boat
+		Name: Actor-SB-Name
 	UpdatesPlayerStatistics:
 		AddToArmyValue: true
 	Health:
@@ -898,15 +898,15 @@ SEAS:
 		Queue: ShipSQ, ShipMQ
 		BuildPaletteOrder: 20
 		Prerequisites: ~spen, ~techlevel.low
-		Description: Light scout & support ship.
+		Description: Actor-SEAS-Description
 	TooltipExtras:
-		Strengths: • Strong vs Aircraft, Infantry
-		Weaknesses: • Weak vs Naval Units, Vehicles
-		Attributes: • Detects submarines
+		Strengths: Actor-SEAS-Strengths
+		Weaknesses: Actor-SEAS-Weaknesses
+		Attributes: Actor-SEAS-Attributes
 	Valued:
 		Cost: 600
 	Tooltip:
-		Name: Sea Scorpion
+		Name: Actor-SEAS-Name
 	UpdatesPlayerStatistics:
 		AddToArmyValue: true
 	Health:

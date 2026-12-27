@@ -301,8 +301,8 @@ local function SyncObjectives()
 	local texts = {
 		primary = "Primary",
 		secondary = "Secondary",
-		newPrimary = "New primary objective",
-		newSecondary = "New secondary objective"
+		newPrimary = UserInterface.GetFluentMessage("Notification-NewPrimaryObjective"),
+		newSecondary = UserInterface.GetFluentMessage("Notification-NewSecondaryObjective")
 	}
 
 	Trigger.OnObjectiveAdded(MainPlayer, function(_, obid)
@@ -343,7 +343,7 @@ local function SyncObjectives()
 			player.MarkCompletedObjective(obid)
 			if player.IsLocalPlayer then
 				Media.PlaySoundNotification(player, "AlertBleep")
-				Media.DisplayMessage(MainPlayer.GetObjectiveDescription(obid), "Objective completed", HSLColor.LimeGreen)
+				Media.DisplayMessage(MainPlayer.GetObjectiveDescription(obid), UserInterface.GetFluentMessage("Notification-ObjectiveCompleted"), HSLColor.LimeGreen)
 			end
 		end)
 	end)
@@ -353,7 +353,7 @@ local function SyncObjectives()
 			player.MarkFailedObjective(obid)
 			if player.IsLocalPlayer then
 				Media.PlaySoundNotification(player, "AlertBleep")
-				Media.DisplayMessage(MainPlayer.GetObjectiveDescription(obid), "Objective failed", HSLColor.Red)
+				Media.DisplayMessage(MainPlayer.GetObjectiveDescription(obid), UserInterface.GetFluentMessage("Notification-ObjectiveFailed"), HSLColor.Red)
 			end
 		end)
 	end)
@@ -376,58 +376,58 @@ PlayerDefeatedOrDisconnected = function(player)
 		Media.PlaySpeechNotification(player, "Lose")
 	end)
 
-	local surrenderMessages = {
-		"PID's not surrenderin'! PID's passed on! This Commander is no more! They have ceased to be! PID's expired and gone to meet their maker! PID's a stiff! Bereft of life, PID rests in peace! If you hadn't nailed them to the playerlist, PID'd be pushing up the daisies! Their metabolic processes are now history! PID's off the twig! PID's kicked the bucket, PID's shuffled off their mortal coil, run down the curtain and joined the bleedin' choir invisible!! THIS IS AN EX-COMMANDER!!",
-		"We noticed that PID went AWOL. All troops under their command will be reassigned.",
-		"We are sad to announce that PID is lost in the Combat Zone. We can't afford a search party. All units, regroup.",
-		"PID has abandoned the operation. Their assets are now under joint command.",
-		"Commander PID has failed to report in. All units will be redistributed.",
-		"PID is MIA. Remaining forces are now reassigned to active commanders.",
-		"Reports confirm that PID is no longer in the fight. Reallocating resources.",
-		"High Command suspects PID was compromised. Their troops are now yours.",
-		"PID pulled out. Their units remain. Use them wisely.",
-		"We've lost contact with PID. Taking control of their remaining forces.",
-		"PID has been deemed unfit for command. Reassigning assets.",
-		"No further transmissions from PID. Their troops now fall under unified command.",
-		"High Command regrets to inform that PID has been silenced. Units are being reassigned.",
-		"Another Commander down: PID. Their legacy continues through their troops.",
-		"PID's command channel went dark. Redirecting all forces to surviving operatives.",
-		"Surrender confirmed from PID. Their units will continue the fight without them.",
-		"PID's resignation has been accepted... by force. Reassigning units.",
-		"Satellite link to PID severed. Their war assets are now at your disposal.",
-		"Combat stress got the better of PID. Picking up the slack.",
-		"Casualty of war: PID. All operable units reassigned to remaining players.",
-		"Command vacancy filled. PID's units will continue under new leadership.",
-		"PID has paid the ultimate price. Their forces are yours to command.",
-		"War spares no one. PID has fallen. Their troops remain.",
-		"PID has been promoted to civilian. By force. Units reassigned.",
-		"PID tripped on a landmine and career-ending shame. Units reassigned.",
-		"PID forgot to pay their command subscription. Reallocating troops.",
-		"PID's command authority revoked. Initiating redistribution of forces.",
-		"Command integrity of PID compromised. Units transferring to secure channels.",
-		"PID's signal is gone. Let their sacrifice not be in vain.",
-		"Command silence from PID. Reallocation of units underway.",
-		"PID fell to the chaos of war. Their forces continue the mission.",
-		"Confirmed KIA: PID. Taking operational control of remaining assets.",
-		"PID's command integrity shattered. Their war effort continues through us.",
-		"Another ghost in the fog: PID. Let their units be our resolve.",
-		"Transmission lost. PID is no more. We fight on.",
-		"PID has ragequit real life. You get their toys.",
-		"PID left the oven on. They've gone home. You're in charge now.",
-		"PID suffered from sudden strategic incompetence. Assets reallocated.",
-		"PID experienced spontaneous desk flipping. Their troops are free real estate.",
-		"Last known words of PID: 'Watch this!' Reassigning units.",
-		"PID achieved a higher state of 'not our problem'. You take it from here.",
-		"Command code: FAIL-STATE. PID's forces now under community management.",
-		"We've promoted PID to field observer. Very, very far from the field.",
-		"PID has been debriefed from active duty. Units reassigned.",
-		"Command slot vacated: PID. Assets redistributed.",
-		"PID no longer reports to HQ. Taking direct control of their forces.",
-		"Operational handover complete for PID. Troops reassigned.",
-		"Command continuity protocol activated. PID's assets now reassigned.",
-		"PID has disengaged. Their units now fall under surviving command.",
-		"Control signal lost from PID. Integrating their forces.",
-		"PID has relinquished control. Remaining assets transferred."
+local surrenderMessages = {
+		"Game-CA-Coop-Surrender-01",
+		"Game-CA-Coop-Surrender-02",
+		"Game-CA-Coop-Surrender-03",
+		"Game-CA-Coop-Surrender-04",
+		"Game-CA-Coop-Surrender-05",
+		"Game-CA-Coop-Surrender-06",
+		"Game-CA-Coop-Surrender-07",
+		"Game-CA-Coop-Surrender-08",
+		"Game-CA-Coop-Surrender-09",
+		"Game-CA-Coop-Surrender-10",
+		"Game-CA-Coop-Surrender-11",
+		"Game-CA-Coop-Surrender-12",
+		"Game-CA-Coop-Surrender-13",
+		"Game-CA-Coop-Surrender-14",
+		"Game-CA-Coop-Surrender-15",
+		"Game-CA-Coop-Surrender-16",
+		"Game-CA-Coop-Surrender-17",
+		"Game-CA-Coop-Surrender-18",
+		"Game-CA-Coop-Surrender-19",
+		"Game-CA-Coop-Surrender-20",
+		"Game-CA-Coop-Surrender-21",
+		"Game-CA-Coop-Surrender-22",
+		"Game-CA-Coop-Surrender-23",
+		"Game-CA-Coop-Surrender-24",
+		"Game-CA-Coop-Surrender-25",
+		"Game-CA-Coop-Surrender-26",
+		"Game-CA-Coop-Surrender-27",
+		"Game-CA-Coop-Surrender-28",
+		"Game-CA-Coop-Surrender-29",
+		"Game-CA-Coop-Surrender-30",
+		"Game-CA-Coop-Surrender-31",
+		"Game-CA-Coop-Surrender-32",
+		"Game-CA-Coop-Surrender-33",
+		"Game-CA-Coop-Surrender-34",
+		"Game-CA-Coop-Surrender-35",
+		"Game-CA-Coop-Surrender-36",
+		"Game-CA-Coop-Surrender-37",
+		"Game-CA-Coop-Surrender-38",
+		"Game-CA-Coop-Surrender-39",
+		"Game-CA-Coop-Surrender-40",
+		"Game-CA-Coop-Surrender-41",
+		"Game-CA-Coop-Surrender-42",
+		"Game-CA-Coop-Surrender-43",
+		"Game-CA-Coop-Surrender-44",
+		"Game-CA-Coop-Surrender-45",
+		"Game-CA-Coop-Surrender-46",
+		"Game-CA-Coop-Surrender-47",
+		"Game-CA-Coop-Surrender-48",
+		"Game-CA-Coop-Surrender-49",
+		"Game-CA-Coop-Surrender-50",
+		"Game-CA-Coop-Surrender-51",
 	}
 
 	--Media.DisplayMessage("Number of Bullshit Messages: " .. #surrenderMessages)
@@ -435,11 +435,11 @@ PlayerDefeatedOrDisconnected = function(player)
 		if not MessageCooldown then
 			MessageCooldown = true
 			local messageIndex = Utils.RandomInteger(1, #surrenderMessages)
-			local selectedMessage = surrenderMessages[messageIndex]
+			local selectedMessage = UserInterface.GetFluentMessage(surrenderMessages[messageIndex])
 			local playerName = player.Name
 			if selectedMessage ~= nil then
 				local formattedMessage = string.gsub(selectedMessage, "PID", playerName)
-				Media.DisplayMessage(formattedMessage, "High Command", player.Color)
+				Media.DisplayMessage(formattedMessage, "Game-CA-Coop-HighCommand", player.Color)
 			end
 		end
 	end)
@@ -749,7 +749,7 @@ local function SetExtraMines()
 			Utils.Do(AllSpawners,function(SID)
 				SID.Destroy()
 			end)
-			Media.DisplayMessage("All resource spawners are deleted now. Good luck!")
+			Media.DisplayMessage(UserInterface.GetFluentMessage("Game-CA-Coop-NoSpawners"))
 		end)
 	end
 end
@@ -1068,3 +1068,4 @@ SetupRefAndSilosCaptureCredits = function(player)
 		end)
 	end)
 end
+

@@ -52,10 +52,9 @@ end
 
 UpdateObjectiveMessage = function()
 	if FieldsClearedAndBeingHarvested == 6 then
-		UserInterface.SetMissionText("6 of 6 fields occupied.\n   Maintain for " .. UtilsCA.FormatTimeForGameSpeed(TimerTicks), HSLColor.Lime)
+		UserInterface.SetMissionTextWithArgs("Lua-proliferation-fields-occupied", { UtilsCA.FormatTimeForGameSpeed(TimerTicks) }, HSLColor.Lime)
 	else
-		local missionText = FieldsClearedAndBeingHarvested .. " of 6 fields occupied  -  Next reinforcement threshold: $" .. TotalFundsDisplay .. "/" .. NextReinforcementThreshold
-		UserInterface.SetMissionText(missionText, HSLColor.Yellow)
+		UserInterface.SetMissionTextWithArgs("Lua-proliferation-fields-progress", { tostring(FieldsClearedAndBeingHarvested), tostring(TotalFundsDisplay), tostring(NextReinforcementThreshold) }, HSLColor.Yellow)
 	end
 end
 
@@ -91,7 +90,7 @@ CheckColonyPlatform = function()
 				Trigger.AfterDelay(DateTime.Seconds(1), function()
 					if p.IsLocalPlayer then
 						Media.PlaySpeechNotification(p, "ReinforcementsArrived")
-						Notification("Reinforcements have arrived.")
+						Notification("Lua-proliferation-reinforcements-arrived")
 						Beacon.New(p, McvReplace.CenterPosition)
 					end
 					Reinforcements.Reinforce(p, { "smcv" }, { McvReplace.Location })

@@ -25,9 +25,11 @@ World:
 		Default: 0
 		Locked: True
 	LobbyMissionInfo@InitialObjectives:
-		Prefix: Initial Objectives
-		Text: • Establish and secure harvesting operations at all Tiberium fields.\n• Remove all Nod harvesting operations.
+		Prefix: Map-Coop-Objectives-Prefix
+		Text: Map-Coop-Objectives-Text
 
 ^SendCashPower:
 	SendCashPower@SendCash:
 		Prerequisites: ~disabled
+
+

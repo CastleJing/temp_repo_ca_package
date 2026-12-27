@@ -96,7 +96,7 @@ AssumeControl = function(player, side)
 	SideAssumedControl[side] = true
 
 	if player.IsLocalPlayer then
-		Notification("Command transfer complete.")
+		Notification("Lua-dissection-command-transfer-complete")
 		MediaCA.PlaySound(MissionDir .. "/r_transfer.aud", 2)
 	end
 

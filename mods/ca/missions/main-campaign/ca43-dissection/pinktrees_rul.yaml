@@ -864,7 +864,7 @@ temple:
 		Footprint: xxx xxx xxx
 		Dimensions: 3, 3
 	Tooltip:
-		Name: Ruined temple
+		Name: Actor-temple-Name
 
 grtilled0:
 	Inherits@CMT: ^CustomMapDebris

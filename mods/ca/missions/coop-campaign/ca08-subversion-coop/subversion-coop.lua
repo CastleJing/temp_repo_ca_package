@@ -87,13 +87,13 @@ function ShowIonScoreboard()
 		return a.Score > b.Score
 	end)
 
-	local sb = "---Damage Leaderboard---\n"
+	local sb = UserInterface.GetFluentMessage("Lua-subversion-coop-damage-leaderboard") .. "\n"
 	local rank = 1
 	for _, entry in ipairs(IonCannonDamage) do
 		sb = sb .. string.format("%d) %-12s  %8d\n", rank, entry.Player.Name, entry.Score)
 		rank = rank + 1
 	end
 
-	local msg = "\n\n\n\n\n\n\n\nDestroy bridges then use the Ion Cannon to destroy the Allied base.\n" .. sb
+	local msg = "\n\n\n\n\n\n\n\n" .. UserInterface.GetFluentMessage("Lua-subversion-coop-destroy-bridges-ion") .. "\n" .. sb
 	UserInterface.SetMissionText(msg, HSLColor.Yellow)
 end

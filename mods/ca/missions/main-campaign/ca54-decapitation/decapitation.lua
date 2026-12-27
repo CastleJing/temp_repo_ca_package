@@ -347,7 +347,7 @@ WorldLoaded = function()
 
 	MeteorStrikeIntensity = 1
 	MeteorStrikeCount = 0
-	ObjectiveDestroySpires = ScrinRebels.AddObjective("Destroy all Overlord spires.")
+	ObjectiveDestroySpires = ScrinRebels.AddObjective("Lua-decapitation-destroy-spires")
 	UpdateObjectiveMessage()
 
 	Utils.Do(Spires, function(spire)
@@ -375,14 +375,14 @@ WorldLoaded = function()
 		if not ScrinRebels.IsObjectiveCompleted(ObjectiveDestroySpires) then
 			ScrinRebels.MarkCompletedObjective(ObjectiveDestroySpires)
 			Trigger.AfterDelay(AdjustTimeForGameSpeed(DateTime.Seconds(2)), function()
-				Media.DisplayMessage("My will is eternal! As will be your suffering!", "Scrin Overlord", HSLColor.FromHex("7700FF"))
+				Media.DisplayMessage("Lua-decapitation-overlord-my-will", "Lua-decapitation-speaker-scrin-overlord", HSLColor.FromHex("7700FF"))
 				MediaCA.PlaySound(MissionDir .. "/ovld_eternal.aud", 2)
 			end)
 		end
 	end)
 
 	Trigger.AfterDelay(AdjustTimeForGameSpeed(DateTime.Seconds(4)), function()
-		Media.DisplayMessage("The total destruction of your treacherous kind is at hand! The rebellion will burn!", "Scrin Overlord", HSLColor.FromHex("7700FF"))
+		Media.DisplayMessage("Lua-decapitation-overlord-destruction", "Lua-decapitation-speaker-scrin-overlord", HSLColor.FromHex("7700FF"))
 		MediaCA.PlaySound(MissionDir .. "/ovld_totaldestruction.aud", 2)
 	end)
 
@@ -515,23 +515,23 @@ InitScrin = function()
 					Trigger.AfterDelay(AdjustTimeForGameSpeed(DateTime.Seconds(3)), function()
 						if not FirstTauntUsed then
 							FirstTauntUsed = true
-							Media.DisplayMessage("Traitors, meet your end!", "Scrin Overlord", HSLColor.FromHex("7700FF"))
+							Media.DisplayMessage("Lua-decapitation-overlord-traitors", "Lua-decapitation-speaker-scrin-overlord", HSLColor.FromHex("7700FF"))
 							MediaCA.PlaySound(MissionDir .. "/ovld_traitors.aud", 2)
 
 							Trigger.AfterDelay(AdjustTimeForGameSpeed(DateTime.Seconds(5)), function()
-								ObjectiveDestroyVanquisher = ScrinRebels.AddObjective("Destroy the Overlord's flagship.")
-								Notification("The Overlord is protecting the spires with his flagship, the Vanquisher. In turn, the spires are acting as shield batteries and recall nodes for the battleship. Destroy all the spires, then you will be able to eliminate the Vanquisher.")
+								ObjectiveDestroyVanquisher = ScrinRebels.AddObjective("Lua-decapitation-destroy-flagship")
+								Notification("Lua-decapitation-vanquisher-warning")
 								MediaCA.PlaySound(MissionDir .. "/s_vanquisher.aud", 2)
 							end)
 
 						elseif not SecondTauntUsed then
 							SecondTauntUsed = true
-							Media.DisplayMessage("Feel my wrath!", "Scrin Overlord", HSLColor.FromHex("7700FF"))
+							Media.DisplayMessage("Lua-decapitation-overlord-wrath", "Lua-decapitation-speaker-scrin-overlord", HSLColor.FromHex("7700FF"))
 							MediaCA.PlaySound(MissionDir .. "/ovld_wrath.aud", 2)
 
 						elseif not ThirdTauntUsed then
 							ThirdTauntUsed = true
-							Media.DisplayMessage("Earth will fall!", "Scrin Overlord", HSLColor.FromHex("7700FF"))
+							Media.DisplayMessage("Lua-decapitation-overlord-earth-will-fall", "Lua-decapitation-speaker-scrin-overlord", HSLColor.FromHex("7700FF"))
 							MediaCA.PlaySound(MissionDir .. "/ovld_earth.aud", 2)
 						end
 					end)
@@ -547,7 +547,7 @@ InitScrin = function()
 		MeteorProvider = Actor.Create("owrath.provider", true, { Owner = Scrin })
 
 		Trigger.AfterDelay(AdjustTimeForGameSpeed(DateTime.Seconds(8)), function()
-			Notification("The Overlord's spires are pulling down Tiberium meteors with increasing frequency. We must destroy the spires before we are overwhelmed.")
+			Notification("Lua-decapitation-spires-meteors")
 			MediaCA.PlaySound(MissionDir .. "/s_meteors.aud", 2)
 		end)
 
@@ -701,11 +701,11 @@ UpdateObjectiveMessage = function()
 	local missionText
 
 	if ScrinRebels.IsObjectiveCompleted(ObjectiveDestroySpires) then
-		missionText = "Destroy the Overlord's flagship"
+		missionText = UserInterface.GetFluentMessage("Lua-decapitation-destroy-flagship-missiontext")
 	else
-		missionText = "Spires remaining: " .. #Utils.Where(Spires, function(spire) return not spire.IsDead end)
+		missionText = UserInterface.GetFluentMessage("Lua-decapitation-spires-remaining", { ["0"] = tostring(#Utils.Where(Spires, function(spire) return not spire.IsDead end)) })
 		if MeteorsStarted then
-			missionText = missionText .. " -- Meteor intensity level: " .. MeteorStrikeIntensity
+			missionText = missionText .. UserInterface.GetFluentMessage("Lua-decapitation-meteor-intensity", { ["0"] = tostring(MeteorStrikeIntensity) })
 		end
 	end
 

@@ -2,11 +2,11 @@ World:
 	LuaScript:
 		Scripts: campaign.lua, coop.lua, ca|missions/main-campaign/ca17-domination/domination.lua, domination-coop.lua
 	LobbyMissionInfo@InitialObjectives:
-		Prefix: Initial Objectives
-		Text: • Steal Nod encryption codes using Thief.\n• Destroy Temple of Nod.
+		Prefix: Map-Coop-Objectives-Prefix
+		Text: Map-Coop-Objectives-Text
 	LobbyMissionInfo@Notes:
-		Prefix: Note
-		Text: Respawns can be enabled for this mission.
+		Prefix: Map-Coop-Objectives-Prefix
+		Text: Map-Coop-Objectives-Text
 		PrefixColor: FF9900
 		TextColor: FF9900
 
@@ -30,9 +30,11 @@ YURI.Clone:
 		Class: yuri
 	-Encyclopedia:
 	Tooltip:
-		Name: Yuri Clone
+		Name: Actor-YuriClone-Name
 
 # Captured buildings provide proxy
 ^BasicBuilding:
 	CreateProxyActorForAllies:
 		RequiresPlayableOwner: False
+
+

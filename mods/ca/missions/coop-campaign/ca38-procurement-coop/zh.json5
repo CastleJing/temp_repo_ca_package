@@ -1,0 +1,11 @@
+{
+  "Lua-procurement-acquire-chinese-weapons": "获取中国制的武器装备",
+  "Lua-procurement-capture-a-gdi": "占领一座GDI通讯中心",
+  "Lua-procurement-comrade-general-we": "将军同志，我们有理由相信，GDI的通讯网络中一定存储着某些重要情报！不惜一切代价，占领一座通讯中心！",
+  "Lua-procurement-reinforcements-have-arrived": "我方援军已抵达",
+  "Lua-procurement-remove-the-gdi": "肃清此地区的GDI武装力量",
+  "Lua-procurement-signal-flare-detected": "侦测到信号弹；按 {0} 查看位置。",
+  "Lua-procurement-speaker-premier-cherdenko": "查丹科总理",
+  "Lua-procurement-the-chinese-are": "中国人正对我们发起了反击！",
+  "Lua-procurement-destroy-outpost": "摧毁GDI前哨站以获取增援"
+}

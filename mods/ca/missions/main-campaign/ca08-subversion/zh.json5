@@ -1,0 +1,17 @@
+{
+    "Lua-subversion-tip-hackers": "黑客可以骇入敌方建筑和无人单位，从而实现远程控制的效果。",
+    "Lua-subversion-tip-stealth": "敌方防御建筑具备侦测隐形的能力。距离敌方步兵过近也会导致隐形单位暴露。",
+    "Lua-subversion-hack-ion": "骇入GDI高级通讯中心",
+    "Lua-subversion-tip-mammoth-drone": "侦测到全自动猛犸坦克。使用黑客骇入此载具以夺取其控制权。",
+    "Lua-subversion-tip-guards": "前方守卫部队过多。请找到合适的方法突破他们的防线。",
+    "Lua-subversion-emp-drone": "那台机动电磁脉冲发射车或许能派上用场...",
+    "Lua-subversion-speaker-hacker": "黑客",
+    "Lua-subversion-destroy-allied-base": "使用星轨离子炮摧毁盟军基地",
+    "Lua-subversion-destroy-bridges": "摧毁通往盟军基地的桥梁",
+    "Lua-subversion-commando-respawn": "我方突击队员将在20秒后抵达战场",
+    "Lua-subversion-hacker-respawn": "我方黑客将在20秒后抵达战场",
+    "Lua-subversion-stealth-tank-respawn": "我方隐形坦克将在20秒后抵达战场",
+    "Actor-EMPDrone-Name": "机动电磁脉冲发射车",
+    "Actor-HackerRemoteControl-Attributes": "• 可以从远处骇入敌方建筑或无人机以夺取控制权\n• 黑客死亡则控制失效",
+    "Actor-HospitalControlled-TooltipExtrasDescription": "占领后可治疗附近步兵"
+}

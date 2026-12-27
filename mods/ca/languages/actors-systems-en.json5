@@ -1,0 +1,13 @@
+{
+	"Actor-allegiance.upgrade-Name": "Allegiance Dependent Upgrade",
+	"Actor-covenant.level1-Description": "Covenant level 1 (1x enemy building destroyed/captured/infiltrated or harvester destroyed)",
+	"Actor-covenant.level1-Name": "Covenant level 1 (1x enemy building destroyed/captured/infiltrated or harvester destroyed)",
+	"Actor-covenant.level2-Description": "Covenant level 2.",
+	"Actor-covenant.level2-Name": "Covenant level 2",
+	"Actor-covenant.level3-Description": "Covenant level 3.",
+	"Actor-covenant.level3-Name": "Covenant level 3",
+	"Actor-covenant.upgrade-Name": "Covenant Dependent Upgrade",
+	"Actor-covenant.upgrade2-Name": "Covenant Dependent Upgrade",
+	"Actor-doctrine.upgrade1-Name": "Doctrine Dependent Upgrade",
+	"Actor-doctrine.upgrade2-Name": "Doctrine Dependent Upgrade"
+}

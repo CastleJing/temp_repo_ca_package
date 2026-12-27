@@ -32,7 +32,7 @@ TibTrucks = {
 			brutal = DateTime.Minutes(4),
 		},
 		Path = { ETibTruckPath1.Location, ETibTruckPath2.Location, ETibTruckPath3.Location, ETibTruckPath4.Location },
-		ObjectiveText = "Prevent first enriched Tiberium delivery\nfrom reaching Yuri.",
+		ObjectiveText = "Lua-subjugation-prevent-first",
 		Objective = nil,
 	},
 	Second = {
@@ -45,7 +45,7 @@ TibTrucks = {
 			brutal = DateTime.Minutes(10),
 		},
 		Path = { NTibTruckPath1.Location, NTibTruckPath2.Location, NTibTruckPath3.Location, NTibTruckPath4.Location, NTibTruckPath5.Location, NTibTruckPath6.Location, NTibTruckPath7.Location, NTibTruckPath8.Location, NTibTruckPath9.Location, NTibTruckPath10.Location },
-		ObjectiveText = "Prevent second enriched Tiberium delivery\nfrom reaching Yuri.",
+		ObjectiveText = "Lua-subjugation-prevent-second",
 		Objective = nil,
 	},
 	Third = {
@@ -58,7 +58,7 @@ TibTrucks = {
 			brutal = DateTime.Minutes(16),
 		},
 		Path = { STibTruckPath1.Location, STibTruckPath2.Location, STibTruckPath3.Location, STibTruckPath4.Location, STibTruckPath5.Location, STibTruckPath6.Location },
-		ObjectiveText = "Prevent third enriched Tiberium delivery\nfrom reaching Yuri.",
+		ObjectiveText = "Lua-subjugation-prevent-third",
 		Objective = nil,
 	},
 }
@@ -108,9 +108,9 @@ WorldLoaded = function()
 	InitObjectives(Scrin)
 	InitUSSR()
 
-	ObjectiveCaptureTibFacilities = Scrin.AddObjective("Capture three Tiberium enrichment facilities.")
+	ObjectiveCaptureTibFacilities = Scrin.AddObjective("Lua-subjugation-capture-tib")
 	if not RespawnEnabled then
-		ObjectiveMastermindSurvives = Scrin.AddObjective("Mastermind must survive.")
+		ObjectiveMastermindSurvives = Scrin.AddObjective("Lua-subjugation-mastermind-survive")
 	end
 
 	Mastermind.GrantCondition("difficulty-" .. Difficulty)
@@ -129,16 +129,16 @@ WorldLoaded = function()
 	end)
 
 	Trigger.AfterDelay(DateTime.Seconds(7), function()
-		Media.DisplayMessage("Your powers are no match for me. Flee through your wormholes, while you can.", "Yuri", HSLColor.FromHex("FF00BB"))
+		Media.DisplayMessage("Lua-subjugation-yuri-taunt", "Lua-subjugation-speaker-yuri", HSLColor.FromHex("FF00BB"))
 		MediaCA.PlaySound(MissionDir .. "/yuri_taunt.aud", 2)
 		Trigger.AfterDelay(DateTime.Seconds(7), function()
-			Tip("The Mastermind can mind control up to three enemy units. Mind controlling a fourth will kill the earliest controlled.")
+			Tip("Lua-subjugation-tip-mastermind-control")
 			Trigger.AfterDelay(DateTime.Seconds(7), function()
-				Tip("The Mastermind has a targeted ability that creates mind sparks from himself and his slaves which damage and slow nearby enemies (the slaves will be unharmed).")
+				Tip("Lua-subjugation-tip-mastermind-sparks")
 				Trigger.AfterDelay(DateTime.Seconds(7), function()
-					Tip("The Mastermind can take control of enemy buildings. Production structures will be able to produce permanently enslaved units.")
+					Tip("Lua-subjugation-tip-mastermind-buildings")
 					Trigger.AfterDelay(DateTime.Seconds(7), function()
-						Tip("Stay out of Yuri's area of influence until your Mastermind becomes powerful enough to protect your units.")
+						Tip("Lua-subjugation-tip-stay-away")
 					end)
 				end)
 			end)
@@ -176,17 +176,17 @@ WorldLoaded = function()
 
 			if TibFacilitiesCaptured == 3 then
 				if ObjectiveCaptureYuriHQ == nil then
-					ObjectiveCaptureYuriHQ = Scrin.AddObjective("Capture Yuri's command center.")
+					ObjectiveCaptureYuriHQ = Scrin.AddObjective("Lua-subjugation-capture-yuri-hq")
 					YuriHQ.GrantCondition("is-objective")
 				end
 				Scrin.MarkCompletedObjective(ObjectiveCaptureTibFacilities)
 				Trigger.AfterDelay(DateTime.Seconds(2), function()
-					Notification("Enriched ichor consumed. Your Mastermind has become a Prodigy and is able to protect nearby units from Yuri's influence.")
+					Notification("Lua-subjugation-prodigy")
 					MediaCA.PlaySound(MissionDir .. "/s_prodigy.aud", 2)
 				end)
 			else
 				Trigger.AfterDelay(DateTime.Seconds(2), function()
-					Notification("Enriched ichor consumed. Mastermind mind control capacity increased by 1.")
+					Notification("Lua-subjugation-capacity-increased")
 					MediaCA.PlaySound(MissionDir .. "/s_ichorconsumed.aud", 2)
 				end)
 			end
@@ -195,7 +195,7 @@ WorldLoaded = function()
 
 	Trigger.OnKilled(YuriHQ, function(self, killer)
 		if ObjectiveCaptureYuriHQ == nil then
-			ObjectiveCaptureYuriHQ = Scrin.AddObjective("Capture Yuri's command center.")
+			ObjectiveCaptureYuriHQ = Scrin.AddObjective("Lua-subjugation-capture-yuri-hq")
 		end
 
 		if not IsMissionPlayer(self.Owner) then
@@ -205,7 +205,7 @@ WorldLoaded = function()
 
 	Trigger.OnCapture(YuriHQ, function(self, captor, oldOwner, newOwner)
 		if ObjectiveCaptureYuriHQ == nil then
-			ObjectiveCaptureYuriHQ = Scrin.AddObjective("Capture Yuri's command center.")
+			ObjectiveCaptureYuriHQ = Scrin.AddObjective("Lua-subjugation-capture-yuri-hq")
 		end
 
 		Scrin.MarkCompletedObjective(ObjectiveCaptureYuriHQ)
@@ -220,10 +220,10 @@ WorldLoaded = function()
 
 				if not FirstShipmentAnnounced then
 					FirstShipmentAnnounced = true
-					Notification("Enriched ichor shipment detected. Dispatch is imminent. Prevent it from reaching Yuri's command center.")
+					Notification("Lua-subjugation-shipment-imminent")
 					MediaCA.PlaySound(MissionDir .. "/s_firstichorshipment.aud", 2)
 				else
-					Notification("Enriched ichor shipment detected.")
+					Notification("Lua-subjugation-shipment-detected")
 					MediaCA.PlaySound(MissionDir .. "/s_ichorshipment.aud", 2)
 				end
 
@@ -243,7 +243,7 @@ WorldLoaded = function()
 								Trigger.RemoveFootprintTrigger(id)
 								YuriHQ.GrantCondition("enriched")
 								a.Destroy()
-								Notification("A shipment of enriched ichor has reached Yuri's command center and he has grown more powerful.")
+								Notification("Lua-subjugation-shipment-delivered")
 								MediaCA.PlaySound(MissionDir .. "/s_yuripower.aud", 2)
 								if t.Objective ~= nil and not Scrin.IsObjectiveCompleted(t.Objective) then
 									Scrin.MarkFailedObjective(t.Objective)
@@ -271,7 +271,7 @@ WorldLoaded = function()
 			Trigger.RemoveProximityTrigger(id)
 			if not YuriDefenderTipShown then
 				YuriDefenderTipShown = true
-				Tip("Yuri's command center is heavily guarded. Brute force is unlikely to be the best approach.")
+				Tip("Lua-subjugation-tip-guarded")
 			end
 		end
 	end)
@@ -355,13 +355,13 @@ InitUSSR = function()
 end
 
 RespawnMastermind = function()
-	local mastermindName = "Mastermind"
+	local mastermindName = UserInterface.GetFluentMessage("Actor-MAST-Name")
 
 	if TibFacilitiesCaptured == 3 then
-		mastermindName = "Prodigy"
+		mastermindName = UserInterface.GetFluentMessage("Actor-MAST.PRODIGY-Name")
 	end
 
-	Notification("The " .. mastermindName .. " used its considerable psionic powers to cheat death. It will return in 15 seconds.")
+	Notification(UserInterface.GetFluentMessage("Lua-subjugation-mastermind-fled", { ["0"] = mastermindName }))
 
 	Trigger.AfterDelay(DateTime.Seconds(15), function()
 		local wormhole = Actor.Create("wormhole", true, { Owner = Scrin, Location = PlayerStart.Location })

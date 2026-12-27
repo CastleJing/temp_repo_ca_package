@@ -1,0 +1,12 @@
+{
+  "Lua-convergence-a-scrin-fleet": "已有一艘思金战舰突破防线...",
+  "Lua-convergence-allow-no-more": "可放行的战舰数量上限：{0}",
+  "Lua-convergence-prevent-any-scrin": "不得有任意思金战舰突破防线",
+  "Lua-convergence-scrin-fleet-vessels": "思金舰队正在接近防区！",
+  "Lua-convergence-scrin-fleet-vessels2": "我们已在战术地图上标记丝巾舰队的行进路径！只要你的通讯中心能够正常运转，就能在思金舰队进入本区域时发现上述标记。",
+  "Lua-convergence-scrin-fleet-vessels22": "我们已在战术地图上标记丝巾舰队的行进路径！",
+  "Lua-convergence-the-area-across": "诡异的泰基生命体遍布河流对岸的蔓生区。我们必须出动飞行器才能拦截试图从那里突破防线的思金舰队！",
+  "Lua-convergence-waves-remaining": "剩余的舰队波次： {0}",
+  "Lua-convergence-waves-fleet": "剩余的舰队波次： {0} - 已突破的战舰数目：{1}/{2}",
+  "Actor-MammothUpgradeLimit-Attributes": "\n(!) 只能选择一种猛犸坦克升级"
+}

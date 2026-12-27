@@ -7,14 +7,16 @@ World:
 		Default: 1
 		Locked: True
 	LobbyMissionInfo@InitialObjectives:
-		Prefix: Initial Objectives
-		Text: • Capture three Tiberium enrichment facilities.\n• Capture Yuri's command center.
+		Prefix: Map-Coop-Objectives-Prefix
+		Text: Map-Coop-Objectives-Text
 	LobbyMissionInfo@Notes:
-		Prefix: Note
-		Text: Respawns can be enabled for this mission.
+		Prefix: Map-Coop-Objectives-Prefix
+		Text: Map-Coop-Objectives-Text
 		PrefixColor: FF9900
 		TextColor: FF9900
 
 ^BasicBuilding:
 	CreateProxyActorForAllies:
 		RequireValidFaction: False
+
+

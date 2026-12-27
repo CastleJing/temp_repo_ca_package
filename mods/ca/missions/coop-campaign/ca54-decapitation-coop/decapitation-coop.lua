@@ -55,7 +55,7 @@ AfterWorldLoaded = function()
 	if Multi2 ~= nil then
 		if Multi2.IsLocalPlayer then
 			Media.PlaySpeechNotification(Multi2, "ReinforcementsArrived")
-			Notification("Reinforcements have arrived.")
+			Notification("Lua-decapitation-reinforcements-arrived")
 			Camera.Position = ExtraMcvDest.CenterPosition
 		end
 		Reinforcements.Reinforce(Multi2, { "amcv" }, { ExtraMcvSpawn.Location, ExtraMcvDest.Location })
@@ -66,7 +66,7 @@ AfterWorldLoaded = function()
 		Trigger.AfterDelay(DateTime.Seconds(1), function()
 			if Multi3.IsLocalPlayer then
 				Media.PlaySpeechNotification(Multi3, "ReinforcementsArrived")
-				Notification("Reinforcements have arrived.")
+				Notification("Lua-decapitation-reinforcements-arrived")
 				Camera.Position = ExtraMcvDest.CenterPosition
 			end
 			Reinforcements.Reinforce(Multi3, { "mcv" }, { ExtraMcvSpawn.Location, ExtraMcvDest.Location })

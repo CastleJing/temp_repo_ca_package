@@ -15,9 +15,9 @@ RushTimeBonus = {
 	brutal = DateTime.Seconds(3),
 }
 
-DefaultText = "\n\n\n\nTiberium stores remaining: "
+DefaultText = UserInterface.GetFluentMessage("Lua-duality-coop-stores-remaining")
 TimerText = ""
-ScoreboardText = "\n---Leaderboard---\n"
+ScoreboardText = UserInterface.GetFluentMessage("Lua-duality-coop-leaderboard")
 
 SetupPlayers = function()
 	Multi0 = Player.GetPlayer("Multi0")
@@ -110,7 +110,7 @@ AfterTick = function()
 					end
 				end
 			end
-			TimerText = " | Time remaining: " .. UtilsCA.FormatTimeForGameSpeed(TimerTicks)
+			TimerText = UserInterface.GetFluentMessage("Lua-duality-coop-time-remaining", { ["0"] = UtilsCA.FormatTimeForGameSpeed(TimerTicks) })
 			UpdateObjectiveText()
 		end
 	end
@@ -122,11 +122,11 @@ end
 
 SetupKeepAliveObjectives = function()
 	if not RespawnEnabled then
-		ObjectiveCommandoSurvive = GDI.AddObjective("All Commandos must survive.")
-		ObjectiveTanyaSurvive = GDI.AddObjective("Tanya must survive.")
+		ObjectiveCommandoSurvive = GDI.AddObjective("Lua-duality-coop-commandos-must-survive")
+		ObjectiveTanyaSurvive = GDI.AddObjective("Lua-duality-tanya-must-survive")
 	else
-		ObjectiveCommandoSurvive = GDI.AddSecondaryObjective("Keep all Commandos alive.")
-		ObjectiveTanyaSurvive = GDI.AddSecondaryObjective("Keep Tanya alive.")
+		ObjectiveCommandoSurvive = GDI.AddSecondaryObjective("Lua-duality-coop-commandos-alive")
+		ObjectiveTanyaSurvive = GDI.AddSecondaryObjective("Lua-duality-tanya-survive")
 	end
 end
 
@@ -135,7 +135,7 @@ UpdateScoreboard = function()
 		return a.Score > b.Score
 	end)
 
-	ScoreboardText = "\n---Leaderboard---\n"
+	ScoreboardText = UserInterface.GetFluentMessage("Lua-duality-coop-leaderboard")
 	local rank = 1
 	Utils.Do(SiloScore, function(entry)
 		ScoreboardText = ScoreboardText .. string.format("%d) %-12s  %8d\n", rank, entry.Player.Name, entry.Score)
@@ -146,7 +146,7 @@ end
 UpdateObjectiveText = function()
 	local msg = ""
 	if NumSilosRemaining > 0 then
-		msg = DefaultText .. NumSilosRemaining .. TimerText .. ScoreboardText
+		msg = DefaultText .. tostring(NumSilosRemaining) .. TimerText .. ScoreboardText
 	else
 		msg = DefaultText .. TimerText .. ScoreboardText
 	end
@@ -175,5 +175,5 @@ SiloScoring = function(killer)
 end
 
 SetEscapeText = function()
-	DefaultText = "\n\n\n\nExit the facility."
+	DefaultText = UserInterface.GetFluentMessage("Lua-duality-coop-exit-facility")
 end

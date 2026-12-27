@@ -14,7 +14,7 @@ World:
 	LuaScript:
 		Scripts: campaign.lua, exodus.lua
 	MissionData:
-		Briefing: We have reached the gateway. GDI have a strong presence surrounding it, but are currently in the process of evacuating.\n\nThe bulk of our forces are holding back the Overlord and Soviets from the north, your goal is to use what forces we can spare to secure the gateway.\n\nWe have also detected Malefic forces amassing nearby, so you have a choice to make.\n\nYou can attempt to hold the Malefic forces back long enough for GDI to retreat through the gateway, or you can attempt to fight your way through GDI to take control of the gateway by force.\n\nOur Watchers have infiltrated the GDI base to observe their evacuation. Analyse the situation and use your best judgement.
+		Briefing: Map-Briefing
 	MapOptions:
 		ShortGameCheckboxEnabled: False
 	MusicPlaylist:
@@ -29,7 +29,7 @@ VoidSpikeSpawner:
 	PeriodicExplosion:
 		Weapon: VoidspikeSpawner
 	EditorOnlyTooltip:
-		Name: Voidspike Spawner
+		Name: Actor-VoidSpikeSpawner-Name
 
 VoidCannonTarget:
 	Inherits: ^InvisibleDummy

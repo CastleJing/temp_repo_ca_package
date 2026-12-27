@@ -1,0 +1,8 @@
+{
+  "Lua-spearhead-destroy-scrin-shard": "Destroy Scrin Shard Launchers.",
+  "Lua-spearhead-locate-and-capture": "Locate and capture Nod Communications Center.",
+  "Lua-spearhead-reinforcements-have-arrived": "Reinforcements have arrived.",
+  "Lua-spearhead-shard-launchers-remaining": "Shard Launchers remaining: {0}",
+  "Actor-MammothUpgradeLimit-Attributes": "\n(!) Only ONE Mammoth Tank upgrade can be chosen",
+"Lua-spearhead-coop-naval-yard-tip": "Building space on this island is limited. Let one player build a Naval Yard and transport your MCVs to the mainland.",
+}

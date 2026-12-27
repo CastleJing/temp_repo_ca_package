@@ -28,7 +28,7 @@ namespace OpenRA.Mods.CA.Widgets.Logic
 			var container = widget.Get<ContainerWidget>("GDI_STRATEGY");
 			var levelImage = container.Get<ImageWidget>("GDI_STRATEGY_LEVEL");
 
-			if (world.LocalPlayer.Faction.Side != "GDI")
+			if (world.LocalPlayer.Faction.Side != "Game-FactionSide-GDI")
 			{
 				levelImage.GetImageName = () => DisabledImage;
 				levelImage.IsVisible = () => false;

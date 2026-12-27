@@ -1,0 +1,11 @@
+{
+	"Lua-exodus-capture-nerve-center": "Capture the gateway Nerve Center.",
+	"Lua-exodus-hold-nerve-center": "Hold the gateway Nerve Center.",
+	"Lua-exodus-protect-nerve-center": "Protect the Nerve Center until the gateway is reoriented.",
+	"Lua-exodus-gdi-warning": "Attention rebel forces. We will not allow you to disrupt our evacuation. You will be fired upon if you approach. Once our forces have departed, the gateway is all yours.",
+	"Lua-exodus-speaker-gdi-commander": "GDI Commander",
+	"Lua-exodus-void-cannon-warning": "Warning, a Malefic Void Cannon is creating powerful rifts that threaten to consume the entire area. Your forces will not survive an assault against the cannon. You must fall back from any rifts it creates.",
+	"Lua-exodus-most-gdi-departed": "Most GDI forces have now departed.",
+	"Lua-exodus-gateway-reorientation-in": "Gateway reorientation in: {0}",
+	"Lua-exodus-evacuation-time-remaining": "Estimated evacuation time remaining: {0}"
+}

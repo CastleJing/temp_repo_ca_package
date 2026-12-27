@@ -51,7 +51,6 @@ namespace OpenRA.Mods.CA.Traits
 		[Desc("Speech notification to play when the player does not have any funds.")]
 		public readonly string InsufficientFundsNotification = null;
 
-		[FluentReference(optional: true)]
 		[Desc("Text notification to display when the player does not have any funds.")]
 		public readonly string InsufficientFundsTextNotification = null;
 
@@ -98,9 +97,9 @@ namespace OpenRA.Mods.CA.Traits
 
 					if (amountToSend <= 0)
 					{
-						var message = $"Cannot send to players with more resources.";
+						var message = Game.Translate("Game-CA-SendCash-CannotSend");
 						if (localPlayer != null && localPlayer == self.Owner)
-							TextNotificationsManager.AddChatLine(self.Owner.ClientIndex, "[Team] " + self.Owner.ResolvedPlayerName, message, self.Owner.Color);
+							TextNotificationsManager.AddChatLine(self.Owner.ClientIndex, Game.Translate("Game-CA-ChatTeamPrefix") + self.Owner.ResolvedPlayerName, message, self.Owner.Color);
 						return;
 					}
 				}
@@ -111,9 +110,9 @@ namespace OpenRA.Mods.CA.Traits
 
 					if (capacityAvailable <= 0)
 					{
-						var message = $"{target.Owner.ResolvedPlayerName} has no storage capacity remaining.";
+						var message = Game.Translate("Game-CA-SendCash-NoCapacity", "name", target.Owner.ResolvedPlayerName);
 						if (localPlayer != null && localPlayer == self.Owner)
-							TextNotificationsManager.AddChatLine(self.Owner.ClientIndex, "[Team] " + self.Owner.ResolvedPlayerName, message, self.Owner.Color);
+							TextNotificationsManager.AddChatLine(self.Owner.ClientIndex, Game.Translate("Game-CA-ChatTeamPrefix") + self.Owner.ResolvedPlayerName, message, self.Owner.Color);
 						return;
 					}
 
@@ -146,12 +145,12 @@ namespace OpenRA.Mods.CA.Traits
 
 				if (localPlayer != null && localPlayer.IsAlliedWith(self.Owner))
 				{
-					var message = $"Sent ${amountToSend} to {target.Owner.ResolvedPlayerName}";
+					var message = Game.Translate("Game-CA-SendCash-Sent", "name", target.Owner.ResolvedPlayerName, "amount", "$" + amountToSend.ToString());
 
 					if (info.TaxPercentage > 0)
-						message += $" (${amountToSend + taxAmount} - ${taxAmount} tax)";
+						message += Game.Translate("Game-CA-SendCash-SentTax", "gross", "$" + (amountToSend + taxAmount).ToString(), "tax", "$" + taxAmount.ToString());
 
-					TextNotificationsManager.AddChatLine(self.Owner.ClientIndex, "[Team] " + self.Owner.ResolvedPlayerName, message, self.Owner.Color);
+					TextNotificationsManager.AddChatLine(self.Owner.ClientIndex, Game.Translate("Game-CA-ChatTeamPrefix") + self.Owner.ResolvedPlayerName, message, self.Owner.Color);
 				}
 
 			} else {
