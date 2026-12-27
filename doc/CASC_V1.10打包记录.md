@@ -1,6 +1,6 @@
 # CASC_V1.10 打包记录
 
-> 打包日期：2026-12-28  
+> 最后重打包：2026-12-28 02:42  
 > 产物目录：`/home/castle/Desktop/ca_mod_1100_trans/CAmod/out_CASC_V1.10`  
 > 版本号：`CASC_V1.10`（写入包内 `mods/ca/mod.yaml` 的 `Version` 字段；顶部版本标识同样显示 `CASC_V1.10`）  
 > 引擎版本文件：`v1100_cs`
@@ -9,11 +9,11 @@
 
 | 文件 | 大小 | SHA256 |
 |---|---:|---|
-| `CombinedArms-CASC_V1.10-x86.exe` | 227,540,326 B | `c4f7865985f07f4bf5789a5ee463bed4d0744bfd9e5922f8e308b3b3bc801983` |
-| `CombinedArms-CASC_V1.10-x86-winportable.zip` | 248,953,605 B | `10f252b621341de9063f799c6f621665a7f030859948855e47920024055649c9` |
-| `CombinedArms-CASC_V1.10-x64.exe` | 230,411,955 B | `95d3721a1ea1a900b4f15cca073c5b048cc6c16c3b650166aace5a4678c1e137` |
-| `CombinedArms-CASC_V1.10-x64-winportable.zip` | 252,303,599 B | `457d233ccf874e9daed3fc4fc2fd316b0a9df34ced288db4c5039b7724bde617` |
-| `CombinedArms-CASC_V1.10-x86_64.AppImage` | 239,966,712 B | `0514e0c302f565b205b89c92606eaed03a569f5dcc03be7bfb0bd91a688a7f9e` |
+| `CombinedArms-CASC_V1.10-x86.exe` | 227,543,417 B | `87b360a7aec243613420c3133efb25e2025c0bcaecaefb5415ff8969b4040c14` |
+| `CombinedArms-CASC_V1.10-x86-winportable.zip` | 248,956,687 B | `b1dff2f9b083ac665d619a2f6d4eb98028a5330e3db574415293a3d4b119a3db` |
+| `CombinedArms-CASC_V1.10-x64.exe` | 230,414,438 B | `e94f95507f37290ba051237f8419053757b234cce26549da5958ff65bc6404f2` |
+| `CombinedArms-CASC_V1.10-x64-winportable.zip` | 252,306,681 B | `577eb05af0c51f02ee506f584f82fe7eedd50cafd28c222746d1d34d1cc4b788` |
+| `CombinedArms-CASC_V1.10-x86_64.AppImage` | 239,970,808 B | `56af88533e4521109df389560358b3f39c2d4046a556f3a545fbc4076eb70433` |
 
 同目录包含 `SHA256SUMS.txt`。
 
@@ -56,5 +56,5 @@ APPIMAGE_EXTRACT_AND_RUN=1 ./packaging/linux/buildpackage.sh CASC_V1.10 "$(pwd)/
 
 ## 说明
 
-- 打包使用的是本地 `v1100_cs` 分支与本地引擎提交；Gitee 推送因当前终端没有 Gitee 凭据未完成，自动下载引擎前需先推送 `v1100_cs` 分支。
+- 本次打包使用本地 `v1100_cs` 分支（包含第九章参考文本与专有名词统一提交 `703fe0f78`）；自动下载引擎前请确保 Gitee 的 engine `v1100_cs` 分支已推送对应引擎提交。
 - `out_CASC_V1.10/` 目录位于仓库工作区内但未纳入 Git 跟踪，避免将约 1.2 GB 的二进制产物提交到仓库。
