@@ -1,0 +1,56 @@
+name: macOS Temporary Package
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Package version (default: CASC_V1.10)"
+        required: true
+        default: "CASC_V1.10"
+
+permissions:
+  contents: read
+
+jobs:
+  macos:
+    name: macOS Universal DMG
+    runs-on: macos-15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Install .NET 9
+        uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: 9.0.x
+
+      - name: Check environment
+        run: |
+          sw_vers
+          xcodebuild -version
+          clang --version
+          dotnet --version
+          python3 --version
+
+      - name: Build engine
+        run: make engine RUNTIME=net9
+
+      - name: Build macOS DMG
+        env:
+          TAG: ${{ inputs.version }}
+          MACOS_DEVELOPER_IDENTITY: ${{ secrets.MACOS_DEVELOPER_IDENTITY }}
+          MACOS_DEVELOPER_CERTIFICATE_BASE64: ${{ secrets.MACOS_DEVELOPER_CERTIFICATE_BASE64 }}
+          MACOS_DEVELOPER_CERTIFICATE_PASSWORD: ${{ secrets.MACOS_DEVELOPER_CERTIFICATE_PASSWORD }}
+          MACOS_DEVELOPER_USERNAME: ${{ secrets.MACOS_DEVELOPER_USERNAME }}
+          MACOS_DEVELOPER_PASSWORD: ${{ secrets.MACOS_DEVELOPER_PASSWORD }}
+        run: |
+          mkdir -p build/macos
+          ./packaging/macos/buildpackage.sh "$TAG" "$(pwd)/build/macos"
+          ls -lh build/macos
+
+      - name: Upload DMG
+        uses: actions/upload-artifact@v4
+        with:
+          name: CombinedArms-${{ inputs.version }}-macOS
+          path: build/macos/*.dmg
+          if-no-files-found: error
