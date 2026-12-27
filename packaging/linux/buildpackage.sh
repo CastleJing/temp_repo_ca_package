@@ -68,6 +68,14 @@ echo "Building core files"
 install_assemblies "${TEMPLATE_ROOT}/${ENGINE_DIRECTORY}" "${APPDIR}/usr/lib/openra" "linux-x64" "net6" "True" "${PACKAGING_COPY_CNC_DLL}" "${PACKAGING_COPY_D2K_DLL}"
 install_data "${TEMPLATE_ROOT}/${ENGINE_DIRECTORY}" "${APPDIR}/usr/lib/openra"
 
+# Replace the upstream SDL2 with the build that includes the ibus/fcitx D-Bus
+# IME backends (see native/README.md). The AppImage does not use launch-game.sh,
+# so the replacement must be baked into the package here.
+if [ -f "${TEMPLATE_ROOT}/native/linux-x64/SDL2.so" ]; then
+	echo "Installing IME-enabled SDL2"
+	install -m755 "${TEMPLATE_ROOT}/native/linux-x64/SDL2.so" "${APPDIR}/usr/lib/openra/SDL2.so"
+fi
+
 for f in ${PACKAGING_COPY_ENGINE_FILES}; do
 	mkdir -p "${APPDIR}/usr/lib/openra/$(dirname "${f}")"
 	cp -r "${TEMPLATE_ROOT}/${ENGINE_DIRECTORY}/${f}" "${APPDIR}/usr/lib/openra/${f}"
