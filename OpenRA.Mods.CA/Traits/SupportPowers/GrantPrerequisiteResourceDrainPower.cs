@@ -30,10 +30,10 @@ namespace OpenRA.Mods.CA.Traits
 		public readonly string Prerequisite = null;
 
 		[Desc("Label to display over the support power icon and in its tooltip while the power is active.")]
-		public readonly string ActiveText = "ACTIVE";
+		public readonly string ActiveText = "Game-SupportPowerChargeDrain-Active";
 
 		[Desc("Label to display over the support power icon and in its tooltip while the power is inactive.")]
-		public readonly string InactiveText = "READY";
+		public readonly string InactiveText = "Game-SupportPowerChargeDrain-Inactive";
 
 		[Desc("Color of the support power icon text while the power is active.")]
 		public readonly Color ActiveIconOverlayColor = Color.Lime;
@@ -171,12 +171,20 @@ namespace OpenRA.Mods.CA.Traits
 
 			public override string IconOverlayTextOverride()
 			{
-				return Active ? active ? info.ActiveText : info.InactiveText : null;
+				return GetStatusTextOverride();
 			}
 
 			public override string TooltipTimeTextOverride()
 			{
-				return Active ? active ? info.ActiveText : info.InactiveText : null;
+				return GetStatusTextOverride();
+			}
+
+			string GetStatusTextOverride()
+			{
+				if (!Active)
+					return null;
+
+				return Game.Translate(active ? info.ActiveText : info.InactiveText);
 			}
 		}
 	}
