@@ -11,6 +11,17 @@
    - `Translations`、`GenericName`、`LocalizationPackage`、`GlyphPrecache`、`FluentMessages` 等本地化专用节点
 4. 对比剩余的结构、trait、数值和条件字段；有差异时输出 unified diff，并返回退出码 1。
 
+### 地图相关
+
+`mods/ca/maps` 和 `mods/ca/missions` 中的 YAML 会直接对比。`.oramap` 地图包会被当作 zip 打开，继续对比：
+
+- 每个地图包内的 `map.yaml`
+- `map.yaml` 的 `Rules`、`FluentMessages`、`Sequences`、`ModelSequences`、`Weapons`、`Voices`、`Music`、`Notifications` 字段所引用的 YAML 文件
+- 打包在 `.oramap` 中但未被 `map.yaml` 引用的 YAML 片段不参与对比
+- macOS 的 `._*` AppleDouble 资源叉文件会被跳过
+
+当前仓库的基线对比覆盖 407 个普通 YAML 文件加 1773 个 `.oramap` 内的 YAML 文档。
+
 ## 用法
 
 ```bash
@@ -59,4 +70,5 @@ No YAML differences after normalization (407 files checked).
 
 - 默认范围不包含 `mods/ca/mod.yaml`、`mods/ca/missions.yaml` 等本地化索引文件；这些文件的差异主要是翻译键迁移。需要检查时可通过 `--paths` 显式加入。
 - 工具只比较 YAML 文本结构，不执行 OpenRA 规则继承解析；重复键按 MiniYaml 的合并规则归一化，但不会把 `Inherits` 展开为最终 effective rules。
-- Lua 脚本不在本工具比较范围内。
+- `.oramap` 中的 `map.bin`、`map.png`、二进制资源、Lua 脚本，以及未被 `map.yaml` 引用的 YAML 片段不在本工具比较范围内。
+- 地图包内被引用的 YAML 解析失败时会直接报错并返回 2。

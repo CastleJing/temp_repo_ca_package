@@ -19,10 +19,12 @@ from __future__ import annotations
 
 import argparse
 import difflib
+import io
 import os
 import re
 import subprocess
 import sys
+import zipfile
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -69,6 +71,19 @@ TRANSLATION_KEY_PREFIX_RE = re.compile(
     r"^(?:Actor|Chrome|Game|Hotkey|Lua|Map|Notification|Options|Player|Sys|Trait|Faction)-"
 )
 
+# Map archive fields that reference additional YAML documents inside the same
+# .oramap package (map.yaml itself is always compared).
+MAP_YAML_REF_FIELDS = {
+    "Rules",
+    "FluentMessages",
+    "Sequences",
+    "ModelSequences",
+    "Weapons",
+    "Voices",
+    "Music",
+    "Notifications",
+}
+
 
 @dataclass
 class Node:
@@ -83,6 +98,13 @@ def _run_git(repo: Path, args: list[str]) -> str:
         text=True,
         encoding="utf-8",
         errors="replace",
+        stderr=subprocess.DEVNULL,
+    )
+
+
+def _run_git_bytes(repo: Path, args: list[str]) -> bytes:
+    return subprocess.check_output(
+        ["git", "-C", str(repo), *args],
         stderr=subprocess.DEVNULL,
     )
 
@@ -347,13 +369,47 @@ def serialize(nodes: list[Node], level: int = 0) -> str:
     return "\n".join(line for line in lines if line) + ("\n" if lines else "")
 
 
+def referenced_map_yaml(members: dict[str, str]) -> set[str]:
+    """Return YAML members referenced by map.yaml's Rules/Sequences/etc. fields."""
+    if "map.yaml" not in members:
+        return set()
+    nodes = merge_duplicate_nodes(parse_miniyaml(members["map.yaml"], "map.yaml"))
+    refs: set[str] = set()
+    for node in nodes:
+        if node.key not in MAP_YAML_REF_FIELDS or not node.value:
+            continue
+        for value in node.value.split(","):
+            name = value.strip()
+            if name and name in members and name.endswith((".yaml", ".yml")):
+                refs.add(name)
+    return refs
+
+
 def list_yaml_files(repo: Path, ref: str, paths: list[str]) -> set[str]:
     args = ["ls-tree", "-r", "--name-only", ref, "--", *paths]
     return {p for p in _run_git(repo, args).splitlines() if p.endswith((".yaml", ".yml"))}
 
 
+def list_map_files(repo: Path, ref: str, paths: list[str]) -> set[str]:
+    args = ["ls-tree", "-r", "--name-only", ref, "--", *paths]
+    return {p for p in _run_git(repo, args).splitlines() if p.endswith(".oramap")}
+
+
 def read_yaml(repo: Path, ref: str, path: str) -> str:
     return _run_git(repo, ["show", f"{ref}:{path}"])
+
+
+def read_oramap_yaml(repo: Path, ref: str, path: str) -> dict[str, str]:
+    data = _run_git_bytes(repo, ["show", f"{ref}:{path}"])
+    result: dict[str, str] = {}
+    with zipfile.ZipFile(io.BytesIO(data)) as archive:
+        for name in archive.namelist():
+            # Ignore macOS AppleDouble resource-fork stubs and archive metadata.
+            if name.startswith("__MACOSX/") or os.path.basename(name).startswith("._"):
+                continue
+            if name.endswith((".yaml", ".yml")):
+                result[name] = archive.read(name).decode("utf-8-sig")
+    return result
 
 
 def main() -> int:
@@ -372,6 +428,9 @@ def main() -> int:
     base_files = list_yaml_files(repo, args.base, args.paths)
     target_files = list_yaml_files(repo, args.target, args.paths)
     all_files = sorted(base_files | target_files)
+    base_maps = list_map_files(repo, args.base, args.paths)
+    target_maps = list_map_files(repo, args.target, args.paths)
+    all_maps = sorted(base_maps | target_maps)
 
     differences = 0
     normalized: dict[str, dict[str, str]] = {}
@@ -426,10 +485,81 @@ def main() -> int:
             )
             print("\n".join(diff))
 
+    # Map packages (.oramap) are zip containers with their own YAML documents.
+    checked_maps = 0
+    for map_path in all_maps:
+        base_members: dict[str, str] = {}
+        target_members: dict[str, str] = {}
+        if map_path in base_maps:
+            base_members = read_oramap_yaml(repo, args.base, map_path)
+        if map_path in target_maps:
+            target_members = read_oramap_yaml(repo, args.target, map_path)
+
+        members_to_check = {"map.yaml"}
+        for members in (base_members, target_members):
+            if not members:
+                continue
+            try:
+                members_to_check |= referenced_map_yaml(members)
+            except ValueError as exc:
+                print(f"ERROR: {map_path}: {exc}", file=sys.stderr)
+                return 2
+
+        for member in sorted(members_to_check):
+            checked_maps += 1
+            display = f"{map_path}::{member}"
+            rendered = {}
+            parsed = {}
+            for label, members in (("base", base_members), ("target", target_members)):
+                if member not in members:
+                    continue
+                try:
+                    nodes = parse_miniyaml(members[member], f"{display}:{label}")
+                except ValueError as exc:
+                    print(f"ERROR: {exc}", file=sys.stderr)
+                    return 2
+                parsed[label] = merge_duplicate_nodes(nodes)
+            if not args.raw and "base" in parsed and "target" in parsed:
+                a_nodes, b_nodes = canonicalize_pair(parsed["base"], parsed["target"], keys)
+                rendered["base"] = serialize(a_nodes)
+                rendered["target"] = serialize(b_nodes)
+            else:
+                for label, nodes in parsed.items():
+                    if not args.raw:
+                        nodes = canonicalize(nodes, keys)
+                    rendered[label] = serialize(nodes)
+
+            if args.dump_dir:
+                for label in ("base", "target"):
+                    if label in rendered:
+                        out = Path(args.dump_dir) / label / map_path / member
+                        out.parent.mkdir(parents=True, exist_ok=True)
+                        out.write_text(rendered[label], encoding="utf-8")
+
+            base_text = rendered.get("base")
+            target_text = rendered.get("target")
+            if base_text == target_text:
+                continue
+            differences += 1
+            print(f"### {display}")
+            if base_text is None:
+                print("only in target")
+            elif target_text is None:
+                print("only in base")
+            else:
+                diff = difflib.unified_diff(
+                    base_text.splitlines(),
+                    target_text.splitlines(),
+                    fromfile=f"{args.base}:{display}",
+                    tofile=f"{args.target}:{display}",
+                    lineterm="",
+                )
+                print("\n".join(diff))
+
     if differences:
-        print(f"\n{differences} YAML file(s) differ after normalization.")
+        print(f"\n{differences} YAML document(s) differ after normalization.")
         return 1
-    print(f"No YAML differences after normalization ({len(all_files)} files checked).")
+    print(f"No YAML differences after normalization ({len(all_files)} loose files and {checked_maps} map YAML documents checked).")
     return 0
 
 
