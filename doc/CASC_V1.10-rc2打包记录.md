@@ -29,6 +29,14 @@ Android（`v1100_android` 分支构建，产物在 `out_android/`）：
 
 Android 包信息：`net.openra.android.ca`，`versionName=CASC_V1.10-rc2`，`versionCode=12`，`minSdk=24`，`targetSdk=36`，`arm64-v8a`，debug 签名。
 
+macOS（离线合成的备用包，因 GitHub macOS hosted runner 持续排队未能在 CI 产出）：
+
+| 文件 | 大小 | SHA256 |
+|---|---:|---|
+| `CombinedArms-CASC_V1.10-rc2.dmg` | 287,729,495 B | `bbc20666e8e024ddd01a109e40866ee64981a85443a7e3d4dbc945472fb2acda` |
+
+该包以之前成功构建的 `CASC_V1.10.dmg` 为基础，替换 `.app` 内的引擎与 mod 程序集（x86_64/arm64 两套托管程序集均重新编译）、当前 `mods/` 数据，并更新版本号后重新合成 HFS+ 卷与 UDZO DMG。没有在 macOS 实机上挂载或启动验证。
+
 ## 本版内容
 
 - 1.10.1 主线/合作战役文本与语言更新，含 ca53 尤里代词修正。
@@ -66,10 +74,13 @@ Android：切到 `v1100_android` 后运行 `sh CA.Android/build-apk.sh`，构建
 | Android APK 元数据 | `versionCode=12`，`versionName=CASC_V1.10-rc2`，`arm64-v8a` |
 | Android APK 签名 | `apksigner` v2/v3 校验通过 |
 | Android APK 内 `mods/ca/mod.yaml` | `CASC_V1.10-rc2`，包含评审文本修订 |
+| macOS DMG 文件系统与压缩容器 | `fsck.hfsplus -n` 通过；`7z t` 通过；解包全量 9481 个文件与组装目录逐文件哈希一致 |
+| macOS DMG 版本与内容 | `Info.plist`、`mods/ca/mod.yaml` 均为 `CASC_V1.10-rc2`；ca53 代词、CDRN 规则、直连对话界面、虫洞充能文案及评审文本均已进入包内 |
 
 ## 说明
 
 - Windows 构建时的既有 NSIS 警告：`unknown variable/constant "{DISCORD_APP_ID}"`，不影响安装包生成。
 - Linux AppImage 构建时有 AppImage 工具的文件权限提示，AppImage 仍成功生成。
 - 本次环境没有 Xvfb/模拟器/真机，未做 AppImage 启动冒烟和 Android 真机启动验证。
+- macOS DMG 未在 macOS 实机挂载和启动验证；GitHub Actions 的 macOS hosted runner 因容量不足排队 15 分钟后被取消，临时 workflow 已增加可选 `runner` 参数（可在 `macos-15-intel`、`macos-26-intel`、`macos-15`、`macos-26` 之间切换）。
 - `out_CASC_V1.10-rc2/`、`out_android/` 均不纳入 Git。
