@@ -72,3 +72,7 @@ No YAML differences after normalization (407 files checked).
 - 工具只比较 YAML 文本结构，不执行 OpenRA 规则继承解析；重复键按 MiniYaml 的合并规则归一化，但不会把 `Inherits` 展开为最终 effective rules。
 - `.oramap` 中的 `map.bin`、`map.png`、二进制资源、Lua 脚本，以及未被 `map.yaml` 引用的 YAML 片段不在本工具比较范围内。
 - 地图包内被引用的 YAML 解析失败时会直接报错并返回 2。
+
+## 俄语本地化
+
+俄语术语表、人物名、提示词和本地模型提示词实验见 `tools/ru_localization/README.md`。

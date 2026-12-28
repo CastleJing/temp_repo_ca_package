@@ -1,0 +1,56 @@
+{
+  "v1_generic": {
+    "n": 15,
+    "valid": 15,
+    "avg_elapsed_s": 2.8,
+    "avg_len_ratio": 1.0
+  },
+  "v2_glossary": {
+    "n": 15,
+    "valid": 15,
+    "avg_elapsed_s": 3.01,
+    "avg_len_ratio": 1.07
+  },
+  "v3_specialized": {
+    "n": 15,
+    "valid": 15,
+    "avg_elapsed_s": 2.68,
+    "avg_len_ratio": 1.07
+  },
+  "v4_specialized_strict": {
+    "n": 15,
+    "valid": 15,
+    "avg_elapsed_s": 2.63,
+    "avg_len_ratio": 1.06
+  },
+  "v5_refined": {
+    "n": 15,
+    "valid": 15,
+    "avg_elapsed_s": 2.72,
+    "avg_len_ratio": 1.05
+  },
+  "v6_refined_grammar": {
+    "n": 15,
+    "valid": 15,
+    "avg_elapsed_s": 2.66,
+    "avg_len_ratio": 1.06
+  },
+  "v7_refined_examples": {
+    "n": 15,
+    "valid": 15,
+    "avg_elapsed_s": 2.5,
+    "avg_len_ratio": 1.05
+  },
+  "v8_final": {
+    "n": 15,
+    "valid": 15,
+    "avg_elapsed_s": 2.53,
+    "avg_len_ratio": 1.06
+  },
+  "v9_final": {
+    "n": 1,
+    "valid": 1,
+    "avg_elapsed_s": 17.97,
+    "avg_len_ratio": 1.02
+  }
+}
