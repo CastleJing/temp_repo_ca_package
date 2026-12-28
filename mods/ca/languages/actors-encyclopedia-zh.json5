@@ -5,7 +5,7 @@
 	"Actor-encyclopedia.buffs.anathema-Weaknesses": "• 作用时间结束之后，该单位将不可避免地被彻底消灭",
 	"Actor-encyclopedia.buffs.defensematrix-EncyclopediaExtrasDescription": "源于GDI战区防卫兵的主动技能\n在一段时间内提升友方步兵的伤害减免",
 	"Actor-encyclopedia.buffs.defensematrix-Name": "能量矩阵",
-	"Actor-encyclopedia.buffs.defensematrix-Strengths": "• 每一位防卫兵的能量矩阵可以提升步兵的伤害减免，相当于获取1250临时的等效生命值\n• 该效果最多可叠加六层",
+	"Actor-encyclopedia.buffs.defensematrix-Strengths": "• 每一位防卫兵的能量矩阵可以提升步兵的伤害减免，相当于获取临时的等效生命值\n• 该效果最多可叠加六层",
 	"Actor-encyclopedia.buffs.frenzy-EncyclopediaExtrasDescription": "Nod先知刻印专属的支援能力\n在一段时间内大幅提升选中单位的移动速度和攻击速度\n强化效果结束后，受影响的单位将会在较短时间内受到各项属性的惩罚",
 	"Actor-encyclopedia.buffs.frenzy-Name": "战争狂热",
 	"Actor-encyclopedia.buffs.gyro-EncyclopediaExtrasDescription": "GDI钢爪军团专属的主动技能\n需要先研发科技升级\n机甲类单位在使用该技能后，在技能持续期间以降低攻击速度为代价，极大地提升武器射程",
