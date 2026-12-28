@@ -1,10 +1,10 @@
 {
-	"Lua-preservation-protect-temples": "保护Nod神庙，直到虫洞折跃门可以运作。",
-	"Lua-preservation-malefic-fleet-detected": "警告，侦测到天灾教团舰队正从南方逼近。",
-	"Lua-preservation-temple-under-attack": "一座神庙正遭受攻击。",
-	"Lua-preservation-gateway-charge-progress": "虫洞折跃门充能进度：{0}%",
-	"Lua-preservation-charging": "（充能中）",
-	"Lua-preservation-not-charging": "（未充能）",
-	"Lua-preservation-charge-gateway-tip": "使用“为虫洞折跃门充能”技能消耗资源，为三座虫洞折跃门充能。",
-	"Lua-preservation-coop-gateway-charge-time": "虫洞折跃门充能进度：{0}% - 剩余时间：{1}"
+	"Lua-preservation-protect-temples": "保护所有三座Nod神庙，直到虫洞折跃门正常运转",
+	"Lua-preservation-malefic-fleet-detected": "警告！侦测到自南向北行进的天灾教团舰队！",
+	"Lua-preservation-temple-under-attack": "Nod神庙遭到攻击！",
+	"Lua-preservation-gateway-charge-progress": "虫洞折跃门充能进度： {0}%",
+	"Lua-preservation-charging": "（正在充能）",
+	"Lua-preservation-not-charging": "（充能中止）",
+	"Lua-preservation-charge-gateway-tip": "及时启用“虫洞充能”支援能力，持续消耗泰伯利亚以推进任务进度",
+	"Lua-preservation-coop-gateway-charge-time": "虫洞折跃门充能进度：{0}% - 距充能完毕还有：{1}"
 }

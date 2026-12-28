@@ -1,9 +1,9 @@
 {
-	"Lua-riposte-eliminate-hawthorne": "消灭霍索恩的部队。",
-	"Lua-riposte-protect-temple": "飞升神殿必须存活。",
-	"Lua-riposte-hawthorne-taunt": "凯恩，你的末路到了！是时候为你造成的所有苦难付出代价了。",
+	"Lua-riposte-eliminate-hawthorne": "肃清霍索恩在本地区的所有武装力量",
+	"Lua-riposte-protect-temple": "飞升神殿不得被摧毁",
+	"Lua-riposte-hawthorne-taunt": "凯恩，你的活路走到头了！由你造成的一切苦难，也该到了算清的一天！",
 	"Lua-riposte-speaker-gen-hawthorne": "霍索恩将军",
 	"Lua-riposte-speaker-kane": "凯恩",
-	"Lua-riposte-kane-response": "将军，你让我陷入了劣势。但为自由而战，苦难在所难免；而你却站在企图摧毁我们最后统一希望的暴君一边。他们会失败，你也会。",
-	"Lua-riposte-hawthorne-second": "也许你已经开始相信自己编造的宣传了，我不在乎。你要么是邪恶的，要么是疯了；而我会采取一切必要手段来伸张正义。"
+	"Lua-riposte-kane-response": "将军，你的确让我陷入了困境。然而，只要为自由而战，苦难自然是其中不可避免的一部分。你，却和那些暴君同流合污，企图消灭我们寻求团结的最后希望！他们不会成功，你也不会...",
+	"Lua-riposte-hawthorne-second": "关我X事！说不定你的假宣传把你自己都忽悠进去了！你要么是十恶不赦的大魔头，要么是痴心妄想的大疯子，而我... 只要是伸张正义，不管什么事情我都会去做的... 而且，现在就正在做其中的一件！"
 }

@@ -1,12 +1,12 @@
 {
-	"Lua-extraction-gather-forces": "在时限前集结部队并与凯恩会合。",
-	"Lua-extraction-eliminate-either-base": "消灭思金或苏联基地中的任意一座。",
-	"Lua-extraction-kane-temple-survive": "凯恩的神庙必须存活。",
-	"Lua-extraction-reclaim-all-rebel-infrastructure": "收复所有反抗军基础设施。",
-	"Lua-extraction-find-all-nod-forces": "找到所有散落的Nod部队。",
-	"Lua-extraction-nod-units-located": "已发现Nod部队。",
-	"Lua-extraction-rebel-structures-reclaimed": "已收复反抗军建筑。",
-	"Lua-extraction-gather-forces-deadline": "在时限前集结部队并与凯恩会合：{0}",
-	"Lua-extraction-not-a-moment-too-soon": "来得正是时候，监督者阁下。敌人正在逼近，我们必须突破南面的防线。",
+	"Lua-extraction-gather-forces": "在最后时限到来前集结部队并与凯恩会合",
+	"Lua-extraction-eliminate-either-base": "摧毁思金或苏联基地中的任意一座",
+	"Lua-extraction-kane-temple-survive": "凯恩所在的Nod神庙必须存活",
+	"Lua-extraction-reclaim-all-rebel-infrastructure": "重新获取我方基础设施的控制权",
+	"Lua-extraction-find-all-nod-forces": "与所有失散的Nod部队会合",
+	"Lua-extraction-nod-units-located": "侦测到失散的Nod部队",
+	"Lua-extraction-rebel-structures-reclaimed": "已夺回我方建筑",
+	"Lua-extraction-gather-forces-deadline": "距离与凯恩会合的最后时限还有：{0}",
+	"Lua-extraction-not-a-moment-too-soon": "来得正是时候，监督者阁下。敌人正在逐步逼近，我们必须突破南面的防线。",
 	"Lua-extraction-speaker-kane": "凯恩"
 }

@@ -1,11 +1,11 @@
 {
-	"Lua-exodus-capture-nerve-center": "占领虫洞的神经中枢。",
-	"Lua-exodus-hold-nerve-center": "守住虫洞的神经中枢。",
-	"Lua-exodus-protect-nerve-center": "保护神经中枢，直到虫洞完成重新定向。",
-	"Lua-exodus-gdi-warning": "反抗军注意：我们绝不容许你们破坏撤离行动。任何靠近行为都将遭到攻击。一旦我方部队撤离完毕，虫洞就归你们了。",
+	"Lua-exodus-capture-nerve-center": "占领维系虫洞的神经中枢",
+	"Lua-exodus-hold-nerve-center": "维系虫洞的神经中枢不得被摧毁",
+	"Lua-exodus-protect-nerve-center": "保护维系虫洞的神经中枢，直到虫洞重新定向完毕",
+	"Lua-exodus-gdi-warning": "请注意，思金反抗军！我方撤离行动不得受到任何干扰，你方任何靠近行为都将视为越界并遭到回击！我方撤离之后，虫洞任凭你方处置！",
 	"Lua-exodus-speaker-gdi-commander": "GDI指挥官",
-	"Lua-exodus-void-cannon-warning": "警告，天灾教团的一门虚空炮正在制造强大的裂隙，威胁吞噬整个区域。你的部队无法在强攻该炮时存活，必须从它制造的裂隙中撤离。",
-	"Lua-exodus-most-gdi-departed": "大部分GDI部队现已撤离。",
-	"Lua-exodus-gateway-reorientation-in": "虫洞重新定向倒计时：{0}",
-	"Lua-exodus-evacuation-time-remaining": "预计撤离剩余时间：{0}"
+	"Lua-exodus-void-cannon-warning": "警告！侦测到天灾教团的“虚空大炮”！它制造的裂隙过于强大，足以吞噬整片地区！我方部队无法与之抗衡，必须迅速永久地撤离被裂隙影响的区域！",
+	"Lua-exodus-most-gdi-departed": "绝大部分GDI部队已经撤离此地区",
+	"Lua-exodus-gateway-reorientation-in": "距离虫洞重新定向完毕还有：{0}",
+	"Lua-exodus-evacuation-time-remaining": "距离GDI方面完成撤离还有：{0}"
 }

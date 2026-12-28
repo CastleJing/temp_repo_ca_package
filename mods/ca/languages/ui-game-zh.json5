@@ -65,7 +65,7 @@
 	"Game-CA-Lobby-KillBounties-Label": "赏金",
 	"Game-CA-Lobby-NavalUnits-Description": "启用海军单位（思金无海军）",
 	"Game-CA-Lobby-NavalUnits-Label": "海战模式",
-	"Game-CA-Lobby-QueueType-Description": "单排程：\n• 类似红色警戒2的模式\n• 无论有多少同类生产建筑，都只有一条该类别的生产线\n• 每一条生产线的生产效率上限为200%，即缩短一半的生产时间\n• 单位从主要建筑抵达战场\n\n多排程：\n• 类似命令与征服3和红色警戒3的模式\n• 每一座生产建筑都是一条独立的生产线\n• 科技升级队列仍维持单排程\n\n竞技模式：\n• 所有步兵、载具、飞行器的生产队列为多排程\n• 基础建筑、防御建筑和科技升级的生产队列为单排程\n• 只要场上已有某种类型的生产建筑，要再建造额外的同类生产建筑就必须接受高额的造价惩罚\n• 造价惩罚合计两层，建造雷达、维修平台或盟军战地司令部可以永久消除一层惩罚\n  建造科技中心可以永久消除两层惩罚",
+	"Game-CA-Lobby-QueueType-Description": "单排程：\n• 类似红色警戒2的模式\n• 无论有多少同类生产建筑，都只有一条该类别的生产线\n• 每一条生产线的生产效率上限为200%，即缩短一半的生产时间\n• 单位从主要建筑抵达战场\n\n多排程：\n• 类似命令与征服3和红色警戒3的模式\n• 每一座生产建筑都是一条独立的生产线\n• 科技升级队列仍维持单排程\n\n竞技模式：\n• 所有步兵、载具、飞行器的生产队列为多排程\n• 基础建筑、防御建筑和科技升级的生产队列为单排程\n• 只要场上已有某种类型的生产建筑，要再建造额外的同类生产建筑就必须接受高额的造价惩罚\n• 造价惩罚合计两层，建造雷达、维修平台、盟军战地司令部或科技中心可以永久消除一层惩罚",
 	"Game-CA-Lobby-QueueType-Label": "生产模式",
 	"Game-CA-Lobby-RedeployableMcvs-Description": "允许将建筑工厂重新打包回基地车",
 	"Game-CA-Lobby-RedeployableMcvs-Label": "基地重新部署",
@@ -470,8 +470,8 @@
 	"Chrome-SupportPowerTimer-EnemyHeading": "敌方支援能力",
 	"Chrome-SupportPowerTimer-AlliedHeading": "我方支援能力",
 	"Game-CA-Faction-Unknown-Name": "未知",
-	"Game-CA-Faction-Unknown-Description": "获得属于该玩家的单位或建筑视野即可揭示其阵营。",
+	"Game-CA-Faction-Unknown-Description": "发现属于该玩家的单位或建筑即可揭示其阵营",
 	"Game-MissionBrowserLogic-Chapter9-ScrinRebels": "第九章 - 思金反抗军",
-	"Game-CA-Mission-Preservation-ChargeGateways-Name": "为虫洞折跃门充能",
-	"Game-CA-Mission-Preservation-ChargeGateways-Description": "\n可切换：持续消耗资源为三座虫洞折跃门充能。"
+	"Game-CA-Mission-Preservation-ChargeGateways-Name": "虫洞充能",
+	"Game-CA-Mission-Preservation-ChargeGateways-Description": "\n可随时开关：持续消耗泰伯利亚以推进任务进度"
 }

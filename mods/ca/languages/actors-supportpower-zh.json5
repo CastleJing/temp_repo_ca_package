@@ -4,7 +4,7 @@
 	"Actor-supportpower.sendcash-Name": "资金共享",
 	"Actor-supportpower.sendcash-Description": "专属于组队游戏与合作任务的支援能力\n从你的军费中划拨$1000资金给选定的队友\n扣除20%的税费后，队友将实际收到$800资金",
 	"Actor-supportpower.timeskip-Name": "科研投资",
-	"Actor-supportpower.timeskip-Description": "拨款以促进盟军的科技发展。\n\n发展到到下个阶段所需的时间降低1:00。",
+	"Actor-supportpower.timeskip-Description": "拨款以促进盟军的科技发展\n\n发展到到下个阶段所需的时间减少1分钟",
 	"Actor-supportpower.veilofwar-Name": "战争之雾",
 	"Actor-supportpower.veilofwar-Description": "在选定区域制造一片逐步扩散的迷雾，降低范围内单位与防御建筑的视野和武器射程",
 	"Actor-supportpower.clustermine-Name": "集束地雷空投",
@@ -18,7 +18,7 @@
 	"Actor-supportpower.satellitescanpower-Name": "全球定位系统",
 	"Actor-supportpower.satellitescanpower-Description": "在一段时间内获取整个战场的视野（自动使用）\n需要先发射组网卫星（自动发射），而后才能获得该支援能力\n必须有至少一座正常运转的雷达站才能生效",
 	"Actor-supportpower.satellitescannofogpower-Name": "全球定位系统",
-	"Actor-supportpower.satellitescannofogpower-Description": "永久揭示整张地图（自动激活）。",
+	"Actor-supportpower.satellitescannofogpower-Description": "永久揭示整张地图（自动激活）",
 	"Actor-supportpower.timewarp-Name": "时空锁定",
 	"Actor-supportpower.timewarp-Description": "发动强大的能量干扰时间流动\n选定区域内的所有单位和建筑将被困在时间中并免疫一切伤害，但也无法响应一切指令或执行任何动作",
 	"Actor-supportpower.cryostorm-Name": "冰晶风暴",
@@ -54,7 +54,7 @@
 	"Actor-supportpower.atomicammoiraq-Name": "核弹头",
 	"Actor-supportpower.atomicammoiraq-Description": "为至多5辆特定种类的本方苏联载具提供有数量限制的核弹头\n核弹头下发后有持续时间的限制\n超过时限后，核弹头加成将会失效",
 	"Actor-supportpower.heroesofunion-Name": "苏联英雄",
-	"Actor-supportpower.heroesofunion-Description": "被选中的基础步兵将擢升为苏联英雄，显著提升其伤害、速度、射程与生存能力。\n\n可作用于步枪兵、导弹兵、掷弹兵、火焰兵和连队政委。",
+	"Actor-supportpower.heroesofunion-Description": "将被选中的友方基础步兵擢升为苏联英雄，显著提升其伤害减免、攻击力、移动速度和射程\n\n只能作用于：步枪兵、导弹兵、掷弹兵、火焰兵和连队政委",
 	"Actor-supportpower.tankdrop-Name": "坦克空投",
 	"Actor-supportpower.tankdrop-Description": "若干运输机将按照指定方向穿越战场并在选定区域空投三辆符合当前科技研发水平的主战坦克",
 	"Actor-supportpower.killzone-Name": "标定轰炸区",
@@ -162,5 +162,5 @@
 	"Actor-supportpower.recall-Name": "舰队召回",
 	"Actor-supportpower.recall-Description": "范围内所有本方星际战舰将被立刻传送回信号发射台\n可召回：母舰、行星突击航母、毁灭者炮舰",
 	"Actor-supportpower.ironcurtain-Name": "铁幕",
-	"Actor-supportpower.ironcurtain-Description": "使最多5个选中的载具或建筑在一段时间内免疫一切来源的伤害\n\n受影响单位的移动速度受限\n\n警告：对步兵有害"
+	"Actor-supportpower.ironcurtain-Description": "使最多5个选中的载具或建筑在20秒内免疫一切伤害\n铁幕只确保免疫伤害，但不能免疫各类负面效果\n铁幕无法防止受影响的单位因其他原因而被强制摧毁\n受影响的单位在铁幕期间将被限制移动速度上限\n\n铁幕会对范围内的步兵造成伤害\n非友方步兵会受到大量额外伤害"
 }

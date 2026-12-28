@@ -2,7 +2,7 @@
     "Lua-proliferation-eliminate-harvesting": "阻止土著生物的采收作业",
     "Lua-proliferation-harvest-fields": "在所有六处蓝色泰伯利亚矿区建立采集设施并维持采收作业",
     "Lua-proliferation-tip-occupied": "如需占领矿区，就必须先肃清当地所有的土著部队，并在矿区建立至少一座精炼厂，且有至少一辆采矿车正常工作。",
-    "Lua-proliferation-tip-lucrative": "你通过采收作业获取的总利润越高，尊王指派给你的增援部队就越多。",
+    "Lua-proliferation-tip-lucrative": "你通过采收作业获取的总利润越高，监督者指派给你的增援部队就越多。",
     "Lua-proliferation-reinforcements-arrived": "我方援军已抵达",
     "Lua-proliferation-field-lost": "你已失去了对一处矿区的控制权",
     "Lua-proliferation-fields-occupied": "已占领 6/6 处矿区 - 仍需维持 {0} 处矿区",
