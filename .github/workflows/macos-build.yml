@@ -4,9 +4,9 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: "Package version (default: CASC_V1.10.1)"
+        description: "Package version (auto = read version.txt; RC: CASC_V1.10-rc1; final: CASC_V1.10)"
         required: true
-        default: "CASC_V1.10.1"
+        default: "auto"
 
 permissions:
   contents: read
@@ -26,6 +26,16 @@ jobs:
         with:
           dotnet-version: 9.0.x
 
+      - name: Resolve package version
+        id: version
+        run: |
+          TAG="${{ inputs.version }}"
+          if [ "$TAG" = "auto" ] || [ -z "$TAG" ]; then
+            TAG=$(cat version.txt)
+          fi
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          echo "Packaging version: $TAG"
+
       - name: Check environment
         run: |
           sw_vers
@@ -39,7 +49,7 @@ jobs:
 
       - name: Build macOS DMG
         env:
-          TAG: ${{ inputs.version }}
+          TAG: ${{ steps.version.outputs.tag }}
           MACOS_DEVELOPER_IDENTITY: ${{ secrets.MACOS_DEVELOPER_IDENTITY }}
           MACOS_DEVELOPER_CERTIFICATE_BASE64: ${{ secrets.MACOS_DEVELOPER_CERTIFICATE_BASE64 }}
           MACOS_DEVELOPER_CERTIFICATE_PASSWORD: ${{ secrets.MACOS_DEVELOPER_CERTIFICATE_PASSWORD }}
@@ -53,6 +63,6 @@ jobs:
       - name: Upload DMG
         uses: actions/upload-artifact@v4
         with:
-          name: CombinedArms-${{ inputs.version }}-macOS
+          name: CombinedArms-${{ steps.version.outputs.tag }}-macOS
           path: build/macos/*.dmg
           if-no-files-found: error

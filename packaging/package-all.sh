@@ -2,15 +2,15 @@
 set -e
 
 if [ $# -eq "0" ]; then
-	echo "Usage: `basename $0` version [outputdir]"
-	exit 1
-fi
-
-TAG="$1"
-if [ $# -eq "1" ]; then
+	TAG=$(cat version.txt)
 	OUTPUTDIR=$(pwd)
 else
-	OUTPUTDIR=$2
+	TAG="$1"
+	if [ $# -eq "1" ]; then
+		OUTPUTDIR=$(pwd)
+	else
+		OUTPUTDIR=$2
+	fi
 fi
 
 command -v python3 >/dev/null 2>&1 || { echo >&2 "The OpenRA mod SDK packaging requires python 3."; exit 1; }
