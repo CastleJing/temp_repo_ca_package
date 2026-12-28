@@ -13,11 +13,11 @@ Windows x86/x64 与 Linux AppImage（`out_CASC_V1.10-rc1/`）：
 
 | 文件 | 大小 | SHA256 |
 |---|---:|---|
-| `CombinedArms-CASC_V1.10-rc1-x86.exe` | 227,544,766 B | `bd292c6947fa86953544f89b19b9ab5b351104b18d60d5082c997419616bad0c` |
-| `CombinedArms-CASC_V1.10-rc1-x86-winportable.zip` | 248,957,697 B | `fc537b7250f9d866abe5a11b13604a5e486941a88a2e5ff7e085b115250da836` |
-| `CombinedArms-CASC_V1.10-rc1-x64.exe` | 230,414,972 B | `069d17a17c3e8eeeaea10f597ed0c83ccf6b46e78eb40a0d4d60eacec325aaf5` |
-| `CombinedArms-CASC_V1.10-rc1-x64-winportable.zip` | 252,307,706 B | `f96236a69e800f1d576f14d4409b81aa0b68c8f320cfd542c347b91f93855099` |
-| `CombinedArms-CASC_V1.10-rc1-x86_64.AppImage` | 239,970,808 B | `60eed9cf3780d65083db54bce86871cfc334dbf8ece15b1554697634ea1a681e` |
+| `CombinedArms-CASC_V1.10-rc1-x86.exe` | 227,534,016 B | `358475de61d435a166f6f8bd9c81671391976c21196bf388d8d231ef39a9e184` |
+| `CombinedArms-CASC_V1.10-rc1-x86-winportable.zip` | 249,444,980 B | `b8ccb77c63dffdcef477cfa97e7df446e645561e87410bdfc293a924ac8f878c` |
+| `CombinedArms-CASC_V1.10-rc1-x64.exe` | 230,410,622 B | `7409042900209e5c0d7334480f1336fe70db600c1c00d05bc3b4c03b706902f9` |
+| `CombinedArms-CASC_V1.10-rc1-x64-winportable.zip` | 252,860,890 B | `883b119ffd3d4b1835ff2f65752c1331c05440a16bb99e25f9f36346824591a4` |
+| `CombinedArms-CASC_V1.10-rc1-x86_64.AppImage` | 239,995,384 B | `cf3515817e99ad1ccb3a840325cfcd5ed87718402f1fdd54256947587f1f189e` |
 
 同目录包含 `SHA256SUMS.txt`。
 
@@ -25,9 +25,9 @@ Android（`v1100_android` 分支构建，产物在 `out_android/`）：
 
 | 文件 | 大小 | SHA256 |
 |---|---:|---|
-| `CombinedArms-CASC_V1.10-rc1-android-arm64.apk` | 248473453 B | `edb0b9233914b5dc6342feb7126c507cb299633fe925f572b68ed29e2fd59b70` |
+| `CombinedArms-CASC_V1.10-rc1-android-arm64.apk` | 248473453 B | `d825ab111ab19ca43e6a502cea046626e1cbdbe7f6e6c589347290eec543c758` |
 
-Android 包信息：`net.openra.android.ca`，`versionName=CASC_V1.10-rc1`，`versionCode=8`，`minSdk=24`，`targetSdk=36`，`arm64-v8a`，debug 签名。
+Android 包信息：`net.openra.android.ca`，`versionName=CASC_V1.10-rc1`，`versionCode=9`，`minSdk=24`，`targetSdk=36`，`arm64-v8a`，debug 签名。
 
 ## 构建命令
 
@@ -51,8 +51,9 @@ Windows 构建用 workspace 本地 Wine 前缀，并用 `bwrap` 绑定 `/run/use
 | 5 个 Windows/Linux 包内 `mods/ca/mod.yaml` 版本 | `CASC_V1.10-rc1` |
 | 包内 `VERSION` | `v1100_cs` |
 | 包内 ca53 主线/合作简报 | 已确认使用“他”，不再出现误写“她” |
+| 包内直连服务器对话框 | 已确认端口标签使用 `Chrome-MPDriectConnect-Port`，并改为地址/端口两行布局 |
 | AppImage 内 `SDL2.so` | SHA256 `ee3ccdd9b5fead3ea6b55622df02b962ef7f0afd6dc193139e5b9c088f56a43f`，与 `native/linux-x64/SDL2.so` 一致 |
-| Android APK 元数据 | `versionCode=8`，`versionName=CASC_V1.10-rc1`，`arm64-v8a` |
+| Android APK 元数据 | `versionCode=9`，`versionName=CASC_V1.10-rc1`，`arm64-v8a` |
 | Android APK 签名 | `apksigner` v2/v3 校验通过 |
 | Android APK 内 `mods/ca/mod.yaml` | `CASC_V1.10-rc1`，包含 1.10.1 文本、ca53 代词修正及 Android 队伍操作栏文案 |
 
