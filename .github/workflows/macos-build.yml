@@ -4,9 +4,9 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: "Package version (default: CASC_V1.10)"
+        description: "Package version (default: CASC_V1.10.1)"
         required: true
-        default: "CASC_V1.10"
+        default: "CASC_V1.10.1"
 
 permissions:
   contents: read
