@@ -7,6 +7,10 @@ on:
         description: "Package version (auto = read version.txt; RC: CASC_V1.10-rc1; final: CASC_V1.10)"
         required: true
         default: "auto"
+      runner:
+        description: "Runner label (macos-15-intel / macos-26-intel / macos-15 / macos-26; all share GitHub's macOS capacity pool)"
+        required: false
+        default: "macos-15-intel"
 
 permissions:
   contents: read
@@ -14,9 +18,9 @@ permissions:
 jobs:
   macos:
     name: macOS Universal DMG
-    # macOS 15 Intel runner: the universal DMG script cross-builds both x64 and arm64.
-    # Avoids GitHub macOS arm64 hosted-runner capacity queue failures.
-    runs-on: macos-15-intel
+    # Standard hosted runner label; can be overridden from the workflow_dispatch input
+    # when one macOS pool is starved (all standard macOS labels share capacity).
+    runs-on: ${{ inputs.runner }}
     steps:
       - name: Checkout
         uses: actions/checkout@v6
