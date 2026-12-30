@@ -1,0 +1,13 @@
+{
+	"Lua-displacement-clear-path": "Создайте проход для входящих конвоев.",
+	"Lua-displacement-protect-convoys-no-loss": "Не теряйте ни один грузовик конвоя.",
+	"Lua-displacement-protect-convoys-limit": "Не теряйте более чем {0} грузовиков.",
+	"Lua-displacement-tip-resources": "Ресурсы в окрестностях ограничены. Исследуйте, чтобы найти дополнительные источники дохода.",
+	"Lua-displacement-convoy-all-survive": "Защищайте конвой. Все грузовики должны выжить.",
+	"Lua-displacement-convoy-no-more": "Защищайте конвой. Больше нельзя потерять грузовики.",
+	"Lua-displacement-convoy-losses": "Защитите конвой. Принятые потери: {0} / {1}",
+	"Lua-displacement-next-convoy": "Следующий конвой прибывает через {0}",
+	"Lua-displacement-convoy-approaching": "Конвой приближается.",
+	"Lua-displacement-awaiting-convoy": "Ожидаю следующий конвой.",
+	"Lua-displacement-destroy-scrin": "Уничтожьте чуждую крепость."
+}

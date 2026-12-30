@@ -1,0 +1,10 @@
+{
+	"Lua-preservation-protect-temples": "Защитите храмы НОД, пока ворота не будут готовы.",
+	"Lua-preservation-malefic-fleet-detected": "Предупреждение, обнаружена флотилия Малефица, приближается с юга.",
+	"Lua-preservation-temple-under-attack": "Храм подвергается атаке.",
+	"Lua-preservation-gateway-charge-progress": "Прогресс зарядки врат: {0}%",
+	"Lua-preservation-charging": "(Зарядка)",
+	"Lua-preservation-not-charging": "(Не заряжается)",
+	"Lua-preservation-charge-gateway-tip": "Используйте способность Зарядка врат, чтобы превратить ресурсы в заряд для трёх врат.",
+	"Lua-preservation-coop-gateway-charge-time": "Уровень зарядки врат: {0}% - Оставшееся время: {1}"
+}

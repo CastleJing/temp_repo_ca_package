@@ -4,31 +4,50 @@ LocalizationPackage:
 		common|languages/en
 	zh:
 		common|languages/zh
+	ru:
+		common|languages/ru
 
 GlyphPrecache:
 	en: common|languages/en/glyph-precache.txt
 	zh: common|languages/zh/glyph-precache.txt
+	ru: common|languages/ru/glyph-precache.txt
 
-Translations: en, zh
+# Languages listed here stay hidden in the language dropdown until the player
+# enables "Immature translations" in Display settings.
+ImmatureLanguages: ru
+
+Translations: en, zh, ru
 	ca|languages/ui-game-en.json5:
 	ca|languages/ui-game-zh.json5:
+	ca|languages/ui-game-ru.json5:
 	ca|languages/ui-notification-en.json5:
 	ca|languages/ui-notification-zh.json5:
+	ca|languages/ui-notification-ru.json5:
 	ca|languages/ui-actor-en.json5:
 	ca|languages/ui-actor-zh.json5:
+	ca|languages/ui-actor-ru.json5:
 	ca|languages/actors-units-en.json5:
 	ca|languages/actors-units-zh.json5:
+	ca|languages/actors-units-ru.json5:
 	ca|languages/actors-encyclopedia-en.json5:
 	ca|languages/actors-encyclopedia-zh.json5:
+	ca|languages/actors-encyclopedia-ru.json5:
 	ca|languages/actors-supportpower-en.json5:
 	ca|languages/actors-supportpower-zh.json5:
+	ca|languages/actors-supportpower-ru.json5:
 	ca|languages/actors-systems-en.json5:
 	ca|languages/actors-systems-zh.json5:
+	ca|languages/actors-systems-ru.json5:
 	common|languages/en.json5:
 	common|languages/zh.json5:
+	common|languages/ru.json5:
+	ca|hack/languages/hack-en.json5:
+	ca|hack/languages/hack-zh.json5:
+	ca|hack/languages/hack-ru.json5:
 
 # Per-language UI font definitions (see engine: Manifest.LanguageFontPaths, Renderer language font cache).
 # Startup: loads fonts for current language and English; settings language switch preloads target set then activates.
 LanguageFonts:
 	en: ca|fonts/en.yaml
 	zh: ca|fonts/zh.yaml
+	ru: ca|fonts/ru.yaml

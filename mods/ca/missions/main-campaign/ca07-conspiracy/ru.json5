@@ -1,0 +1,14 @@
+{
+	"Lua-conspiracy-tip-stealth": "Скрытные юниты могут быть обнаружены вражеской ПВО и определёнными юнитами (см. подсказки), а также всеми пехотинцами на близком расстоянии.",
+	"Lua-conspiracy-take-base": "Захватите контроль над базой ГСБ, находящейся на юге.",
+	"Lua-conspiracy-researcher-located": "Исследователь найден.",
+	"Lua-conspiracy-rescue-researchers": "Найдите и спасите исследователей НОД.",
+	"Lua-conspiracy-escort-researcher": "Сопроводите исследователя до точки эвакуации.",
+	"Lua-conspiracy-evac-inbound": "Вывозной транспорт прибывает.",
+	"Lua-conspiracy-one-evacuated": "Исследователь достиг точки эвакуации. Ждём второго.",
+	"Lua-conspiracy-time-has-come": "Время пришло, воины НОД.",
+	"Lua-conspiracy-down-with-gdi": "Да здравствует НОД!",
+	"Lua-conspiracy-speaker-nod-soldier": "Солдат НОД",
+	"Actor-NodResearcher-Name": "Исследователь НОД",
+	"Actor-HospitalControlled-TooltipExtrasDescription": "Когда контролируется, лечит ближайших пехотинцев."
+}

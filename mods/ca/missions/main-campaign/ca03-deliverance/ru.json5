@@ -1,0 +1,15 @@
+{
+	"Lua-deliverance-tip-mechanic-ifv": "Если поместить механика внутрь БПВ, то она превращается в ремонтный транспорт.",
+	"Lua-deliverance-find-base": "Найдите осаждённую ГСБ базу.",
+	"Lua-deliverance-commander-freed": "Командир ГСБ освобождён.",
+	"Lua-deliverance-hold-position": "Продолжайте держать позицию, нам нужно держать Советов занятыми, чтобы они не преследовали командира ГСБ.",
+	"Lua-deliverance-hold-out": "Выдержите до прибытия подкреплений.",
+	"Lua-deliverance-signal-flare": "Обнаружен сигнальный огнивник, подкрепления подходят. Нажмите {0}, чтобы увидеть местоположение.",
+	"Lua-deliverance-hold-out-timer": "Выдержите до прибытия подкреплений: {0}",
+	"Lua-deliverance-locate-commander": "Найдите командира ГСБ.",
+	"Lua-deliverance-reinforcements-arrived": "Подкрепления прибыли.",
+	"Lua-deliverance-capture-prison": "Захватите контроль над тюрьмой и спасите генерала ГСБ.",
+	"Actor-Prison-Name": "Тюрьма",
+	"Actor-Prison-Description": "Здесь содержат пленных.",
+	"Actor-GDICommander-Name": "ГСБ-командир"
+}

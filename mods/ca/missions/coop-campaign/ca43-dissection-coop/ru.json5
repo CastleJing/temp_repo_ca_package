@@ -1,0 +1,9 @@
+{
+	"Lua-dissection-command-transfer-complete": "Передача командования завершена.",
+	"Lua-dissection-eliminate-the-soviet": "Уничтожьте советское присутствие.",
+	"Lua-dissection-radar-dome-neutralized": "Радарный купол нейтрализован, бомбардировочные вылеты Советов задержаны.",
+	"Lua-dissection-reinforcements-have-arrived": "Подкрепления прибыли.",
+	"Lua-dissection-soviet-bombing-run": "Советская бомбардировочная атака. Ожидаемое время прибытия {0}",
+	"Lua-dissection-warning-bombing-run": "Предупреждение, идёт бомбардировка.",
+	"Lua-dissection-neutralize-domes": "Нейтрализовать радарные купола Советов."
+}

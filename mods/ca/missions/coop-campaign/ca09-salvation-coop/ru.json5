@@ -1,0 +1,8 @@
+{
+	"Lua-salvation-eliminate-scrin": "Уничтожьте скринское присутствие.",
+	"Lua-salvation-scrin-reinforcements": "Скрины готовят подкрепления, мы должны быстро уничтожить их опорный пункт здесь.",
+	"Lua-salvation-scrin-portal": "Обнаружен скринский портал. Уничтожьте его до прибытия скринских подкреплений.",
+	"Lua-salvation-scrin-remaining": "Оставшиеся скрины: {0}",
+	"Lua-salvation-save-civilians": "Не позволять убивать мирных жителей.",
+	"Actor-HospitalControlled-TooltipExtrasDescription": "Когда контролируется, лечит ближайших пехотинцев."
+}

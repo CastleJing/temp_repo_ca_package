@@ -1,0 +1,17 @@
+{
+	"Lua-containment-destroy-reactors": "Уничтожьте три атомных реактора.",
+	"Lua-containment-destroy-sam": "Уничтожьте советские зенитные комплексы вдоль береговой линии.",
+	"Lua-containment-destroy-silos": "Уничтожьте шахты атомных бомб до их запуска.",
+	"Lua-containment-neutralize-chronosphere": "Нейтрализовать Хроносферу.",
+	"Lua-containment-tip-disguise": "Сымитируйте атаку на пехоту противника, чтобы скрыть шпиона. Собаки могут проникнуть сквозь маскировку.",
+	"Lua-containment-tip-seals": "Морские котики умеют плавать.",
+	"Lua-containment-abomb-launch": "Обнаружена атомная бомба.",
+	"Lua-containment-signal-flare-sam": "Обнаружена сигнальная ракета. На берегу обнаружена зенитная ракетная батарея. Нажмите {0}, чтобы увидеть местоположение.",
+	"Lua-containment-signal-flare": "Обнаружен сигнальный огнивник. Нажмите {0}, чтобы увидеть местоположение.",
+	"Lua-containment-rendezvous": "Совершите высадку у хронопризрения и отправьтесь к хроносфере.",
+	"Lua-containment-respawn": "{0} воскреснет через 20 секунд.",
+	"Lua-containment-keep-alive": "Сохраните всех членов команды в живых.",
+	"Actor-RupturedChronosphere-Name": "Разорванный хроносфера",
+	"Actor-RupturedChronosphere-Description": "Вызывает временные и межизмерительные разрывы.",
+	"Actor-SpyDisguise-Attributes": "• Наденьте маскировку вражеского пехотинца, щелкнув правой кнопкой мыши по нему"
+}

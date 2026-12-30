@@ -1,0 +1,18 @@
+{
+	"Lua-schism-defend-the-purification": "Защищайте устройство очищения.",
+	"Lua-schism-impossible-these-scrin": "Невероятно! Эти скрины не... Не позволяйте уничтожить устройство!",
+	"Lua-schism-purifier-teleportation-in": "Телепортация очистителя в {0}",
+	"Lua-schism-reinforcements-have-arrived": "Подкрепления прибыли.",
+	"Lua-schism-stop-this-madness": "Прекратите этот безумный план. Вы даже не представляете, с чем имеете дело. Вы будете нашим концом!",
+	"Lua-schism-the-iron-curtain": "Железный занавес должен быть целым и включённым, чтобы защитить трипод-ликвидатора от волн очищения.",
+	"Lua-schism-use-the-exterminator": "Используйте трипод-ликвидатор, чтобы захватить\\nустройство очищения.",
+	"Lua-schism-your-foolish-quest": "Ваш глупый поход заканчивается здесь, Кейн. Владыка отрубит вам голову.",
+	"Lua-schism-purification-wave": "Волна очищения в {0}",
+	"Lua-schism-purification-wave-ic-failure": "Волна очищения в {0} — нарушение целостности Железного Покрова в {1}",
+	"Lua-schism-purification-wave-ic-destroyed": "Волна очищения в {0} — Железный занавес уничтожен",
+	"Lua-schism-speaker-kane": "Кейн",
+	"Lua-schism-speaker-premier-cherdenko": "Премьер Черденко",
+	"Lua-schism-speaker-scrin-overlord": "Владыка Скринов",
+	"Actor-ExterminatorTripod-Attributes": "• Может разрушать бетонные стены.\n• Направьте устройство очищения на цель, чтобы начать извлечение.",
+	"Actor-PurifiedTiberium-Name": "Очищенный Тиберий"
+}

@@ -1,0 +1,10 @@
+{
+	"Lua-treachery-kill-traitor": "Найдите и уничтожьте предателя генерала Егорова.",
+	"Lua-treachery-boris-killed": "Борис убит.",
+	"Lua-treachery-tech-center": "Техцентра предателя у нас! Пусть на предателя обрушатся ракеты V3, или, может быть, раздавят его под гусеницами Мамонтовского танка!",
+	"Lua-treachery-take-abandoned-base": "Займите заброшенную советскую базу.",
+	"Lua-treachery-capture-tech-center": "Захватите Центр Технологий Изменника.",
+	"Actor-GeneralYegorov-Name": "Генерал Егоров",
+	"Actor-GeneralYegorovHQ-Name": "Штаб генерала Егорова",
+	"Actor-BorisClone-Name": "Борис-клон"
+}

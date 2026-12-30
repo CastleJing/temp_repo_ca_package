@@ -1,0 +1,16 @@
+{
+	"Game-ModContent-InstallPrompt": "Combined Arms требуются изображения и аудио из оригинальных игр.\n\nБыстрая установка автоматически загрузит этот контент (без музыки и видео) с зеркала бесплатного выпуска Command & Conquer/Red Alert 2008 года.\n\nРасширенная установка позволяет установить музыку и другой контент, для чего могут потребоваться оригинальные диски или установки игр.\n\nВы также можете установить этот дополнительный контент позже через главное меню.",
+	"Game-ModContent-ManagePanel-Header": "Игровой контент можно извлечь с оригинальных дисков или из существующей цифровой установки. OpenRA также может загрузить базовые файлы игры с онлайн-зеркала бесплатного выпуска RA 2008 года.",
+	"Game-ModContent-Package-Basefiles": "Базовые файлы игры",
+	"Game-ModContent-Package-Aftermathfiles": "Файлы дополнения Aftermath",
+	"Game-ModContent-Package-Deserttileset": "Пустынный тайлсет C&C",
+	"Game-ModContent-Package-MusicCnc": "Музыка Tiberian Dawn",
+	"Game-ModContent-Package-MusicRa": "Музыка Red Alert",
+	"Game-ModContent-Package-MusicCounterstrike": "Музыка Counterstrike",
+	"Game-ModContent-Package-MusicAftermath": "Музыка Aftermath",
+	"Game-ModContent-Package-MusicTs": "Музыка Tiberian Sun",
+	"Game-ModContent-Package-MusicFs": "Музыка Firestorm",
+	"Game-ModContent-Package-MusicRa2": "Музыка Red Alert 2",
+	"Game-ModContent-Package-MusicYr": "Музыка Yuri's Revenge",
+	"Game-ModContent-Title": "Контент Combined Arms"
+}

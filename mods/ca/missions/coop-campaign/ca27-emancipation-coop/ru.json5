@@ -1,0 +1,22 @@
+{
+	"Lua-emancipation-a-mastermind-has": "Манипулятор обнаружен.",
+	"Lua-emancipation-avoid-killing-mind": "Избегайте уничтожения ГСБ-юнитов, находящихся под контролем разума.",
+	"Lua-emancipation-destroy-the-remaining": "Уничтожьте оставшееся скринское присутствие в этом районе.",
+	"Lua-emancipation-drones-eg-guardian": "Дроны (например, охранительные дроны, мини-дроны, боевые дроны, мамонтовские дроны и мобильные EMP) иммунны к контролю разума.",
+	"Lua-emancipation-eliminate-the-scrin": "Уничтожьте скринское присутствие.",
+	"Lua-emancipation-eliminate-the-remaining": "Уничтожьте оставшихся Манипуляторов перед тем, как атаковать базу Скринов.",
+	"Lua-emancipation-gdi-airbase-located": "Аэродром ГСБ расположен на юго-востоке.",
+	"Lua-emancipation-gdi-airbase-secured": "ГСБ обеспечил контроль над воздушной базой.",
+	"Lua-emancipation-good-job-getting": "Хорошо, что мы вернули наша пусковая установка ЭМП ракет. Это пригодится.",
+	"Lua-emancipation-kill-masterminds-to": "Убейте Манипуляторов, чтобы освободить базы ГСБ.",
+	"Lua-emancipation-larger-drones-battle": "Большие дроны (боевые дроны, мамонтовские дроны и мобильные EMP) требуют активного радара для функционирования.",
+	"Lua-emancipation-masterminds-are-also": "Манипуляторы также не могут осуществлять контроль разума над воздушными судами.",
+	"Lua-emancipation-the-first-gdi": "Первая ГСБ освобождена из-под контроля Скринов.",
+	"Lua-emancipation-the-next-gdi": "Следующая база ГСБ расположена на северо-востоке.",
+	"Lua-emancipation-the-primary-gdi": "Основная база ГСБ освобождена из-под контроля Скринов.",
+	"Lua-emancipation-the-primary-gdi2": "Основная база ГСБ расположена на юге.",
+	"Lua-emancipation-the-second-gdi": "Вторая база ГСБ освобождена из-под контроля Скринов.",
+	"Lua-emancipation-we-have-also": "Мы также потеряли связь с нашим постом на острове к северу.",
+	"Lua-emancipation-masterminds-remaining": "Оставшиеся манипуляторы: {0}",
+	"Lua-emancipation-enslaved-gdi-killed": "Потерянные захваченные юниты ГСБ: {0} (максимум {1})"
+}

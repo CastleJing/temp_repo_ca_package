@@ -1,0 +1,13 @@
+{
+	"Actor-allegiance.upgrade-Name": "Улучшение в зависимости от верности",
+	"Actor-covenant.level1-Description": "Уровень ковенанта 1 (1 вражеское здание уничтожено/захвачено/проникнуто или уничтожен комбайн)",
+	"Actor-covenant.level1-Name": "Уровень ковенанта 1 (1 вражеское здание уничтожено/захвачено/проникнуто или уничтожен комбайн)",
+	"Actor-covenant.level2-Description": "Ковенант 2 уровня.",
+	"Actor-covenant.level2-Name": "Ковенант 2 уровня",
+	"Actor-covenant.level3-Description": "Завет 3 уровня.",
+	"Actor-covenant.level3-Name": "Ковенант 3 уровня",
+	"Actor-covenant.upgrade-Name": "Улучшение в зависимости от ковенанта",
+	"Actor-covenant.upgrade2-Name": "Улучшение в зависимости от ковенанта",
+	"Actor-doctrine.upgrade1-Name": "Обновление в зависимости от доктрины",
+	"Actor-doctrine.upgrade2-Name": "Обновление в зависимости от доктрины"
+}

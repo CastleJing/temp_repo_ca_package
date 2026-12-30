@@ -1,0 +1,12 @@
+{
+	"Lua-extraction-gather-forces": "Соберите силы и встречайтесь с Кейном до дедлайна.",
+	"Lua-extraction-eliminate-either-base": "Уничтожьте либо скринскую, либо советскую базу.",
+	"Lua-extraction-kane-temple-survive": "Храм Кейна должен выжить.",
+	"Lua-extraction-reclaim-all-rebel-infrastructure": "Восстановите все инфраструктуры повстанцев.",
+	"Lua-extraction-find-all-nod-forces": "Найдите все разбросанные силы НОД.",
+	"Lua-extraction-nod-units-located": "Обнаружены юниты НОД.",
+	"Lua-extraction-rebel-structures-reclaimed": "Захваченные структуры повстанцев.",
+	"Lua-extraction-gather-forces-deadline": "Соберите силы и встречайтесь с Кейном до дедлайна: {0}",
+	"Lua-extraction-not-a-moment-too-soon": "Вовремя, наблюдатель. Наши враги приближаются. Нам нужно пробиться через укрепления на юге.",
+	"Lua-extraction-speaker-kane": "Кейн"
+}

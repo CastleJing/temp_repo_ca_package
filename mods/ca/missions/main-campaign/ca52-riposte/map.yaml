@@ -17,7 +17,7 @@ Visibility: MissionSelector
 Categories: Map-Categories-Mission
 
 
-Translations: en.json5, metadata_en.json5, zh.json5, metadata_zh.json5
+Translations: en.json5, metadata_en.json5, zh.json5, metadata_zh.json5, ru.json5, metadata_ru.json5
 
 LockPreview: True
 

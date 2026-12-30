@@ -1,0 +1,11 @@
+{
+	"Lua-decimation-eliminate-bases": "Уничтожьте советские базы.",
+	"Lua-decimation-destroy-uncrewed": "Уничтожьте все неэкипированные советские транспортные средства.",
+	"Lua-decimation-reinforcements-arrived": "Подкрепления прибыли.",
+	"Lua-decimation-granted-tripods": "Вам предоставлен доступ к Ликвидаторам.",
+	"Lua-decimation-power-neutralized": "Советская электростанция нейтрализована; защита теперь отключена.",
+	"Lua-decimation-fleet-available": "Теперь доступны корабли флота Скринов.",
+	"Lua-decimation-entrance-located": "Вход в зону хранения советского оборудования найден.",
+	"Lua-decimation-defenses-detected": "Обнаружены значительные укрепления. Рекомендуется уничтожить их до начала атаки.",
+	"Lua-decimation-destroy-sams": "Уничтожьте передовые линии советских ПВО."
+}

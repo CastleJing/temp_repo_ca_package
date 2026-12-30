@@ -76,3 +76,32 @@ No YAML differences after normalization (407 files checked).
 ## 俄语本地化
 
 俄语术语表、人物名、提示词和本地模型提示词实验见 `tools/ru_localization/README.md`。
+
+## 翻译占位符和代码参数核查
+
+`check_translation_placeholders.py` 用于检查翻译占位符与 C# 调用参数不一致的问题，例如中文写了 `{1}`、代码传入的参数名却是 `"0"`。
+
+```bash
+# 检查所有发现
+python3 tools/check_translation_placeholders.py
+
+# 只显示当前代码/YAML 有引用的键
+python3 tools/check_translation_placeholders.py --active-only
+
+# 机器可读输出
+python3 tools/check_translation_placeholders.py --json
+```
+
+脚本会扫描引擎和 CA 的中文/俄文语言表，以及 `Game.Translate`、`TextNotificationsManager` 的调用；无法静态解析变量键或字典参数的调用会在输出末尾注明跳过。它不替代翻译审校，只处理占位符和参数名一致性。
+
+## 中文翻译回归测试
+
+`check_translation_regression.py` 汇总中文翻译审查和界面回归清单；它调用上面的占位符检查，并检查已修复文案、评审修正、不成熟语言复选框以及待确认的源文件/术语问题。
+
+```bash
+python3 tools/check_translation_regression.py
+python3 tools/check_translation_regression.py --strict
+python3 tools/check_translation_regression.py --json
+```
+
+清单说明见 `doc/中文翻译回归测试清单.md`。

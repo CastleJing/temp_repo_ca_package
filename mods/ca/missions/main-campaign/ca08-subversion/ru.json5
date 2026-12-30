@@ -1,0 +1,17 @@
+{
+	"Lua-subversion-tip-hackers": "Хакеры могут дистанционно захватывать контроль над вражескими сооружениями, оборонительными системами и дронами.",
+	"Lua-subversion-tip-stealth": "Скрытные юниты могут быть обнаружены вражеской ПВО, а также пехотой на близком расстоянии.",
+	"Lua-subversion-hack-ion": "Взломайте центр передовых коммуникаций ГСБ.",
+	"Lua-subversion-tip-mammoth-drone": "Обнаружен дрон-мамонт. Хакеры могут взять контроль над этим транспортом.",
+	"Lua-subversion-tip-guards": "Слишком много охраны впереди. Найдите способ нейтрализовать их.",
+	"Lua-subversion-emp-drone": "Тот дрон с ЭМП мог бы пригодиться.",
+	"Lua-subversion-speaker-hacker": "Хакер",
+	"Lua-subversion-destroy-allied-base": "Используйте ионную пушку, чтобы уничтожить союзную базу.",
+	"Lua-subversion-destroy-bridges": "Уничтожьте мосты, ведущие к союзной базе.",
+	"Lua-subversion-commando-respawn": "Командос прибывает через 20 секунд.",
+	"Lua-subversion-hacker-respawn": "Хакер прибывает через 20 секунд.",
+	"Lua-subversion-stealth-tank-respawn": "Танк-невидимка прибывает через 20 секунд.",
+	"Actor-EMPDrone-Name": "ЭМП-дрон",
+	"Actor-HackerRemoteControl-Attributes": "• Может взять под контроль вражеские сооружения и дроны на расстоянии\n• Контроль будет утерян, если хакер погибнет",
+	"Actor-HospitalControlled-TooltipExtrasDescription": "Когда контролируется, лечит ближайших пехотинцев."
+}

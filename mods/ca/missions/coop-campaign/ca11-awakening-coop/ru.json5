@@ -1,0 +1,9 @@
+{
+	"Lua-awakening-protect-temple": "Защитите Первый храм.",
+	"Lua-awakening-time-remaining": "Защитите Первый храм — Оставшееся время: {0}",
+	"Lua-awakening-destroy-soviets": "Уничтожьте все советские силы.",
+	"Lua-awakening-soviets-building": "Советы пытаются создать базу в этом районе.",
+	"Lua-awakening-soviets-another": "Советы пытаются создать ещё одну базу.",
+	"Lua-awakening-crush-soviet-bases": "Уничтожьте любые попытки Советов создать базу до окончания таймера.",
+	"Actor-WeaponsLab-Name": "Лаборатория оружия"
+}

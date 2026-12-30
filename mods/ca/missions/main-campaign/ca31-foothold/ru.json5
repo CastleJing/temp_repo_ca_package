@@ -1,0 +1,17 @@
+{
+	"Lua-foothold-capture-scrin-nerve": "Захватите нервный центр Скринов.",
+	"Lua-foothold-dangerous-tiberiumbased-lifeforms": "Обнаружены опасные тибериевые организмы. Рекомендуется держать юниты на безопасном расстоянии.",
+	"Lua-foothold-deploy-sensor-arrays": "Разместите датчики на целевых позициях.",
+	"Lua-foothold-destroy-the-scrin": "Уничтожьте скринскую базу.",
+	"Lua-foothold-do-not-allow": "Не позволяйте уничтожить Нервный Центр, врата должны оставаться стабильными.",
+	"Lua-foothold-interstellar-gateway-stabilized": "Межзвёздные врата стабилизированы.",
+	"Lua-foothold-nerve-center-located": "Центр нервов найден.",
+	"Lua-foothold-protect-the-captured": "Защищайте захваченный Нервный Центр.",
+	"Lua-foothold-reinforcements-have-arrived": "Подкрепления прибыли.",
+	"Lua-foothold-sensor-arrays-deployed": "Радарные комплексы развернуты: {0}/4",
+	"Lua-foothold-the-nerve-center": "Центр нервов хорошо защищен Штормовыми колоннами. Датчики обнаружили скринские реакторы на юго-востоке, которые обеспечивают эту защиту.",
+	"Actor-SensorDeploymentZone-Name": "Зона размещения датчиков",
+	"Actor-UnstableWormhole-Name": "Неустойчивое червячное отверстие",
+	"Actor-StabilizedWormhole-Name": "Стабилизированный червячный портал",
+	"Actor-MammothUpgradeLimit-Attributes": "\n(!) Может быть выбрано только одно улучшение танка-мамонта"
+}

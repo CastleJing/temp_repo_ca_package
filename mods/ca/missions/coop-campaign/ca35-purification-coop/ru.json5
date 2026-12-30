@@ -1,0 +1,20 @@
+{
+	"Lua-purification-await-the-purification": "Подождите волны очищения.",
+	"Lua-purification-bring-the-device": "Включите устройство на полную мощность.",
+	"Lua-purification-commander-we-must": "Командир, нам необходимо как можно быстрее довести устройство до полной мощности. Перевозка кристаллов займёт слишком много времени, поэтому наш единственный вариант — жидкый Тиберий. Мы установили производственную базу по выпуску жидкого Тиберия. Не позволяйте ей быть уничтоженной, и как только поступают партии, загружайте их в цистерны и доставляйте на вход системы пещер.",
+	"Lua-purification-eliminate-any-hostile": "Уничтожьте всех оставшихся враждебных скринов.",
+	"Lua-purification-liquid-tiberium-shipment": "Доставка жидкого тиберия завершена.",
+	"Lua-purification-liquid-tiberium-shipment2": "Груз жидкого тиберия готов.",
+	"Lua-purification-liquid-tiberium-transfer": "Перевод жидкого тиберия завершён.",
+	"Lua-purification-move-a-tanker": "Переместите танкер рядом с заводом по обработке, чтобы получить готовую партию, затем доставьте её на восточное устье пещеры.",
+	"Lua-purification-no-liquid-tiberium": "Нет доступного для сбора жидкого Тиберия.",
+	"Lua-purification-no-liquid-tiberium2": "Нет жидкого Тиберия для сброса.",
+	"Lua-purification-protect-liquid-tiberium": "Защитите установку по переработке жидкого Тиберия.",
+	"Lua-purification-well-done-commander": "Хорошая работа, командир! Устройство полностью заряжено и вскоре отпустит свою очищающую энергию. Вопрос в том, будут ли Скрины бороться за свою свободу против Владыки, или будут подкаблучничать даже после того, как будет раскрыта такая жуткая измена?",
+	"Lua-purification-shipments-progress": "Загрузка завершена: {0}/5 -- Следующая партия готова через {1}",
+	"Lua-purification-speaker-kane": "Кейн",
+	"Actor-LiquidTiberiumProcessingPlant-Name": "Завод по переработке жидкого Тиберия",
+	"Actor-LiquidTiberiumTanker-Name": "Жидкотибериевый танкер",
+	"Actor-LiquidTiberiumTanker-Description": "Танкер для перевозки жидкого Тиберия",
+	"Actor-LiquidTiberiumTanker-Weaknesses": "• Очень слабая броня\n• Экстремально нестабильна при заполнении"
+}

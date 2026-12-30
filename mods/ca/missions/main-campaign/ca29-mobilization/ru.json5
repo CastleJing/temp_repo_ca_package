@@ -1,0 +1,7 @@
+{
+	"Lua-mobilization-destroy-all-scrin": "Уничтожьте все скринские ворота.",
+	"Lua-mobilization-protect-the-command": "Защищайте Центр управления.",
+	"Lua-mobilization-reinforcements-have-arrived": "Подкрепления прибыли.",
+	"Lua-mobilization-wormholes-remaining": "Осталось {0} червоточин. Подкрепления в {1}",
+	"Actor-CommandCenter-Name": "Центр управления"
+}

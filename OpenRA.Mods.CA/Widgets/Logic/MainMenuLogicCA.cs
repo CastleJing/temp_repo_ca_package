@@ -72,6 +72,14 @@ namespace OpenRA.Mods.CA.Widgets.Logic
 
 			rootMenu = widget;
 
+			var spoofVersionLabel = widget.GetOrNull<LabelWidget>("SPOOF_VERSION_LABEL");
+			if (spoofVersionLabel != null)
+			{
+				spoofVersionLabel.GetText = () => "v" + modData.Manifest.Metadata.UpstreamVersion;
+				spoofVersionLabel.IsVisible = () => Game.Settings.Player.SpoofMultiplayerVersion
+					&& !string.IsNullOrEmpty(modData.Manifest.Metadata.UpstreamVersion);
+			}
+
 			// Menu buttons
 			var mainMenu = widget.Get("MAIN_MENU");
 			mainMenu.IsVisible = () => menuType == MenuType.Main;

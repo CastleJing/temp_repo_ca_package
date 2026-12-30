@@ -54,7 +54,7 @@
 	"Actor-supportpower.atomicammoiraq-Name": "核弹头",
 	"Actor-supportpower.atomicammoiraq-Description": "为至多5辆特定种类的本方苏联载具提供有数量限制的核弹头\n核弹头下发后有持续时间的限制\n超过时限后，核弹头加成将会失效",
 	"Actor-supportpower.heroesofunion-Name": "苏联英雄",
-	"Actor-supportpower.heroesofunion-Description": "将被选中的友方基础步兵擢升为苏联英雄，显著提升其伤害减免、攻击力、移动速度和射程\n\n只能作用于：步枪兵、导弹兵、掷弹兵、火焰兵和连队政委",
+	"Actor-supportpower.heroesofunion-Description": "将被选中的友方基础步兵擢升为苏联英雄，显著提升其伤害减免、攻击力、移动速度和射程\n可以提升政委光环的作用范围\n\n只能作用于：步枪兵、导弹兵、掷弹兵、火焰兵和连队政委",
 	"Actor-supportpower.tankdrop-Name": "坦克空投",
 	"Actor-supportpower.tankdrop-Description": "若干运输机将按照指定方向穿越战场并在选定区域空投三辆符合当前科技研发水平的主战坦克",
 	"Actor-supportpower.killzone-Name": "标定轰炸区",

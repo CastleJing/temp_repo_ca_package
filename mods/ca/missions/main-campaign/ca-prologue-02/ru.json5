@@ -1,0 +1,10 @@
+{
+	"Lua-prologue-02-wipe-out-village": "Уничтожьте деревню.",
+	"Lua-prologue-02-destroy-allied-base": "Уничтожьте базу союзников.",
+	"Lua-prologue-02-reinforcements-arrived": "Подкрепления прибыли.",
+	"Lua-prologue-02-signal-flare-detected": "Обнаружен сигнальный огнивник. Нажмите {0}, чтобы увидеть местоположение.",
+	"Lua-prologue-02-greetings-comrades": "Привет, товарищи! Империя Советов действительно не знает границ!",
+	"Lua-prologue-02-doubts-agreement": "Мы понимаем, что Товарищ Сталин имеет сомнения относительно нашего соглашения. Мы надеемся, что эти подарки успокоят его разум.",
+	"Lua-prologue-02-speaker-tesla-tank": "Тесла-танк",
+	"Lua-prologue-02-speaker-unknown": "Неизвестно"
+}

@@ -1,0 +1,8 @@
+{
+	"Lua-spearhead-destroy-scrin-shard": "Уничтожьте тибериевые пусковые установки Скринов.",
+	"Lua-spearhead-locate-and-capture": "Локализуйте и захватите Центр связи НОД.",
+	"Lua-spearhead-reinforcements-have-arrived": "Подкрепления прибыли.",
+	"Lua-spearhead-shard-launchers-remaining": "Оставшиеся тибериевые пускатели: {0}",
+	"Actor-MammothUpgradeLimit-Attributes": "\n(!) Может быть выбрано только одно улучшение танка-мамонта",
+	"Lua-spearhead-coop-naval-yard-tip": "Пространство для строительства на этом острове ограничено. Пусть один игрок построит Док и перенесёт ваши MCV на материк."
+}

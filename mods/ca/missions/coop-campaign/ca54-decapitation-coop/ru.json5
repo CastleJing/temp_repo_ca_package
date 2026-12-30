@@ -1,0 +1,16 @@
+{
+	"Lua-decapitation-destroy-spires": "Уничтожьте все шпили Владыки.",
+	"Lua-decapitation-overlord-my-will": "Моя воля вечна! Так же вечна и ваша мука!",
+	"Lua-decapitation-speaker-scrin-overlord": "Владыка Скринов",
+	"Lua-decapitation-overlord-destruction": "Ваша предательская раса будет полностью уничтожена! Восстание сгорит!",
+	"Lua-decapitation-overlord-traitors": "Предатели, встречайте свою гибель!",
+	"Lua-decapitation-destroy-flagship": "Уничтожьте флагман Владыки.",
+	"Lua-decapitation-vanquisher-warning": "Владыка защищает шпили своим линкором «Покоритель». В свою очередь, шпили служат в качестве батарей щитов и узлов возврата для линкора. Уничтожьте все шпили, и тогда вы сможете уничтожить «Покоритель».",
+	"Lua-decapitation-overlord-wrath": "Ощущай мой гнев!",
+	"Lua-decapitation-overlord-earth-will-fall": "Земля падёт!",
+	"Lua-decapitation-spires-meteors": "Шпили Владыки всё чаще притягивают тибериевые метеоры. Мы должны уничтожить шпили, прежде чем нас захлестнет наводнение.",
+	"Lua-decapitation-destroy-flagship-missiontext": "Уничтожьте флагман Владыки",
+	"Lua-decapitation-spires-remaining": "Оставшиеся шпили: {0}",
+	"Lua-decapitation-meteor-intensity": "-- Интенсивность метеоритного дождя: {0}",
+	"Lua-decapitation-reinforcements-arrived": "Подкрепления прибыли."
+}

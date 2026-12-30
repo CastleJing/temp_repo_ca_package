@@ -36,6 +36,14 @@ Container@MAINMENU:
 			Align: Right
 			Font: Regular
 			Shadow: true
+		Label@SPOOF_VERSION_LABEL:
+			X: (WINDOW_WIDTH) - 512 - 35
+			Y: 50
+			Width: 512
+			Height: 25
+			Align: Right
+			Font: Regular
+			Shadow: true
 		Container@MENUS:
 			X: 13 + (WINDOW_WIDTH - 522) / 4 - WIDTH / 2
 			Y: WINDOW_HEIGHT / 2 - HEIGHT / 2

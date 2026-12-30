@@ -1,0 +1,15 @@
+{
+	"Lua-duality-commando-must-survive": "Командос должен выжить.",
+	"Lua-duality-commando-respawns-in": "Командос воскреснет через 20 секунд.",
+	"Lua-duality-destroy-all-scrin": "Уничтожьте все склады тиберия Скринов.",
+	"Lua-duality-exit-the-facility": "Покиньте объект.",
+	"Lua-duality-find-tanya-and": "Найдите Таню и покиньте объект.",
+	"Lua-duality-find-tanya": "Найдите Таню.",
+	"Lua-duality-signal-flare-detected": "Обнаружена сигнальная ракета.",
+	"Lua-duality-tanya-must-survive": "Таня должна выжить.",
+	"Lua-duality-tanya-respawns-in": "Тания воскресит через 20 секунд.",
+	"Lua-duality-tiberium-stores-remaining": "Оставшиеся запасы тиберия: {0}",
+	"Lua-duality-were-tracking-a": "Мы следим за мощным скринским юнитом. Не атакуйте!",
+	"Lua-duality-commando-survive": "Сохраните командовавшего в живых.",
+	"Lua-duality-tanya-survive": "Спасите Таню."
+}

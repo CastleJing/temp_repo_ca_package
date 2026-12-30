@@ -1,0 +1,11 @@
+{
+	"Lua-procurement-acquire-chinese-weapons": "Получите оружие китайских войск.",
+	"Lua-procurement-capture-a-gdi": "Захватите центр связи ГСБ.",
+	"Lua-procurement-comrade-general-we": "Товарищ генерал, у нас есть основания полагать, что важная информация может быть найдена в коммуникационной сети ГСБ. Захватите один из их Центров связи любой ценой!",
+	"Lua-procurement-reinforcements-have-arrived": "Подкрепления прибыли.",
+	"Lua-procurement-remove-the-gdi": "Устраните присутствие ГСБ.",
+	"Lua-procurement-signal-flare-detected": "Обнаружен сигнальный огнивник. Нажмите {0}, чтобы увидеть местоположение.",
+	"Lua-procurement-speaker-premier-cherdenko": "Премьер Черденко",
+	"Lua-procurement-the-chinese-are": "Китайцы отвечают!",
+	"Lua-procurement-destroy-outpost": "Уничтожьте ГСБ-лагерь, чтобы получить подкрепления."
+}

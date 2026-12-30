@@ -1,0 +1,17 @@
+{
+	"Lua-prologue-01-find-einstein": "Найдите Эйнштейна.",
+	"Lua-prologue-01-tanya-survive": "Таня должна выжить.",
+	"Lua-prologue-01-einstein-survive": "Эйнштейн должен выжить.",
+	"Lua-prologue-01-destroy-sub-pen": "Уничтожьте подводную базу Советов.",
+	"Lua-prologue-01-extract-einstein": "Приведите Эйнштейна к точке извлечения и садитесь\nна транспортный вертолёт.",
+	"Lua-prologue-01-cruisers-arrived": "Появились крейсера Союзников.",
+	"Lua-prologue-01-unidentified-units": "Обнаружены неопознанные союзные юниты.",
+	"Lua-prologue-01-tip-info-panel": "Информация отображается в правом нижнем углу экрана, если выбран отдельный юнит или сооружение, перечисляя его сильные и слабые стороны (при условии, что в настройках включено отображение подсказки выбранного юнита).",
+	"Lua-prologue-01-encountering-naval": "Обнаружена советская военно-морская группировка! Нас бомбят!",
+	"Lua-prologue-01-impossible-waters": "Это невозможно! Эти воды были очищены!",
+	"Lua-prologue-01-temporal-disturbance": "Ещё одно временное нарушение... Хорошо, разберёмся позже. Пока что мы в вашем распоряжении, командир.",
+	"Notification-Mission": "Уведомление",
+	"Notification-Tip": "Совет",
+	"Lua-prologue-01-speaker-cruiser-captain": "Капитан крейсера",
+	"Lua-prologue-01-speaker-unknown": "Неизвестно"
+}

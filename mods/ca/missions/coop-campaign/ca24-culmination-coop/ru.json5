@@ -1,0 +1,9 @@
+{
+	"Lua-culmination-subjugate": "Подчините одну из трёх человеческих баз.",
+	"Lua-culmination-capture-conyards": "Захватите {0} и {1} Строительные базы.",
+	"Lua-culmination-wormhole-closes": "Портал закрывается через {0}",
+	"Lua-culmination-defeat-remaining": "Поражение оставшихся сил человека.",
+	"Lua-culmination-prodigy-leaves": "Владыка Иллюзий сейчас покинет поле боя, чтобы восстановить силы.",
+	"Actor-supportpower.subjugation-Name": "Подчинение",
+	"Actor-supportpower.subjugation-Description": "\nПостоянный контроль разума юнитов и сооружений в целевой зоне."
+}

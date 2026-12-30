@@ -1,0 +1,10 @@
+{
+	"Lua-proliferation-eliminate-harvesting": "Уничтожьте все вражеские операции добычи ресурсов.",
+	"Lua-proliferation-harvest-fields": "Установите и поддерживайте операции добычи\nна всех шести полях синей Крови Богов.",
+	"Lua-proliferation-tip-occupied": "Поле тиберия считается занятым, когда оно очищено от сил НОД и когда у вас есть и перерабатывающая установка, и активный добытчик вблизи.",
+	"Lua-proliferation-tip-lucrative": "Чем прибыльнее становится ваша операция добычи, тем больше подкреплений будет направлено вам.",
+	"Lua-proliferation-reinforcements-arrived": "Подкрепления прибыли.",
+	"Lua-proliferation-field-lost": "Вы потеряли контроль над полем крови богов.",
+	"Lua-proliferation-fields-occupied": "6 из 6 полей занято.\n   Поддерживать в течение {0}",
+	"Lua-proliferation-fields-progress": "{0} из 6 полей занято — следующий порог усиления: ${1}/{2}"
+}

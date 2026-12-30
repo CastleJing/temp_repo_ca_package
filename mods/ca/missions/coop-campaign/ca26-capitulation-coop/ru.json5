@@ -1,0 +1,21 @@
+{
+	"Lua-capitulation-a-fuel-shipment": "Доставка топлива в советский реактор завершена.",
+	"Lua-capitulation-atomic-reactor-fuel": "Уровень топлива атомного реактора: {0}%",
+	"Lua-capitulation-attention-you-capitalist": "Внимание, вы, капиталистические псы! Мои defenses непреодолимы. Уходите немедленно, иначе готовьтесь к раздавливанию!",
+	"Lua-capitulation-capture-or-destroy": "Захватите или уничтожьте убежище Сталина.",
+	"Lua-capitulation-destroy-tesla-reactors": "Уничтожьте тесла-реакторы на юго-восточном острове.",
+	"Lua-capitulation-fuel-supply-route": "Обнаружена линия снабжения.",
+	"Lua-capitulation-it-feels-like": "Почувствовал, что они начинают подозревать. Я ухожу...",
+	"Lua-capitulation-reactor-shutdown-nopower": "Атомный реактор выключается. Советская база теперь без электричества.",
+	"Lua-capitulation-reactor-shutdown-tesla-remain": "Атомный реактор выключается. Тесла-реакторы в юго-восточной части продолжают обеспечивать базу энергией.",
+	"Lua-capitulation-reinforcements-have-arrived": "Подкрепления прибыли.",
+	"Lua-capitulation-starve-reactor": "Перерезайте линии снабжения, чтобы лишить атомный реактор топлива.",
+	"Lua-capitulation-speaker-allied-spy": "Союзный шпион",
+	"Lua-capitulation-speaker-stalin": "Сталин",
+	"Actor-Fueltruck-Description": "Грузовик с топливом для реактора.",
+	"Actor-Fueltruck-Name": "Грузовик с топливом для реактора",
+	"Actor-StalinsBunker-Name": "Бunker Сталина",
+	"Lua-capitulation-secondary-power-offline": "Второстепенная способность Советов отключена.",
+	"Lua-capitulation-base-without-power": "Советская база теперь без электричества.",
+	"Lua-capitulation-tesla-not-supercharged": "Тесла-трансформаторы больше не заряжены, и некоторые средства противовоздушной обороны на периметре выведены из строя, однако атомный реактор продолжает обеспечивать базу энергией."
+}
